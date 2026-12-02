@@ -1,0 +1,24 @@
+{
+  "_id": "vPDFN7dT5Mzhfy6i",
+  "name": "To And Fro",
+  "type": "resource",
+  "img": "icons/magic/perception/eye-slit-red-orange.webp",
+  "folder": "Gzf816dotAuMWvKj",
+  "sort": 48000,
+  "system": {
+    "details": "<p>Sussurro: un frammento di conoscenza o di voce. Si consuma per ottenere un aiuto o un'ispirazione legata al suo tema.</p><p><em>Trovato: i corridoi echeggianti della Hanging Manor.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "whisper"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:to-and-fro"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!vPDFN7dT5Mzhfy6i"
+}

@@ -1,0 +1,24 @@
+{
+  "_id": "SQDYAEhOgog0FSCv",
+  "name": "Hound's Binding",
+  "type": "resource",
+  "img": "icons/tools/hand/wrench-steel-grey.webp",
+  "folder": "xOWkj8bjyd2mTyyW",
+  "sort": 134000,
+  "system": {
+    "details": "<p>Materiali di recupero: servono per riparare attrezzatura, creare attrezzatura temporanea o come arma improvvisata.</p><p><em>Trovato: il compagno Quillhound.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "salvage"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:hounds-binding"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!SQDYAEhOgog0FSCv"
+}

@@ -1,0 +1,28 @@
+{
+  "_id": "hXRQHzmFdQSR7YIj",
+  "name": "Weighty Scissor-Satchel",
+  "type": "aspect",
+  "img": "icons/containers/bags/satchel-leather-brown.webp",
+  "folder": "m5FBCTQpVvsmdNy7",
+  "sort": 300000,
+  "system": {
+    "details": "<p>Brucia per estrarre dalla tua sacca un libro antico in qualche modo pertinente alla situazione attuale.</p>",
+    "collapsed": false,
+    "track": {
+      "value": 0,
+      "burn": 0,
+      "max": 4
+    },
+    "type": "Gear"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "weighty-scissor-satchel"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!hXRQHzmFdQSR7YIj"
+}

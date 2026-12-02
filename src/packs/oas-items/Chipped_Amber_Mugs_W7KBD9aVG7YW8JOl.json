@@ -1,0 +1,24 @@
+{
+  "_id": "W7KBD9aVG7YW8JOl",
+  "name": "Chipped Amber Mugs",
+  "type": "resource",
+  "img": "icons/tools/hand/wrench-steel-grey.webp",
+  "folder": "qjvEMl4D2bsw7UT9",
+  "sort": 7000,
+  "system": {
+    "details": "<p>Materiali di recupero: servono per riparare attrezzatura, creare attrezzatura temporanea o come arma improvvisata.</p><p><em>Trovato: Polaski's, Three Masks.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "salvage"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:chipped-amber-mugs"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!W7KBD9aVG7YW8JOl"
+}

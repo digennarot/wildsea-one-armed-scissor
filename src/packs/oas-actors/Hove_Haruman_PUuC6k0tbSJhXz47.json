@@ -1,0 +1,38 @@
+{
+  "_id": "PUuC6k0tbSJhXz47",
+  "name": "Hove Haruman",
+  "type": "npc",
+  "img": "icons/environment/people/commoner.webp",
+  "folder": "jsy537D44qBD9Via",
+  "sort": 1100000,
+  "system": {
+    "kind": "",
+    "bloodline": "",
+    "profession": "Capitano della One-Armed Scissor",
+    "faction": "Equipaggio della One-Armed Scissor",
+    "appearance": "Noto solo dal ritratto nella cabina del capitano",
+    "manner": "",
+    "voice": "",
+    "personality": "",
+    "description": "<p>L'attuale(?) capitano della Scissor. La sua cabina ospita i comandi della nave e il suo spazio personale: è il posto migliore per raccogliere informazioni sugli spostamenti della Scissor, sui suoi piani futuri e sui successi passati (@UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.Uu3TaPS63X00Ztg2]{Captain's Annotated Log}).</p><p>La sua sorte, come quella del resto dell'equipaggio, è una scelta della Lucciola: morto nella villa, barricato in una vecchia biblioteca, o miracolosamente vivo.</p>"
+  },
+  "items": [],
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "hove-haruman"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Hove Haruman",
+    "actorLink": true,
+    "disposition": 0,
+    "texture": {
+      "src": "icons/environment/people/commoner.webp"
+    }
+  },
+  "_key": "!actors!PUuC6k0tbSJhXz47"
+}

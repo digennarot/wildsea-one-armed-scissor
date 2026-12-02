@@ -1,0 +1,28 @@
+{
+  "_id": "f8ttu2AZXLABu7lu",
+  "name": "Rewrite the Ending",
+  "type": "aspect",
+  "img": "icons/sundries/documents/document-torn-diagram-tan.webp",
+  "folder": "C5K0T3Kn0IMHzKrJ",
+  "sort": 30000,
+  "system": {
+    "details": "<p>Quando un compagno segnerebbe l'ultima casella di uno dei suoi tracciati, puoi consumare un sussurro. Se lo fai, quella casella resta vuota e ti impossessi del focus.</p>",
+    "collapsed": false,
+    "track": {
+      "value": 0,
+      "burn": 0,
+      "max": 2
+    },
+    "type": "Trait"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "rewrite-the-ending"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!f8ttu2AZXLABu7lu"
+}

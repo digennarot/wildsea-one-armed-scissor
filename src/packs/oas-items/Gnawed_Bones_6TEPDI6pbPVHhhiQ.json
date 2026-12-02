@@ -1,0 +1,24 @@
+{
+  "_id": "6TEPDI6pbPVHhhiQ",
+  "name": "Gnawed Bones",
+  "type": "resource",
+  "img": "icons/consumables/plants/herb-tied-bundle-dried-yellow.webp",
+  "folder": "Gzf816dotAuMWvKj",
+  "sort": 64000,
+  "system": {
+    "details": "<p>Campione: si può cucinare, usare in alchimia e preparati, o scambiare con chi ne apprezza le proprietà.</p><p><em>Trovato: la tana dei pinwolf nella Hanging Manor.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "specimen"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:gnawed-bones"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!6TEPDI6pbPVHhhiQ"
+}

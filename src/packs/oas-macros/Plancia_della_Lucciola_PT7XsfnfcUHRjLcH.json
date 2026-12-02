@@ -1,0 +1,19 @@
+{
+  "_id": "PT7XsfnfcUHRjLcH",
+  "name": "Plancia della Lucciola",
+  "type": "script",
+  "scope": "global",
+  "img": "icons/sundries/books/book-worn-brown-grey.webp",
+  "command": "const api = game.modules.get(\"wildsea-one-armed-scissor\")?.api;\nif (!api) return ui.notifications.error(\"Modulo The One-Armed Scissor non attivo.\");\napi.openBoard();",
+  "folder": "e7L2GcBJkhefh975",
+  "sort": 100000,
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "open-board"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!macros!PT7XsfnfcUHRjLcH"
+}

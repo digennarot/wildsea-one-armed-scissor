@@ -1,0 +1,24 @@
+{
+  "_id": "aPYJdTptTFv8bT9Y",
+  "name": "Portrait of Makhis",
+  "type": "resource",
+  "img": "icons/tools/hand/wrench-steel-grey.webp",
+  "folder": "GWdMfd9hzs82W1Dm",
+  "sort": 31000,
+  "system": {
+    "details": "<p>Un ritratto incorniciato di Makhis Ahman ai tempi in cui era bibliotecario-recuperatore della Scissor, prima della ferita che lo costrinse a ritirarsi.</p><p><em>Trovato: la cabina del capitano della One-Armed Scissor.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "salvage"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:portrait-of-makhis"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!aPYJdTptTFv8bT9Y"
+}

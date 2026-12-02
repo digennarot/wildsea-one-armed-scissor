@@ -1,0 +1,19 @@
+{
+  "_id": "Eg5aO5BVCjyMHC96",
+  "name": "Genera stanza della Hanging Manor",
+  "type": "script",
+  "scope": "global",
+  "img": "icons/environment/settlement/house-manor.webp",
+  "command": "const api = game.modules.get(\"wildsea-one-armed-scissor\")?.api;\nif (!api) return ui.notifications.error(\"Modulo The One-Armed Scissor non attivo.\");\n// Tira 3d6 e compone area, caratteristica e sfida.\nawait api.Manor.generateRoom();",
+  "folder": "e7L2GcBJkhefh975",
+  "sort": 200000,
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "manor-room"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!macros!Eg5aO5BVCjyMHC96"
+}

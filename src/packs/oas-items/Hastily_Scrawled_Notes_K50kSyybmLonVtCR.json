@@ -1,0 +1,24 @@
+{
+  "_id": "K50kSyybmLonVtCR",
+  "name": "Hastily Scrawled Notes",
+  "type": "resource",
+  "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+  "folder": "xOWkj8bjyd2mTyyW",
+  "sort": 131000,
+  "system": {
+    "details": "<p>Appunti presi in fretta durante un compito, grazie allo Scrap-Paper Notebook.</p><p><em>Trovato: l'aspetto Scrap-Paper Notebook.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "chart"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:hastily-scrawled-notes"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!K50kSyybmLonVtCR"
+}

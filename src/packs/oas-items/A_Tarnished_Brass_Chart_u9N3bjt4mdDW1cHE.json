@@ -1,0 +1,24 @@
+{
+  "_id": "u9N3bjt4mdDW1cHE",
+  "name": "A Tarnished Brass Chart",
+  "type": "resource",
+  "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+  "folder": "5x0MNq4ZBCJpIGqG",
+  "sort": 118000,
+  "system": {
+    "details": "<p>Carta nautica: si consuma per scoprire un luogo, una rotta o un segreto delle onde circostanti.</p><p><em>Trovato: le Fyzean Pitchers.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "chart"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:a-tarnished-brass-chart"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!u9N3bjt4mdDW1cHE"
+}

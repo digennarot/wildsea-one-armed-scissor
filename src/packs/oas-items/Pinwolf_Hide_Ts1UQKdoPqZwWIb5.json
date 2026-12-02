@@ -1,0 +1,24 @@
+{
+  "_id": "Ts1UQKdoPqZwWIb5",
+  "name": "Pinwolf Hide",
+  "type": "resource",
+  "img": "icons/consumables/plants/herb-tied-bundle-dried-yellow.webp",
+  "folder": "sFlnuYNzNFlwNAU8",
+  "sort": 92000,
+  "system": {
+    "details": "<p>Campione: si può cucinare, usare in alchimia e preparati, o scambiare con chi ne apprezza le proprietà.</p><p><em>Trovato: i pinwolf.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "specimen"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:pinwolf-hide"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!Ts1UQKdoPqZwWIb5"
+}

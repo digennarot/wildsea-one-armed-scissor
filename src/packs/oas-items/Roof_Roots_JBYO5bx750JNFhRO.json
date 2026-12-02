@@ -1,0 +1,24 @@
+{
+  "_id": "JBYO5bx750JNFhRO",
+  "name": "Roof-Roots",
+  "type": "resource",
+  "img": "icons/consumables/plants/herb-tied-bundle-dried-yellow.webp",
+  "folder": "Gzf816dotAuMWvKj",
+  "sort": 46000,
+  "system": {
+    "details": "<p>Campione: si può cucinare, usare in alchimia e preparati, o scambiare con chi ne apprezza le proprietà.</p><p><em>Trovato: i corridoi echeggianti della Hanging Manor.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "specimen"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:roof-roots"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!JBYO5bx750JNFhRO"
+}

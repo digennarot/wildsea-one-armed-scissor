@@ -1,0 +1,67 @@
+{
+  "_id": "whCjCLUPP55HBNPs",
+  "name": "Domande di unsetting",
+  "img": "icons/sundries/books/book-open-turquoise.webp",
+  "description": "<p>Domande da porre al gruppo prima della sessione, per entrare nello stato d'animo giusto.</p>",
+  "formula": "1d3",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "8GDN1mg7Nv78u3Nu",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "“Uno degli insetti locali è una vera prelibatezza. Qual è l'insetto, e come viene preparato?”",
+      "description": "",
+      "img": "icons/sundries/books/book-open-turquoise.webp",
+      "range": [
+        1,
+        1
+      ],
+      "_key": "!tables.results!whCjCLUPP55HBNPs.8GDN1mg7Nv78u3Nu"
+    },
+    {
+      "_id": "OEfKT0xMi9i5v0y5",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "“La lingua di terra di Three Masks è famosa per un festival letterario. Come lo festeggiano?”",
+      "description": "",
+      "img": "icons/sundries/books/book-open-turquoise.webp",
+      "range": [
+        2,
+        2
+      ],
+      "_key": "!tables.results!whCjCLUPP55HBNPs.OEfKT0xMi9i5v0y5"
+    },
+    {
+      "_id": "ndWRITd4GWL43D1b",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "“L'equipaggio ha sentito voci su un'antica struttura nei dintorni. Cosa ha sentito?”",
+      "description": "",
+      "img": "icons/sundries/books/book-open-turquoise.webp",
+      "range": [
+        3,
+        3
+      ],
+      "_key": "!tables.results!whCjCLUPP55HBNPs.ndWRITd4GWL43D1b"
+    }
+  ],
+  "folder": "63uX4zXEhR9h94Ty",
+  "sort": 900000,
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "unsetting"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!tables!whCjCLUPP55HBNPs"
+}

@@ -1,0 +1,24 @@
+{
+  "_id": "hiJCDM6k0lEgv0wk",
+  "name": "Ancient Library Index Cards",
+  "type": "resource",
+  "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+  "folder": "qjvEMl4D2bsw7UT9",
+  "sort": 17000,
+  "system": {
+    "details": "<p>Carta nautica: si consuma per scoprire un luogo, una rotta o un segreto delle onde circostanti.</p><p><em>Trovato: Overlook House, Three Masks.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "chart"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:ancient-library-index-cards"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!hiJCDM6k0lEgv0wk"
+}

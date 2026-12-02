@@ -1,0 +1,492 @@
+{
+  "_id": "DDAolmuKDcmbAyhU",
+  "name": "The Skeleton Key",
+  "type": "ship",
+  "img": "icons/environment/settlement/watchtower-cliff.webp",
+  "folder": "0mwp71zUPOCvhV8u",
+  "sort": 1400000,
+  "items": [
+    {
+      "_id": "WoKI6cQCXmM6YQ4l",
+      "name": "Piccola",
+      "type": "design",
+      "img": "icons/environment/vehicles/boat-fishing-masted.webp",
+      "sort": 100000,
+      "system": {
+        "details": "<p>Adatta a 2-4 persone, angusta ma utilizzabile per il doppio. Ideale come prima nave.</p>",
+        "collapsed": false,
+        "ratingMods": [
+          {
+            "rating": "speed",
+            "value": 1,
+            "id": "rDB9Qrun4oPVCxe3"
+          }
+        ],
+        "stakes": 1,
+        "type": "size",
+        "track": {
+          "max": ""
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea.ship_aspects.Item.fc4XCgUWVwyRpOS9"
+      },
+      "_key": "!actors.items!DDAolmuKDcmbAyhU.WoKI6cQCXmM6YQ4l"
+    },
+    {
+      "_id": "EzZ5RM0R7wtebBFY",
+      "name": "Robusto",
+      "type": "design",
+      "img": "icons/magic/defensive/barrier-shield-dome-blue-purple.webp",
+      "sort": 200000,
+      "system": {
+        "details": "<p>Costruito per durare in un luogo di cose effimere, un profilo robusto aiuta a resistere agli assalti più violenti.</p>",
+        "collapsed": false,
+        "ratingMods": [
+          {
+            "rating": "armour",
+            "value": 1,
+            "id": "AHmAZtN4I8dze1FB"
+          }
+        ],
+        "stakes": 1,
+        "type": "frame",
+        "track": {
+          "max": ""
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea.ship_aspects.Item.NZEu3n4DGQYNpiUY"
+      },
+      "_key": "!actors.items!DDAolmuKDcmbAyhU.EzZ5RM0R7wtebBFY"
+    },
+    {
+      "_id": "XN7kqqTRY45Jqxl2",
+      "name": "Ceramica",
+      "type": "design",
+      "img": "icons/commodities/stone/clay-orange.webp",
+      "sort": 300000,
+      "system": {
+        "details": "<p>Un guscio di pesante argilla cotta. Appariscente e fragile, a meno che non venga mantenuto con grande cura.</p>",
+        "collapsed": false,
+        "ratingMods": [
+          {
+            "rating": "armour",
+            "value": 1,
+            "id": "YWTGcOZ8TRESAfAJ"
+          },
+          {
+            "rating": "seals",
+            "value": 1,
+            "id": "FJF1L3eMxBWCdKzh"
+          }
+        ],
+        "stakes": 2,
+        "type": "hull",
+        "track": {
+          "max": ""
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea.ship_aspects.Item.0NAqHulrK4biDccm"
+      },
+      "_key": "!actors.items!DDAolmuKDcmbAyhU.XN7kqqTRY45Jqxl2"
+    },
+    {
+      "_id": "XeieiEufHDDQSGG4",
+      "name": "Prora a Saracco",
+      "type": "design",
+      "img": "icons/creatures/abilities/mouth-teeth-rows-red.webp",
+      "sort": 400000,
+      "system": {
+        "details": "<p>Una delle preferite del Selvapelago: una lama a motosega che corre lungo la curva della prua. Capace di tagliare con facilità la maggior parte degli ostacoli.</p>",
+        "collapsed": false,
+        "ratingMods": [
+          {
+            "rating": "saws",
+            "value": 1,
+            "id": "u069iJkbQyMbn3Dy"
+          }
+        ],
+        "stakes": 1,
+        "type": "bite",
+        "track": {
+          "max": ""
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea.ship_aspects.Item.kvNC3FC4WmFrvGZ2"
+      },
+      "_key": "!actors.items!DDAolmuKDcmbAyhU.XeieiEufHDDQSGG4"
+    },
+    {
+      "_id": "Gs5fh0D0kiTNnRlv",
+      "name": "Strisciante",
+      "type": "design",
+      "img": "icons/tools/hand/saw-steel.webp",
+      "sort": 500000,
+      "system": {
+        "details": "<p>Migliaia di scaglie flessibili che fanno avanzare la nave con un movimento furtivo e sinuoso.</p><p>Infligge danni RAV Taglienti a impatto totale.</p>",
+        "collapsed": false,
+        "ratingMods": [
+          {
+            "rating": "stealth",
+            "value": 1,
+            "id": "361PeGx0sFq2sZ97"
+          }
+        ],
+        "stakes": 1,
+        "type": "bite",
+        "track": {
+          "max": ""
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea.ship_aspects.Item.y6wOIRUI5lizh75u"
+      },
+      "_key": "!actors.items!DDAolmuKDcmbAyhU.Gs5fh0D0kiTNnRlv"
+    },
+    {
+      "_id": "8hoqwOWc2fmQIXpu",
+      "name": "A Molla",
+      "type": "design",
+      "img": "icons/commodities/tech/cog-bronze.webp",
+      "sort": 600000,
+      "system": {
+        "details": "<p>Caricati faticosamente a mano, i motori a molla immagazzinano e rilasciano energia cinetica con sorprendente efficienza.</p><p>Alimentato con sudore, fatica e tempo passato a caricarlo.</p>",
+        "collapsed": false,
+        "ratingMods": [
+          {
+            "rating": "saws",
+            "value": 1,
+            "id": "EVFu9b28d9a5clmH"
+          }
+        ],
+        "stakes": 1,
+        "type": "engine",
+        "track": {
+          "max": ""
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea.ship_aspects.Item.SWZjkMxjkNwuRHXk"
+      },
+      "_key": "!actors.items!DDAolmuKDcmbAyhU.8hoqwOWc2fmQIXpu"
+    },
+    {
+      "_id": "wXvUxKIHlQ8mHuuL",
+      "name": "Sistema d'Ancoraggio",
+      "type": "fitting",
+      "img": "icons/tools/nautical/anchor-chain-white.webp",
+      "sort": 700000,
+      "system": {
+        "details": "<p>Tratti di catena con pesanti ganci ricurvi, usati per ancorare le navi ai rami del Selvapelago. Quasi tutte le navi ne sono dotate di serie.</p>",
+        "collapsed": false,
+        "ratingMods": [],
+        "stakes": 0,
+        "type": "Moduli Generici",
+        "damaged": false,
+        "track": {
+          "max": ""
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea.ship_aspects.Item.sFUdfmBexHNNNJvw"
+      },
+      "_key": "!actors.items!DDAolmuKDcmbAyhU.wXvUxKIHlQ8mHuuL"
+    },
+    {
+      "_id": "H03FGOMmtdItoVHe",
+      "name": "Lanterne a Lucciola",
+      "type": "fitting",
+      "img": "icons/sundries/lights/torch-brown.webp",
+      "sort": 800000,
+      "system": {
+        "details": "<p>Una rete di lanterne i cui luminosi abitanti si svegliano o si addormentano con un colpetto sul vetro, pronte a illuminare qualsiasi parte della nave.</p>",
+        "collapsed": false,
+        "ratingMods": [],
+        "stakes": 1,
+        "type": "Moduli Generici",
+        "damaged": false,
+        "track": {
+          "max": ""
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea.ship_aspects.Item.nvBwGxy6rh8NplbP"
+      },
+      "_key": "!actors.items!DDAolmuKDcmbAyhU.H03FGOMmtdItoVHe"
+    },
+    {
+      "_id": "2GZNQuTSPDXhhVuv",
+      "name": "Carroponte",
+      "type": "fitting",
+      "img": "icons/commodities/tech/lever.webp",
+      "sort": 900000,
+      "system": {
+        "details": "<p>Una robusta gru per caricare e scaricare le merci, capace di sollevare oggetti estremamente pesanti senza sbilanciare la nave.</p>",
+        "collapsed": false,
+        "ratingMods": [],
+        "stakes": 1,
+        "type": "Moduli Generici",
+        "damaged": false,
+        "track": {
+          "max": ""
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea.ship_aspects.Item.iLgMGdb2s95t00It"
+      },
+      "_key": "!actors.items!DDAolmuKDcmbAyhU.2GZNQuTSPDXhhVuv"
+    },
+    {
+      "_id": "U52BGJsEdCEF3SWT",
+      "name": "Razzi di Segnalazione",
+      "type": "fitting",
+      "img": "icons/sundries/lights/candle-unlit-grey.webp",
+      "sort": 1000000,
+      "system": {
+        "details": "<p>Razzi codificati per colore, destinati a essere sparati in cielo per comunicare scoperte, minacce e posizioni. Per usarli o comprenderli in modo efficace serve almeno un'infarinatura della lingua Pelagico.</p>",
+        "collapsed": false,
+        "ratingMods": [],
+        "stakes": 1,
+        "type": "Moduli Generici",
+        "damaged": false,
+        "track": {
+          "max": ""
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea.ship_aspects.Item.ZqBM6W48YbiwxcIB"
+      },
+      "_key": "!actors.items!DDAolmuKDcmbAyhU.U52BGJsEdCEF3SWT"
+    },
+    {
+      "_id": "2hJp3NTXEtMtHci2",
+      "name": "Officina",
+      "type": "fitting",
+      "img": "icons/tools/hand/rake-stell-grey.webp",
+      "sort": 1100000,
+      "system": {
+        "details": "<p>Una stanza (probabilmente in disordine) con attrezzi da fabbro e da riparazione, oltre a un banco da lavoro meccanico.</p>",
+        "collapsed": false,
+        "ratingMods": [],
+        "stakes": 1,
+        "type": "Cabine Comuni",
+        "damaged": false,
+        "track": {
+          "max": ""
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea.ship_aspects.Item.xLNMrQ3WiWzOpTKX"
+      },
+      "_key": "!actors.items!DDAolmuKDcmbAyhU.2hJp3NTXEtMtHci2"
+    },
+    {
+      "_id": "NCIBO3Keioag8ySQ",
+      "name": "Cambusa",
+      "type": "fitting",
+      "img": "icons/environment/settlement/tavern-tan.webp",
+      "sort": 1200000,
+      "system": {
+        "details": "<p>Uno spazio per riunirsi, cucinare e mangiare, pieno di padelle e pentolame, di solito con un fornello chimico.</p>",
+        "collapsed": false,
+        "ratingMods": [],
+        "stakes": 1,
+        "type": "Cabine Comuni",
+        "damaged": false,
+        "track": {
+          "max": ""
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea.ship_aspects.Item.jSHd0qFVn47cPYeQ"
+      },
+      "_key": "!actors.items!DDAolmuKDcmbAyhU.NCIBO3Keioag8ySQ"
+    },
+    {
+      "_id": "r0uH6tWO1E3S6EIQ",
+      "name": "Torretta ad Arpioni",
+      "type": "fitting",
+      "img": "icons/weapons/polearms/spear-simple-hooked-grey.webp",
+      "sort": 1300000,
+      "system": {
+        "details": "<p>Spara lance uncinate per perforare gli scafi delle navi e le pelli delle creature più grandi. Infligge danni AD Perforanti a impatto totale.</p>",
+        "collapsed": false,
+        "ratingMods": [],
+        "stakes": 2,
+        "type": "Armamenti da Ponte",
+        "damaged": false,
+        "track": {
+          "max": ""
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea.ship_aspects.Item.qIGhNcZivclxASrj"
+      },
+      "_key": "!actors.items!DDAolmuKDcmbAyhU.r0uH6tWO1E3S6EIQ"
+    },
+    {
+      "_id": "RAXVhoj2QOYE9mSe",
+      "name": "Branco di Lemuri",
+      "type": "undercrew",
+      "img": "icons/containers/bags/sack-worn-leather-blue.webp",
+      "sort": 1400000,
+      "system": {
+        "details": "<p>Un gruppo di agili aiutanti che tiene la nave libera dagli insetti più piccoli.</p>",
+        "collapsed": false,
+        "track": {
+          "value": 0,
+          "burn": 0,
+          "max": "3"
+        },
+        "ratingMods": [],
+        "stakes": 1,
+        "type": "Branchi"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea.ship_aspects.Item.6YYDIsURXNiRr95K"
+      },
+      "_key": "!actors.items!DDAolmuKDcmbAyhU.RAXVhoj2QOYE9mSe"
+    }
+  ],
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "skeleton-key",
+      "notes": "<p>Nave d'esempio pronta all'uso per l'equipaggio, se non c'è tempo di crearne una insieme.</p><p><strong>Ciurma:</strong> Lemur Pack – tiene la nave libera dagli insetti.</p><p><strong>Attacchi:</strong> Sawprow (Serrated CQ massiccio) · Underscales (Keen CQ massiccio) · Harpoon Turret (Spike LR massiccio).</p>"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "armaments": [],
+    "outriders": [],
+    "reputations": [],
+    "rooms": [],
+    "cargoPassengers": [],
+    "conditions": [],
+    "ratings": {
+      "armour": {
+        "value": 0,
+        "burn": 0,
+        "max": 1
+      },
+      "saws": {
+        "value": 0,
+        "burn": 0,
+        "max": 1
+      },
+      "seals": {
+        "value": 0,
+        "burn": 0,
+        "max": 1
+      },
+      "speed": {
+        "value": 0,
+        "burn": 0,
+        "max": 1
+      },
+      "stealth": {
+        "value": 0,
+        "burn": 0,
+        "max": 1
+      },
+      "tilt": {
+        "value": 0,
+        "burn": 0,
+        "max": 1
+      },
+      "depth": {
+        "value": 0,
+        "burn": 0,
+        "max": 1
+      }
+    },
+    "stakes": {
+      "value": 15,
+      "max": 15
+    }
+  },
+  "prototypeToken": {
+    "name": "The Skeleton Key",
+    "actorLink": true,
+    "disposition": 1,
+    "texture": {
+      "src": "icons/environment/settlement/watchtower-cliff.webp"
+    }
+  },
+  "_key": "!actors!DDAolmuKDcmbAyhU"
+}

@@ -1,0 +1,24 @@
+{
+  "_id": "tVJveY0dKDITFqpx",
+  "name": "Unsettling Movement",
+  "type": "resource",
+  "img": "icons/magic/perception/eye-slit-red-orange.webp",
+  "folder": "sFlnuYNzNFlwNAU8",
+  "sort": 93000,
+  "system": {
+    "details": "<p>Sussurro: un frammento di conoscenza o di voce. Si consuma per ottenere un aiuto o un'ispirazione legata al suo tema.</p><p><em>Trovato: i pinwolf.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "whisper"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:unsettling-movement"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!tVJveY0dKDITFqpx"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "wildsea-one-armed-scissor",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "description": "The Wildsea – The One-Armed Scissor (IT): modulo avventura per Foundry VTT v14",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "pack": "node tools/pack.mjs",
+    "unpack": "node tools/unpack.mjs",
+    "release": "npm run build && npm run pack"
+  },
+  "devDependencies": {
+    "@foundryvtt/foundryvtt-cli": "^3.0.5"
+  }
+}

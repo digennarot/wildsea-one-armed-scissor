@@ -1,0 +1,57 @@
+{
+  "_id": "IAPGng8ODku1OqTr",
+  "name": "Tzerik Tochiaska",
+  "type": "npc",
+  "img": "icons/environment/people/cleric-grey.webp",
+  "folder": "jsy537D44qBD9Via",
+  "sort": 700000,
+  "system": {
+    "kind": "",
+    "bloodline": "Tzelicrae",
+    "profession": "Contrabbandiere e fornitore di pettegolezzi",
+    "faction": "Three Masks (amico dei Jackalbone)",
+    "appearance": "Pelle di seta e molti arti, giacca voluminosa a più strati, pipa dal lungo cannello",
+    "manner": "Arrogante, distaccato finché non si fa amicizia",
+    "voice": "Preferisce parlare Knock",
+    "personality": "Adora diffondere voci a chi si dimostra un buon pubblico",
+    "description": "<div class=\"oas-box\"><p><strong>Essenziale:</strong> Loro, tzelicrae, probabilmente lo si trova avvolto in una nube di tabacco da acid-pipe nella fumeria</p><p><strong>Specialità:</strong> Conosce le zone pericolose dei dintorni, preferisce parlare Knock</p></div><p>Tzerik non è tipo da sostenere le imprese dei benefattori, ma ama un buon pettegolezzo, soprattutto se in cambio ottiene qualche informazione senza che vengano interrotte le storie che racconta. Gli abitanti di Three Masks conoscono le abitudini da contrabbandiere di Tzerik e chiudono un occhio finché porta merci utili... Ma potrebbero non farlo se sapessero che intrattiene rapporti amichevoli con i Jackalbone, che in passato lo hanno aiutato a contrabbandare merci.</p><p>Dopo il recente terremoto di radici, Tzerik ha visto aumentare le vecchie opere in muratura e i mobili pre-Verdant: qualcosa dalle profondità deve essere stato spinto in superficie.</p>"
+  },
+  "items": [
+    {
+      "_id": "i4RmaKAu9WPremTh",
+      "name": "Scambiare voci",
+      "type": "attribute",
+      "img": "icons/svg/target.svg",
+      "sort": 100000,
+      "system": {
+        "details": "<p>Vuole storie e informazioni nuove, possibilmente in cambio delle sue.</p>",
+        "collapsed": false,
+        "type": "drive"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!IAPGng8ODku1OqTr.i4RmaKAu9WPremTh"
+    }
+  ],
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "tzerik-tochiaska"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Tzerik Tochiaska",
+    "actorLink": true,
+    "disposition": 0,
+    "texture": {
+      "src": "icons/environment/people/cleric-grey.webp"
+    }
+  },
+  "_key": "!actors!IAPGng8ODku1OqTr"
+}

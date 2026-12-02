@@ -1,0 +1,57 @@
+{
+  "_id": "UeqZ6cmfCCg1B3ZN",
+  "name": "Makhis Ahman",
+  "type": "npc",
+  "img": "icons/environment/people/commoner.webp",
+  "folder": "jsy537D44qBD9Via",
+  "sort": 600000,
+  "system": {
+    "kind": "",
+    "bloodline": "Ardent",
+    "profession": "Sovrintendente del molo",
+    "faction": "Three Masks",
+    "appearance": "Barba ispida, occhi gentili, mani segnate da cicatrici",
+    "manner": "Burbero, navigato e colto",
+    "voice": "Parla Chthonic",
+    "personality": "Preoccupato",
+    "description": "<div class=\"oas-box\"><p><strong>Essenziale:</strong> Lui, anziano ardent, probabilmente lo si trova a bere da Polaski's o a lavorare al molo quando l'equipaggio arriva</p><p><strong>Specialità:</strong> Sa molto di libri, di rotte commerciali locali e del passato della One-Armed Scissor, parla Chthonic</p></div><p>Prima di farsi strada fino al ruolo di sovrintendente del molo locale, Makhis era lui stesso un bibliotecario-recuperatore itinerante, costretto a ritirarsi dall'equipaggio della One-Armed Scissor molti anni fa dopo una ferita di cui si rifiuta di parlare nel dettaglio. Chi è esperto potrebbe riconoscere i segni sulle sue mani come ustioni guarite: quale disastro legato al fuoco ha causato il suo allontanamento dalla nave perduta?</p><p>Il suo ritratto è appeso nella cabina del capitano della Scissor: @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.aPYJdTptTFv8bT9Y]{Portrait of Makhis}.</p>"
+  },
+  "items": [
+    {
+      "_id": "BzxjM0oSAcBesAyC",
+      "name": "Riportare a casa la Scissor",
+      "type": "attribute",
+      "img": "icons/svg/target.svg",
+      "sort": 100000,
+      "system": {
+        "details": "<p>La nave-biblioteca è stata la sua vita: vuole sapere che fine ha fatto, e magari che qualcuno la vada a cercare.</p>",
+        "collapsed": false,
+        "type": "drive"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!UeqZ6cmfCCg1B3ZN.BzxjM0oSAcBesAyC"
+    }
+  ],
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "makhis-ahman"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Makhis Ahman",
+    "actorLink": true,
+    "disposition": 0,
+    "texture": {
+      "src": "icons/environment/people/commoner.webp"
+    }
+  },
+  "_key": "!actors!UeqZ6cmfCCg1B3ZN"
+}

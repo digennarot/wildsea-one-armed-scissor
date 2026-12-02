@@ -1,0 +1,24 @@
+{
+  "_id": "6DQcA7NPje8KDfIH",
+  "name": "A Slimy Chart",
+  "type": "resource",
+  "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+  "folder": "sFlnuYNzNFlwNAU8",
+  "sort": 78000,
+  "system": {
+    "details": "<p>Carta nautica: si consuma per scoprire un luogo, una rotta o un segreto delle onde circostanti.</p><p><em>Trovato: la librico ray.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "chart"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:a-slimy-chart"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!6DQcA7NPje8KDfIH"
+}

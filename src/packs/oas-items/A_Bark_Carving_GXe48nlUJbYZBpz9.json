@@ -1,0 +1,24 @@
+{
+  "_id": "GXe48nlUJbYZBpz9",
+  "name": "A Bark Carving",
+  "type": "resource",
+  "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+  "folder": "MLpWiWDlR1NO2Bk7",
+  "sort": 25000,
+  "system": {
+    "details": "<p>Carta nautica: si consuma per scoprire un luogo, una rotta o un segreto delle onde circostanti.</p><p><em>Trovato: le onde attorno a Three Masks.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "chart"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:a-bark-carving"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!GXe48nlUJbYZBpz9"
+}

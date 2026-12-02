@@ -1,0 +1,24 @@
+{
+  "_id": "AQUQE3m9WF0uMK4D",
+  "name": "Rusting Iron Scrap",
+  "type": "resource",
+  "img": "icons/tools/hand/wrench-steel-grey.webp",
+  "folder": "Gzf816dotAuMWvKj",
+  "sort": 50000,
+  "system": {
+    "details": "<p>Materiali di recupero: servono per riparare attrezzatura, creare attrezzatura temporanea o come arma improvvisata.</p><p><em>Trovato: l'attraversamento delle catene della Hanging Manor.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "salvage"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:rusting-iron-scrap"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!AQUQE3m9WF0uMK4D"
+}

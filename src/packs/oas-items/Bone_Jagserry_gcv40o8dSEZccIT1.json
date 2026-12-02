@@ -1,0 +1,24 @@
+{
+  "_id": "gcv40o8dSEZccIT1",
+  "name": "Bone Jagserry",
+  "type": "resource",
+  "img": "icons/tools/hand/wrench-steel-grey.webp",
+  "folder": "sFlnuYNzNFlwNAU8",
+  "sort": 79000,
+  "system": {
+    "details": "<p>Materiali di recupero: servono per riparare attrezzatura, creare attrezzatura temporanea o come arma improvvisata.</p><p><em>Trovato: i Jackalbone Marauders.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "salvage"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:bone-jagserry"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!gcv40o8dSEZccIT1"
+}

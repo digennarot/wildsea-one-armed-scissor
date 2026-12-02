@@ -1,0 +1,24 @@
+{
+  "_id": "chjzeKzc7dmtizAJ",
+  "name": "Librarian Leavings",
+  "type": "resource",
+  "img": "icons/magic/perception/eye-slit-red-orange.webp",
+  "folder": "qjvEMl4D2bsw7UT9",
+  "sort": 8000,
+  "system": {
+    "details": "<p>Sussurro: un frammento di conoscenza o di voce. Si consuma per ottenere un aiuto o un'ispirazione legata al suo tema.</p><p><em>Trovato: Polaski's, Three Masks.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "whisper"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:librarian-leavings"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!chjzeKzc7dmtizAJ"
+}

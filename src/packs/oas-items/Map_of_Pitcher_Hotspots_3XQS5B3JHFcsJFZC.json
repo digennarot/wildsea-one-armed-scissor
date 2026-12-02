@@ -1,0 +1,24 @@
+{
+  "_id": "3XQS5B3JHFcsJFZC",
+  "name": "Map of Pitcher Hotspots",
+  "type": "resource",
+  "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+  "folder": "vptvMd46iZPnG2wr",
+  "sort": 99000,
+  "system": {
+    "details": "<p>Carta nautica: si consuma per scoprire un luogo, una rotta o un segreto delle onde circostanti.</p><p><em>Trovato: The Argument, Port Fyzeo.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "chart"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:map-of-pitcher-hotspots"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!3XQS5B3JHFcsJFZC"
+}

@@ -1,0 +1,116 @@
+{
+  "_id": "M1LPy8HBVNSitRaH",
+  "name": "Hanging Manor – Secondo dado: Caratteristica",
+  "img": "icons/environment/settlement/house-manor.webp",
+  "description": "<p>Generatore di stanze: il secondo dado descrive una caratteristica dell'area.</p>",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "HiQrLPGeTFOfZNJI",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "... punteggiata di scaffali vuoti e armadi saccheggiati...",
+      "description": "",
+      "img": "icons/environment/settlement/house-manor.webp",
+      "range": [
+        1,
+        1
+      ],
+      "_key": "!tables.results!M1LPy8HBVNSitRaH.HiQrLPGeTFOfZNJI"
+    },
+    {
+      "_id": "FehY7XUqLifE36Uk",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "... con una scala rotta in un angolo, che sale a un sottotetto o scende in un seminterrato...",
+      "description": "",
+      "img": "icons/environment/settlement/house-manor.webp",
+      "range": [
+        2,
+        2
+      ],
+      "_key": "!tables.results!M1LPy8HBVNSitRaH.FehY7XUqLifE36Uk"
+    },
+    {
+      "_id": "Rd4vUkPm3M7RLUwt",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "... con un cadavere, un tempo membro dell'equipaggio della Scissor...",
+      "description": "",
+      "img": "icons/environment/settlement/house-manor.webp",
+      "range": [
+        3,
+        3
+      ],
+      "_key": "!tables.results!M1LPy8HBVNSitRaH.Rd4vUkPm3M7RLUwt"
+    },
+    {
+      "_id": "52U3fbunsv18Vh2v",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "... con un enorme buco in una delle pareti, forse causato dai movimenti della librico ray...",
+      "description": "",
+      "img": "icons/environment/settlement/house-manor.webp",
+      "range": [
+        4,
+        4
+      ],
+      "_key": "!tables.results!M1LPy8HBVNSitRaH.52U3fbunsv18Vh2v"
+    },
+    {
+      "_id": "fZq6AO1RPot9lNZj",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "... con ampie finestre di vetro, che offrono una vista sulla villa che si estende attorno a voi e sulle onde sottostanti...",
+      "description": "",
+      "img": "icons/environment/settlement/house-manor.webp",
+      "range": [
+        5,
+        5
+      ],
+      "_key": "!tables.results!M1LPy8HBVNSitRaH.fZq6AO1RPot9lNZj"
+    },
+    {
+      "_id": "iO4AVczB5zeWEWQt",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "... con impronte e segni di trascinamento nella polvere...",
+      "description": "",
+      "img": "icons/environment/settlement/house-manor.webp",
+      "range": [
+        6,
+        6
+      ],
+      "_key": "!tables.results!M1LPy8HBVNSitRaH.iO4AVczB5zeWEWQt"
+    }
+  ],
+  "folder": "1C4nuNFx4l32tAiz",
+  "sort": 600000,
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "manor-feature",
+      "alternatives": {
+        "A": "... fiancheggiata da librerie...",
+        "B": "... con un pavimento scricchiolante e instabile..."
+      }
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!tables!M1LPy8HBVNSitRaH"
+}

@@ -1,0 +1,23 @@
+{
+  "_id": "knHq0L5zsJZePYtI",
+  "name": "Concludere il capolavoro in modo soddisfacente",
+  "type": "attribute",
+  "img": "icons/svg/target.svg",
+  "sort": 200000,
+  "system": {
+    "details": "<p>Drive suggerito per lo Spielographer. Trascinalo sulla scheda del personaggio.</p>",
+    "collapsed": false,
+    "type": "drive"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "drive-masterpiece"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": "C5K0T3Kn0IMHzKrJ",
+  "_key": "!items!knHq0L5zsJZePYtI"
+}

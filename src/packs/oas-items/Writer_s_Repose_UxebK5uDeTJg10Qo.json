@@ -1,0 +1,28 @@
+{
+  "_id": "UxebK5uDeTJg10Qo",
+  "name": "Writer's Repose",
+  "type": "aspect",
+  "img": "icons/sundries/books/book-open-purple.webp",
+  "folder": "C5K0T3Kn0IMHzKrJ",
+  "sort": 40000,
+  "system": {
+    "details": "<p>Ogni volta che aggiungi una casella a un progetto letterario di qualche tipo, o ottieni una risorsa letteraria (come un libro o una carta), elimina un segno di danno da uno dei tuoi tratti.</p>",
+    "collapsed": false,
+    "track": {
+      "value": 0,
+      "burn": 0,
+      "max": 1
+    },
+    "type": "Trait"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "writers-repose"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!UxebK5uDeTJg10Qo"
+}

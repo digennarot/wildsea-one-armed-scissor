@@ -1,0 +1,44 @@
+{
+  "_id": "FxBuDqOpTFSfM64M",
+  "name": "Jackalbone Marauders",
+  "folder": "0xGQSSsofR2gsYsS",
+  "sort": 600000,
+  "pages": [
+    {
+      "_id": "ov9dUjExVLD0jajm",
+      "name": "Jackalbone Marauders",
+      "type": "text",
+      "sort": 100000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><strong>Territorio:</strong> le onde attorno a Three Masks (forse con base nella Hanging Manor). <strong>Obiettivi:</strong> saccheggiare le navi mercantili, contrabbandare carichi illeciti.</p><p>Uniti da legami familiari e dalla disponibilità a piegare la morale tradizionale, i Jackalbone sono predoni di navi e contrabbandieri. Annunciano le incursioni con un caratteristico rullo di tamburi, per permettere ai bersagli di arrendersi senza ferite o di difendersi con onore. Hanno aiutato Tzerik Tochiaska a contrabbandare merci, e in passato hanno molestato sia Three Masks sia la One-Armed Scissor.</p><p>Pericolo: @UUID[Compendium.wildsea-one-armed-scissor.oas-actors.Actor.ekwfzGmbDWc4vQ0n]{Jackalbone Marauders} · Nave: @UUID[Compendium.wildsea-one-armed-scissor.oas-actors.Actor.yv3QsxrB7AhOVKJ7]{The Southern March}.</p><p><em>Trascina questa voce sulla scheda della nave per aggiungere un tracciato reputazione.</em></p>"
+      },
+      "flags": {
+        "wildsea-one-armed-scissor": {
+          "key": "faction"
+        }
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!FxBuDqOpTFSfM64M.ov9dUjExVLD0jajm"
+    }
+  ],
+  "categories": [],
+  "flags": {
+    "wildsea": {
+      "faction": true
+    },
+    "wildsea-one-armed-scissor": {
+      "key": "faction-jackalbone"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!journal!FxBuDqOpTFSfM64M"
+}

@@ -1,0 +1,179 @@
+{
+  "_id": "0I9fHoCUZCZ9015U",
+  "name": "Three Masks",
+  "folder": "OZ0dnn0dxFIosH2k",
+  "sort": 200000,
+  "pages": [
+    {
+      "_id": "nEvFdoB0SCmFUshI",
+      "name": "Three Masks",
+      "type": "image",
+      "sort": 100000,
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "src": "modules/wildsea-one-armed-scissor/assets/art/still-life-charts.webp",
+      "image": {
+        "caption": "Mappe, libri e bussole: il cuore letterario di Three Masks"
+      },
+      "flags": {
+        "wildsea-one-armed-scissor": {
+          "key": "image"
+        }
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!0I9fHoCUZCZ9015U.nEvFdoB0SCmFUshI"
+    },
+    {
+      "_id": "32743Iqk8z5ndEVu",
+      "name": "Arrivo a Three Masks",
+      "type": "text",
+      "sort": 200000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><i class=\"fa-solid fa-map\"></i> <strong>Scena:</strong> @UUID[Compendium.wildsea-one-armed-scissor.oas-scenes.Scene.TIwiRPgXeeqVz5II]{Three Masks}</p><p>Un tranquillo porto su una lingua di terra, con un centinaio di abitanti, Three Masks dipende dalle navi mercantili e dai wildsailor di passaggio per sopravvivere. Pur disponendo di una buona quantità di cibo locale, sotto forma di splineapple raccolti dalle ironroot vicine e di funghi provenienti da una cupa fattoria che corre lungo tutta la parte inferiore della lingua di terra, la loro vera passione è la letteratura, e le rovine delle onde circostanti sembrano fornirne in abbondanza. L'estremità occidentale del paese ospita il molo, mentre il lato sud è dominato dal teschio di un tasso leviatano morto da tempo, usato come base per un edificio imponente.</p><p>Gli abitanti sono un buon miscuglio delle varie stirpi del wildsea, ma ardent, ironbound e tzelicrae sono le più comuni. Quando l'equipaggio arriva, verrà accolto con cortesia da alcuni e con sospetto da altri, a causa della situazione attuale del porto: una delle loro navi mercantili abituali, la One-Armed Scissor, è in ritardo di un mese. Poiché diversi membri dell'equipaggio della Scissor hanno familiari e contatti d'affari a Three Masks, la gente è comprensibilmente preoccupata.</p><h2>Quando l'equipaggio arriva, potreste...</h2><ul><li><strong>Metterli alla prova</strong> quando entrano in porto, con un controllo “casuale” del carico, cercando specificamente libri</li><li><strong>Suggerire</strong> all'equipaggio di esplorare il paese e la lingua di terra dopo l'arrivo, o di parlare con alcuni degli abitanti preoccupati</li><li><strong>Introdurre</strong> l'idea di un senso di inquietudine nella solitamente piacevole cittadina, causato dalla preoccupazione per il ritardo della Scissor</li><li><strong>Agganciarli</strong> al loro arrivo, con @UUID[Compendium.wildsea-one-armed-scissor.oas-actors.Actor.UeqZ6cmfCCg1B3ZN]{Makhis} che li accoglie al molo per chiedere se hanno visto una nave-biblioteca durante i loro viaggi</li><li><strong>Metterli a confronto</strong> con un abitante diffidente, convinto che possano essere predoni o ladri di libri</li></ul><h2>Descrivere Three Masks</h2><ul><li><strong>Vista:</strong> Onde di rami e foglie che frusciano nel vento. Navi nel porto con enormi seghe a prua. Edifici bassi fatti di materiali recuperati (scafi di navi, assi segate grossolanamente, tele tese) resi colorati da murales dipinti. Cittadini ardent, tzelicrae e ironbound intenti alle loro faccende. Un titanico teschio di tasso che segna un'estremità del paese, con sottili sbuffi di fumo che escono da orbite grandi come case.</li><li><strong>Udito:</strong> Conversazioni in Low Sour, Chthonic e Knock. Venditori ambulanti che gridano per attirare o salutare vicini e potenziali clienti. Rami che graffiano contro il molo di rottami metallici. L'onnipresente fruscio delle onde.</li><li><strong>Olfatto:</strong> Funghi che arrostiscono su piastre chimiche. Il pungente aroma agrumato degli splineapple. Legno vecchio e aria fresca. Accenni di olio per macchine dagli ironbound di passaggio.</li><li><strong>Gusto:</strong> La prelibatezza locale è uno spiedino di funghi arrosto servito con salsa di spline, ravvivata da spezie d'importazione. La birra servita da Polaski's è scura come l'inchiostro, amara, e macchia i denti dopo qualche sorso.</li></ul>"
+      },
+      "flags": {
+        "wildsea-one-armed-scissor": {
+          "key": "arrival"
+        }
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!0I9fHoCUZCZ9015U.32743Iqk8z5ndEVu"
+    },
+    {
+      "_id": "KGZ1nCDceRJpS8vv",
+      "name": "The Shattered Socket (Fumeria)",
+      "type": "text",
+      "sort": 300000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"oas-box\">\n<p><strong>Essenziale:</strong> Una fumeria locale ben arredata, un edificio ignifugo fatto per indulgere nei prodotti del tabacco</p>\n<p><strong>Risorse suggerite:</strong> [Sp] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.NgecxSCxLaOgTME6]{Citrus Cheroot}, [Sa] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.Xaeuzm3xzKvgVsDJ]{Acid-Pipe}, [Wh] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.YEPuQZDDpbhD4MN5]{Rootquake Rumours}, [Wh] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.0jvsSjYYCquGs3i7]{Words in Bone}</p>\n<p><strong>Punti d'interesse:</strong> Vetrine color ambra con una varietà di tabacchi commerciati, un gruppo di contadini coperti di terra che discutono del recente terremoto e della nave in ritardo, uno tzelicrae elegantemente vestito che se ne sta disteso un po' in disparte dagli altri avventori (@UUID[Compendium.wildsea-one-armed-scissor.oas-actors.Actor.IAPGng8ODku1OqTr]{Tzerik Tochiaska})</p>\n</div><p>La fumeria di Three Masks è costruita dentro e attorno al teschio di un tasso leviatano senza nome che sporge sul bordo sud del paese. L'interno di osso ingiallito può sembrare un po' macabro a chi viene da insediamenti del wildsea più grandi e urbani, ma qui fuori, sulle onde aperte, è solo un buon uso delle risorse. La fumeria resta vuota per la maggior parte del giorno, a parte qualche scaricatore, ma si riempie nel pomeriggio e la sera, quando i coltivatori di funghi finiscono i loro turni.</p>"
+      },
+      "flags": {
+        "wildsea-one-armed-scissor": {
+          "key": "shattered-socket"
+        }
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!0I9fHoCUZCZ9015U.KGZ1nCDceRJpS8vv"
+    },
+    {
+      "_id": "bh9NoHoQ6cQpZC2f",
+      "name": "Polaski's (Snodo)",
+      "type": "text",
+      "sort": 400000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"oas-box\">\n<p><strong>Essenziale:</strong> Una combinazione di pub/taverna/ufficio postale/biblioteca vicino al molo, frequentata da un misto di abitanti dalla voce sommessa e wildsailor di passaggio in cerca di un drink</p>\n<p><strong>Risorse suggerite:</strong> [Sp] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.WtLujEV9FL0WZutJ]{Slow-Brewed Mushroom Tea}, [Sp] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.JqOPHXPUiq20inKw]{Ink-Black Ale}, [Sa] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.W7KBD9aVG7YW8JOl]{Chipped Amber Mugs}, [Wh] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.chjzeKzc7dmtizAJ]{Librarian Leavings}, [Ch] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.wiZ5cUB3uWeYUABm]{Map of Three Masks}, [Ca] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.3HposQGdzri0nxUh]{Box of Well-Read Books}</p>\n<p><strong>Punti d'interesse:</strong> Un'esposizione di asce appese sopra il bancone, librerie lungo le pareti (molte più di quante se ne aspetterebbe un forestiero), avventori che bevono e leggono</p>\n</div><p>Polaski's è il posto migliore della lingua di terra per ubriacarsi, ma gli abitanti lo fanno di rado: si radunano qui piuttosto per chiacchierare davanti a un tè e leggere tra un turno e l'altro al molo o alla fattoria di funghi. I libri di Polaski's sono comuni, e i biglietti dei prestiti sono appuntati su una delle pareti. Nel locale si respira un senso di pace, venato di preoccupazione ogni volta che gli avventori guardano una serie di scaffali nuovi ma ancora vuoti... Li avevano preparati per la visita annuale della One-Armed Scissor, ma è in ritardo di oltre un mese.</p>"
+      },
+      "flags": {
+        "wildsea-one-armed-scissor": {
+          "key": "polaskis"
+        }
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!0I9fHoCUZCZ9015U.bh9NoHoQ6cQpZC2f"
+    },
+    {
+      "_id": "emB7YmpO8bpfpwCF",
+      "name": "Overlook House (Cartoika)",
+      "type": "text",
+      "sort": 500000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"oas-box\">\n<p><strong>Essenziale:</strong> In pieno centro, circondata da un piccolo giardino di alberi da frutto parassiti, ospita tutte le mappe e le carte nautiche che Three Masks ha raccolto negli anni da rilevamenti e visitatori</p>\n<p><strong>Risorse suggerite:</strong> [Sp] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.Uhec5nLBmfVgl39o]{Parasite Wormapple}, [Sa] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.G90DRxGu47W3QGPu]{Broken Spyglass}, [Sa] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.44iiC6RBH5YGJE07]{Printing Equipment}, [Ch] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.ctsCAiI9MCZpth17]{Map of Local Trade Routes}, [Ch] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.biVIxEDGLFEM0tfN]{Weather-Scarred Chart}, [Ch] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.4CctwVmc7ejtJCBJ]{Annotated Map}, [Ch] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.hiJCDM6k0lEgv0wk]{Ancient Library Index Cards}</p>\n<p><strong>Punti d'interesse:</strong> Scaffali di carte in ordine meticoloso, @UUID[Compendium.wildsea-one-armed-scissor.oas-actors.Actor.HRJzhE0IFvglDzXy]{Old-Spar Lizbeth} (la cartografa locale) alla sua enorme scrivania, una bacheca con le nuove spedizioni di libri, frutta da cogliere liberamente nel giardino circostante</p>\n</div><p>Gli abitanti hanno poco bisogno della cartoika, perché per molti il punto più vicino alle onde che raggiungono è il lavoro nelle fattorie di funghi pesantemente fortificate sotto il paese. Eppure l'edificio è curato con amore, un archivio di informazioni scambiate sulle onde circostanti. Old-Spar Lizbeth è una presenza calma e rassicurante, ansiosa di chiarire che di solito il paese è più allegro.</p>"
+      },
+      "flags": {
+        "wildsea-one-armed-scissor": {
+          "key": "overlook-house"
+        }
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!0I9fHoCUZCZ9015U.emB7YmpO8bpfpwCF"
+    },
+    {
+      "_id": "jqIJtphQMeM6Kjof",
+      "name": "Abitanti notevoli",
+      "type": "text",
+      "sort": 600000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Three Masks conta un centinaio di residenti stabili e un certo numero di wildsailor e mercanti di passaggio, ma le quattro persone seguenti saranno le più utili all'equipaggio in visita.</p><ul>\n<li>@UUID[Compendium.wildsea-one-armed-scissor.oas-actors.Actor.UeqZ6cmfCCg1B3ZN]{Makhis Ahman} – Sovrintendente del molo. Ardent anziano, burbero, navigato e colto; ex bibliotecario-recuperatore della Scissor, con mani segnate da vecchie ustioni.</li>\n<li>@UUID[Compendium.wildsea-one-armed-scissor.oas-actors.Actor.IAPGng8ODku1OqTr]{Tzerik Tochiaska} – Contrabbandiere e fornitore di pettegolezzi. Tzelicrae, arrogante e distaccato; amico dei Jackalbone; ha notato l'aumento di muratura e mobili pre-Verdant dopo il terremoto.</li>\n<li>@UUID[Compendium.wildsea-one-armed-scissor.oas-actors.Actor.HRJzhE0IFvglDzXy]{Old-Spar Lizbeth} – Cartografa. Ironbound massiccia, allegra ma lenta; se le si espone tutto, può ricostruire la posizione della Hanging Manor.</li>\n<li>@UUID[Compendium.wildsea-one-armed-scissor.oas-actors.Actor.KHddkc15ACw5dgJb]{Carshaw} – Guardia della fattoria di funghi. Tzelicrae disperato: sua sorella @UUID[Compendium.wildsea-one-armed-scissor.oas-actors.Actor.Hc8MHxLlBEZc55oW]{Techevez} è un'ingegnera della Scissor.</li>\n</ul>"
+      },
+      "flags": {
+        "wildsea-one-armed-scissor": {
+          "key": "residents"
+        }
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!0I9fHoCUZCZ9015U.jqIJtphQMeM6Kjof"
+    },
+    {
+      "_id": "8yFbYdWrBkJdtBr5",
+      "name": "Istantanee e fili narrativi",
+      "type": "text",
+      "sort": 700000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>I giocatori hanno l'abitudine di puntare dritti all'imprevisto, e per quello non si può pianificare. Ma ciò che potete pianificare in anticipo sono alcuni percorsi probabili che seguiranno, legati ai Punti d'interesse che presentate loro. Con questo in mente...</p><p><strong>Se l'equipaggio beve da Polaski's:</strong> gli abitanti potrebbero interrogarli sulla nave-biblioteca scomparsa. È un buon posto per ottenere informazioni sulla One-Armed Scissor, e magari anche per accettare il compito di cercarla in cambio di una taglia. I twist sulle azioni correlate potrebbero rivelare che uno dei bevitori ha un familiare sulla nave, o che conosce la direzione da cui di solito arriva (riducendo potenzialmente una futura traccia di viaggio).</p><p><strong>Se l'equipaggio visita la fattoria di funghi:</strong> probabilmente troverà @UUID[Compendium.wildsea-one-armed-scissor.oas-actors.Actor.KHddkc15ACw5dgJb]{Carshaw}, che (rendendosi conto che sono wildsailor e non mercanti) li supplicherà di cercare la One-Armed Scissor. I twist sulle azioni correlate potrebbero portare Carshaw ad accompagnarli, a un attacco di @UUID[Compendium.wildsea-one-armed-scissor.oas-actors.Actor.MBrminiXexTT6oDd]{Pinwolf} alla fattoria mentre lui è distratto dall'equipaggio, o forse a informazioni specifiche su uno spazio nascosto all'interno della nave (se dovessero trovarla).</p><p><strong>Se l'equipaggio cerca di partire senza offrire il proprio aiuto:</strong> Carshaw si sarà imbarcato di nascosto sulla loro nave, deciso a convincerli ad aiutare sua sorella. I twist sulle azioni correlate potrebbero riguardare la possibilità di una ricompensa, o un attacco di pinwolf o pirati nel bel mezzo della situazione (che Carshaw aiuterà a respingere come meglio può).</p><p><strong>Se l'equipaggio cerca quante più informazioni possibile sulla One-Armed Scissor:</strong> potrà scoprire i nomi di alcuni membri dell'equipaggio, il fatto che le visite della nave sono state estremamente regolari per anni, lo scopo e la struttura dell'imbarcazione, e storie legate ai libri che ha portato in passato sulla lingua di terra. I twist sulle azioni correlate potrebbero rivelare informazioni nascoste su un contrabbando non librario da parte di un membro dell'equipaggio della Scissor, su spazi segreti all'interno della nave, sui @UUID[Compendium.wildsea-one-armed-scissor.oas-actors.Actor.ekwfzGmbDWc4vQ0n]{Jackalbone Marauders} (una banda di pirati locale che in passato ha molestato sia l'isola sia la nave-biblioteca) e sulla possibilità che il recente terremoto localizzato abbia portato alla luce un tesoro nascosto di letteratura che potrebbe averli trattenuti (anche se probabilmente non per un mese intero).</p>"
+      },
+      "flags": {
+        "wildsea-one-armed-scissor": {
+          "key": "threads"
+        }
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!0I9fHoCUZCZ9015U.8yFbYdWrBkJdtBr5"
+    }
+  ],
+  "categories": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "three-masks"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!journal!0I9fHoCUZCZ9015U"
+}

@@ -1,0 +1,19 @@
+{
+  "_id": "YAs42mCfrrTeUgdc",
+  "name": "Importa l'avventura",
+  "type": "script",
+  "scope": "global",
+  "img": "icons/sundries/documents/document-symbol-eye.webp",
+  "command": "const api = game.modules.get(\"wildsea-one-armed-scissor\")?.api;\nif (!api) return ui.notifications.error(\"Modulo The One-Armed Scissor non attivo.\");\nawait api.importAdventure({ dialog: true });",
+  "folder": "e7L2GcBJkhefh975",
+  "sort": 800000,
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "import"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!macros!YAs42mCfrrTeUgdc"
+}

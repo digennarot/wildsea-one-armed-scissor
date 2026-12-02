@@ -1,0 +1,232 @@
+{
+  "_id": "I0Fai8JUcsCCpMoj",
+  "name": "La One-Armed Scissor",
+  "navName": "La One-Armed Scissor",
+  "navigation": true,
+  "navOrder": 2,
+  "thumb": "modules/wildsea-one-armed-scissor/assets/scenes/scissor-thumb.webp",
+  "width": 2400,
+  "height": 1600,
+  "padding": 0,
+  "grid": {
+    "type": 0,
+    "size": 100
+  },
+  "tokenVision": false,
+  "background": {
+    "src": "modules/wildsea-one-armed-scissor/assets/scenes/scissor.webp",
+    "fit": "fill"
+  },
+  "backgroundColor": "#1a201c",
+  "levels": [
+    {
+      "_id": "QLrDOemNlXnG3OM1",
+      "name": "La One-Armed Scissor",
+      "sort": 0,
+      "elevation": {
+        "bottom": 0
+      },
+      "background": {
+        "src": "modules/wildsea-one-armed-scissor/assets/scenes/scissor.webp",
+        "color": "#1a201c"
+      },
+      "textures": {
+        "fit": "fill"
+      },
+      "flags": {},
+      "_key": "!scenes.levels!I0Fai8JUcsCCpMoj.QLrDOemNlXnG3OM1"
+    }
+  ],
+  "initialLevel": "QLrDOemNlXnG3OM1",
+  "notes": [
+    {
+      "_id": "oOtwxvBH7H0GAxGz",
+      "entryId": "IT0EuTfy7hU543gZ",
+      "pageId": "le6jnOfMxjyLzGiE",
+      "x": 240,
+      "y": 160,
+      "elevation": 0,
+      "sort": 0,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "tint": "#f4ecd6"
+      },
+      "iconSize": 64,
+      "text": "Arrivo alla Scissor",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#f4ecd6",
+      "global": true,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.notes!I0Fai8JUcsCCpMoj.oOtwxvBH7H0GAxGz"
+    },
+    {
+      "_id": "RHbr3KxZqSzMpzUC",
+      "entryId": "IT0EuTfy7hU543gZ",
+      "pageId": "xX80HXENiFr1iXfQ",
+      "x": 672,
+      "y": 128,
+      "elevation": 0,
+      "sort": 1,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "tint": "#f4ecd6"
+      },
+      "iconSize": 64,
+      "text": "Il ponte principale",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#f4ecd6",
+      "global": true,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.notes!I0Fai8JUcsCCpMoj.RHbr3KxZqSzMpzUC"
+    },
+    {
+      "_id": "cK3KpoK4EojrfWeG",
+      "entryId": "IT0EuTfy7hU543gZ",
+      "pageId": "742pglAodnZH0y5A",
+      "x": 1728,
+      "y": 128,
+      "elevation": 0,
+      "sort": 2,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "tint": "#f4ecd6"
+      },
+      "iconSize": 64,
+      "text": "La cabina del capitano",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#f4ecd6",
+      "global": true,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.notes!I0Fai8JUcsCCpMoj.cK3KpoK4EojrfWeG"
+    },
+    {
+      "_id": "jnvoIj6heD3p0BHA",
+      "entryId": "IT0EuTfy7hU543gZ",
+      "pageId": "dVpRWaSaMPWa1Ya5",
+      "x": 2160,
+      "y": 160,
+      "elevation": 0,
+      "sort": 3,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "tint": "#f4ecd6"
+      },
+      "iconSize": 64,
+      "text": "Dov'è la Scissor?",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#f4ecd6",
+      "global": true,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.notes!I0Fai8JUcsCCpMoj.jnvoIj6heD3p0BHA"
+    },
+    {
+      "_id": "sUtTeZEMhDEENm1x",
+      "entryId": "IT0EuTfy7hU543gZ",
+      "pageId": "UhS7yIMkpJXKpamE",
+      "x": 240,
+      "y": 720,
+      "elevation": 0,
+      "sort": 4,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "tint": "#f4ecd6"
+      },
+      "iconSize": 64,
+      "text": "Gli alloggi dell'equipaggio",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#f4ecd6",
+      "global": true,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.notes!I0Fai8JUcsCCpMoj.sUtTeZEMhDEENm1x"
+    },
+    {
+      "_id": "CCarR7fUuxZ0uAmf",
+      "entryId": "IT0EuTfy7hU543gZ",
+      "pageId": "fXC1CiaG5DBRYu3q",
+      "x": 2160,
+      "y": 720,
+      "elevation": 0,
+      "sort": 5,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "tint": "#f4ecd6"
+      },
+      "iconSize": 64,
+      "text": "La stiva",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#f4ecd6",
+      "global": true,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.notes!I0Fai8JUcsCCpMoj.CCarR7fUuxZ0uAmf"
+    },
+    {
+      "_id": "Q4iu1sT2IDXDeIWt",
+      "entryId": "IT0EuTfy7hU543gZ",
+      "pageId": "Ispm2H1YAAawMPh4",
+      "x": 240,
+      "y": 1040,
+      "elevation": 0,
+      "sort": 6,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "tint": "#f4ecd6"
+      },
+      "iconSize": 64,
+      "text": "La sala macchine e la cambusa",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#f4ecd6",
+      "global": true,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.notes!I0Fai8JUcsCCpMoj.Q4iu1sT2IDXDeIWt"
+    },
+    {
+      "_id": "s8Jbb846dLvtUjfL",
+      "entryId": "IT0EuTfy7hU543gZ",
+      "pageId": "lVOGFxSWGA0XC8wA",
+      "x": 2160,
+      "y": 1040,
+      "elevation": 0,
+      "sort": 7,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "tint": "#f4ecd6"
+      },
+      "iconSize": 64,
+      "text": "Istantanee e fili narrativi",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#f4ecd6",
+      "global": true,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.notes!I0Fai8JUcsCCpMoj.s8Jbb846dLvtUjfL"
+    }
+  ],
+  "journal": "IT0EuTfy7hU543gZ",
+  "journalEntryPage": "le6jnOfMxjyLzGiE",
+  "folder": "XhR7uOz3gIaIS5oW",
+  "sort": 300000,
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "scissor"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!scenes!I0Fai8JUcsCCpMoj"
+}

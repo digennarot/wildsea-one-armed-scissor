@@ -1,0 +1,24 @@
+{
+  "_id": "wB7ErHFFEn6pV3vA",
+  "name": "Chilled Muralfruit Coffee",
+  "type": "resource",
+  "img": "icons/consumables/plants/herb-tied-bundle-dried-yellow.webp",
+  "folder": "vptvMd46iZPnG2wr",
+  "sort": 102000,
+  "system": {
+    "details": "<p>La specialità della casa: caffè di muralfruit raffreddato dal vento, sollevando le bottiglie fuori da un buco nel soffitto.</p><p><em>Trovato: Such Great Heights, Port Fyzeo.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "specimen"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:chilled-muralfruit-coffee"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!wB7ErHFFEn6pV3vA"
+}

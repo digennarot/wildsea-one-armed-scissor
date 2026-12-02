@@ -1,0 +1,112 @@
+{
+  "_id": "MzZkxfFrsC2kGkPe",
+  "name": "Risultati di guardia – Pace",
+  "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+  "description": "<p>Risultati di guardia durante il viaggio sulle onde attorno a Three Masks.</p>",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "KA80W91vsbkqxRmd",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "Il lontano luccichio della luce sul metallo: potrebbe essere ciò che state cercando?",
+      "description": "",
+      "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+      "range": [
+        1,
+        1
+      ],
+      "_key": "!tables.results!MzZkxfFrsC2kGkPe.KA80W91vsbkqxRmd"
+    },
+    {
+      "_id": "TnfGuty69ky3hsFx",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "Una nave mercantile incrocia la vostra rotta, carica di pelli di pinwolf e ossa da brodo.",
+      "description": "",
+      "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+      "range": [
+        2,
+        2
+      ],
+      "_key": "!tables.results!MzZkxfFrsC2kGkPe.TnfGuty69ky3hsFx"
+    },
+    {
+      "_id": "oJ7LElQHD31Nchnt",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "Un membro della ciurma si fa avanti, offrendo una carta locale pescata dal fondo del suo zaino.",
+      "description": "",
+      "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+      "range": [
+        3,
+        3
+      ],
+      "_key": "!tables.results!MzZkxfFrsC2kGkPe.oJ7LElQHD31Nchnt"
+    },
+    {
+      "_id": "tk4aKoohoXnMyWqQ",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "Un tallshank disabitato con la corteccia imbrattata degli stessi murales di Three Masks.",
+      "description": "",
+      "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+      "range": [
+        4,
+        4
+      ],
+      "_key": "!tables.results!MzZkxfFrsC2kGkPe.tk4aKoohoXnMyWqQ"
+    },
+    {
+      "_id": "x4JX5k2A37Pn233E",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "Tamburi lontani, che battono senza dubbio un ritmo Jackalbone, ma si stanno allontanando: nessuna minaccia.",
+      "description": "",
+      "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+      "range": [
+        5,
+        5
+      ],
+      "_key": "!tables.results!MzZkxfFrsC2kGkPe.x4JX5k2A37Pn233E"
+    },
+    {
+      "_id": "Zn72axWICtSK5sd2",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "Una cima d'albero avvolta da pergamene di tela stampata, in una scrittura che nessuno dell'equipaggio riconosce.",
+      "description": "",
+      "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+      "range": [
+        6,
+        6
+      ],
+      "_key": "!tables.results!MzZkxfFrsC2kGkPe.Zn72axWICtSK5sd2"
+    }
+  ],
+  "folder": "dnzkXmj9oLqtemHS",
+  "sort": 100000,
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "watch-peace"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!tables!MzZkxfFrsC2kGkPe"
+}

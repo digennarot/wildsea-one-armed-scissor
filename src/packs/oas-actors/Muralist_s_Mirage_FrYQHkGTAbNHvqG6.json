@@ -1,0 +1,220 @@
+{
+  "_id": "FrYQHkGTAbNHvqG6",
+  "name": "Muralist's Mirage",
+  "type": "hazard",
+  "img": "icons/magic/unholy/orb-glowing-purple.webp",
+  "folder": "QlCgghJ2W8zvgd3d",
+  "sort": 500000,
+  "system": {
+    "type": "Malattia",
+    "size": "variable",
+    "traits": "Controlla sempre la copertina interna",
+    "description": "<p>I wildsailor sono gente robusta, ma la minaccia della malattia è sempre presente (soprattutto per gli incauti). Il muralist's mirage è una delle affezioni più rare, con un solo vettore di contagio: la muralfruit, le deliziose bacche che crescono selvatiche sulle onde attorno a Three Masks. Diffuso da un acaro che si nutre esclusivamente di quel frutto, non è mortale e nemmeno doloroso, ma nella situazione sbagliata può essere fonte di seria preoccupazione: un bisogno di storie a contatto con la pelle.</p><p>Usatelo per aggiungere complessità agli incontri legati ai libri e per mettere in pericolo le risorse letterarie a cui l'equipaggio tiene. Tabella: @UUID[Compendium.wildsea-one-armed-scissor.oas-tables.RollTable.YWGbJdAZdMgHXhjV]{Muralfruit – C'è un acaro?}. Tracciato ferita da trascinare sulla scheda: @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.58mlBruXCYoKuPBr]{Muralist's Mirage (ferita)}.</p><h3>Incontri d'esempio</h3><ul></ul>",
+    "sight": [
+      {
+        "id": "f7xZ6k59TYUNJsr4",
+        "text": "Pagine strappate e rilegature vuote"
+      },
+      {
+        "id": "yRA7Hiextn6n4F4A",
+        "text": "Arti avvolti nella letteratura"
+      },
+      {
+        "id": "mbKwoupjBT23M7j3",
+        "text": "Volti contorti dalla confusione"
+      }
+    ],
+    "sound": [],
+    "smell": [
+      {
+        "id": "fr6zKUHdyMWsZU8Z",
+        "text": "Sudore e carta bagnata, l'aroma stantio di vecchio inchiostro di nuovo umido"
+      }
+    ],
+    "taste": [],
+    "touch": []
+  },
+  "items": [
+    {
+      "_id": "2GPTGLVi5Eascedf",
+      "name": "Acari della muralfruit",
+      "type": "attribute",
+      "img": "icons/svg/aura.svg",
+      "sort": 100000,
+      "system": {
+        "details": "<p>Le muralfruit crescono in tutto il thrash di Three Masks e delle onde circostanti: tecnicamente grosse bacche da sbucciare prima di mangiarle. Ogni volta che l'equipaggio ne ingerisce un mazzo, potete tirare di nascosto un d6: con 1 conteneva un acaro attivo, che sopravvive all'ingestione e vive nell'intestino per qualche settimana. Una scena o due dopo compaiono i sintomi: avvisate il giocatore che il personaggio ha contratto una malattia lieve e aggiungete un tracciato ferita da tre o quattro caselle. Ironbound e tzelicrae sono immuni.</p>",
+        "collapsed": false,
+        "type": "aspect"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!FrYQHkGTAbNHvqG6.2GPTGLVi5Eascedf"
+    },
+    {
+      "_id": "P1TvD7mDuGWkxc8W",
+      "name": "Carapace di pagine",
+      "type": "attribute",
+      "img": "icons/svg/aura.svg",
+      "sort": 200000,
+      "system": {
+        "details": "<p>Il primo sintomo: il bisogno di corazzarsi con qualsiasi letteratura a portata di mano. Prima come impulso a tenere in mano libri o mappe (il personaggio segna mire quando non ha in mano un libro, una pergamena o una carta), poi, nei giorni seguenti, come incapacità di dormire o concentrarsi su compiti complessi (cut di uno per la stanchezza in tutto ciò che non riguarda leggere o scrivere). Il cut si evita cedendo all'impulso di strappare pagine o carte e avvolgerle attorno ad arti e gambe, tenute ferme con il sudore o con colla da rilegatura: ogni fasciatura consuma probabilmente una risorsa di carta, come un libro o una carta nautica.</p>",
+        "collapsed": false,
+        "type": "aspect"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!FrYQHkGTAbNHvqG6.P1TvD7mDuGWkxc8W"
+    },
+    {
+      "_id": "GFjmdeuuFuaPW5DC",
+      "name": "Tutto passa",
+      "type": "attribute",
+      "img": "icons/svg/aura.svg",
+      "sort": 300000,
+      "system": {
+        "details": "<p>Il muralist's mirage si cura come qualsiasi altra ferita, con riposo e cure basate sulle risorse. Inoltre, ogni notte passata a dormire stringendo dei libri (o in una pila di libri, se l'equipaggio ne ha una) cura una casella del tracciato ferita.</p>",
+        "collapsed": false,
+        "type": "aspect"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!FrYQHkGTAbNHvqG6.GFjmdeuuFuaPW5DC"
+    },
+    {
+      "_id": "QSLGnUo3OgNf7yB7",
+      "name": "Il terzo sintomo",
+      "type": "attribute",
+      "img": "icons/svg/eye.svg",
+      "sort": 400000,
+      "system": {
+        "details": "<p>Un terzo stadio estremamente raro, più probabile in chi ha un'indole letteraria (un horizoneer o uno spielographer). Il malato non riesce a parlare senza leggere allo stesso tempo, sfogliando pagine per trovare le parole: per qualunque frase più complessa di due parole deve tirare Low Sour (o la lingua parlata) come abilità. Non dura: un paio di scene di sofferenza bruciano l'acaro, curando del tutto il tracciato ferita e ponendo fine all'affezione.</p>",
+        "collapsed": false,
+        "type": "quirk"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!FrYQHkGTAbNHvqG6.QSLGnUo3OgNf7yB7"
+    },
+    {
+      "_id": "9vwu4uLIzwc1IKvK",
+      "name": "Muralfruit Mite",
+      "type": "resource",
+      "img": "icons/consumables/plants/herb-tied-bundle-dried-yellow.webp",
+      "sort": 500000,
+      "system": {
+        "details": "<p>Campione: si può cucinare, usare in alchimia e preparati, o scambiare con chi ne apprezza le proprietà.</p><p><em>Trovato: il Muralist's Mirage.</em></p>",
+        "collapsed": false,
+        "tags": "",
+        "type": "specimen"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea-one-armed-scissor.oas-items.Item.QEKKk1g3KVX9PNQ3"
+      },
+      "_key": "!actors.items!FrYQHkGTAbNHvqG6.9vwu4uLIzwc1IKvK"
+    },
+    {
+      "_id": "Z3jEI4YTCjpNaHgp",
+      "name": "Reformed Pages",
+      "type": "resource",
+      "img": "icons/consumables/plants/herb-tied-bundle-dried-yellow.webp",
+      "sort": 600000,
+      "system": {
+        "details": "<p>Campione: si può cucinare, usare in alchimia e preparati, o scambiare con chi ne apprezza le proprietà.</p><p><em>Trovato: il Muralist's Mirage.</em></p>",
+        "collapsed": false,
+        "tags": "",
+        "type": "specimen"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea-one-armed-scissor.oas-items.Item.ynMxlz695Z7s246I"
+      },
+      "_key": "!actors.items!FrYQHkGTAbNHvqG6.Z3jEI4YTCjpNaHgp"
+    },
+    {
+      "_id": "oQCYyx3Mc1NUfJDk",
+      "name": "Ruined Chart",
+      "type": "resource",
+      "img": "icons/consumables/plants/herb-tied-bundle-dried-yellow.webp",
+      "sort": 700000,
+      "system": {
+        "details": "<p>Campione: si può cucinare, usare in alchimia e preparati, o scambiare con chi ne apprezza le proprietà.</p><p><em>Trovato: il Muralist's Mirage.</em></p>",
+        "collapsed": false,
+        "tags": "",
+        "type": "specimen"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea-one-armed-scissor.oas-items.Item.3zWtHeVeLpMEaJjv"
+      },
+      "_key": "!actors.items!FrYQHkGTAbNHvqG6.oQCYyx3Mc1NUfJDk"
+    },
+    {
+      "_id": "4zipDndpruxOfYpC",
+      "name": "Armoured With Stories",
+      "type": "resource",
+      "img": "icons/magic/perception/eye-slit-red-orange.webp",
+      "sort": 800000,
+      "system": {
+        "details": "<p>Sussurro: un frammento di conoscenza o di voce. Si consuma per ottenere un aiuto o un'ispirazione legata al suo tema.</p><p><em>Trovato: il Muralist's Mirage.</em></p>",
+        "collapsed": false,
+        "tags": "",
+        "type": "whisper"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea-one-armed-scissor.oas-items.Item.CRoEYiL3zj6L2BRk"
+      },
+      "_key": "!actors.items!FrYQHkGTAbNHvqG6.4zipDndpruxOfYpC"
+    }
+  ],
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "muralists-mirage",
+      "components": {
+        "encounters": []
+      }
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Muralist's Mirage",
+    "actorLink": false,
+    "disposition": -1,
+    "texture": {
+      "src": "icons/magic/unholy/orb-glowing-purple.webp"
+    }
+  },
+  "_key": "!actors!FrYQHkGTAbNHvqG6"
+}

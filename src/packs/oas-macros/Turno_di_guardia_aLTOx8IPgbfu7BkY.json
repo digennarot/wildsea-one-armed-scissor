@@ -1,0 +1,19 @@
+{
+  "_id": "aLTOx8IPgbfu7BkY",
+  "name": "Turno di guardia",
+  "type": "script",
+  "scope": "global",
+  "img": "icons/tools/navigation/spyglass-telescope-brass.webp",
+  "command": "const api = game.modules.get(\"wildsea-one-armed-scissor\")?.api;\nif (!api) return ui.notifications.error(\"Modulo The One-Armed Scissor non attivo.\");\n// Chiede quale tabella di guardia usare (Pace, Ordine, Natura).\nconst kind = await foundry.applications.api.DialogV2.wait({\n  window: { title: \"Turno di guardia\" },\n  content: \"<p>Che tipo di risultato di guardia?</p>\",\n  buttons: [\n    { action: \"peace\", label: \"Pace\", icon: \"fa-solid fa-dove\" },\n    { action: \"order\", label: \"Ordine\", icon: \"fa-solid fa-scale-balanced\" },\n    { action: \"nature\", label: \"Natura\", icon: \"fa-solid fa-leaf\" }\n  ],\n  rejectClose: false\n});\nif (kind) await api.Journeys.watch(kind);",
+  "folder": "e7L2GcBJkhefh975",
+  "sort": 300000,
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "watch"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!macros!aLTOx8IPgbfu7BkY"
+}

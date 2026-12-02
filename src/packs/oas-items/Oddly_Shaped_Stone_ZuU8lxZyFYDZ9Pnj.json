@@ -1,0 +1,24 @@
+{
+  "_id": "ZuU8lxZyFYDZ9Pnj",
+  "name": "Oddly-Shaped Stone",
+  "type": "resource",
+  "img": "icons/tools/hand/wrench-steel-grey.webp",
+  "folder": "5x0MNq4ZBCJpIGqG",
+  "sort": 110000,
+  "system": {
+    "details": "<p>Materiali di recupero: servono per riparare attrezzatura, creare attrezzatura temporanea o come arma improvvisata.</p><p><em>Trovato: le Fyzean Pitchers.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "salvage"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:oddly-shaped-stone"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!ZuU8lxZyFYDZ9Pnj"
+}

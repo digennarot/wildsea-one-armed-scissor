@@ -1,0 +1,24 @@
+{
+  "_id": "SV6gWhyp48L6TpxM",
+  "name": "Fresh and Empty Tome",
+  "type": "resource",
+  "img": "icons/tools/hand/wrench-steel-grey.webp",
+  "folder": "vptvMd46iZPnG2wr",
+  "sort": 96000,
+  "system": {
+    "details": "<p>Materiali di recupero: servono per riparare attrezzatura, creare attrezzatura temporanea o come arma improvvisata.</p><p><em>Trovato: The Argument, Port Fyzeo.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "salvage"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:fresh-and-empty-tome"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!SV6gWhyp48L6TpxM"
+}

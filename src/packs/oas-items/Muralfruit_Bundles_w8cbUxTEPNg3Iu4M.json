@@ -1,0 +1,24 @@
+{
+  "_id": "w8cbUxTEPNg3Iu4M",
+  "name": "Muralfruit Bundles",
+  "type": "resource",
+  "img": "icons/consumables/plants/herb-tied-bundle-dried-yellow.webp",
+  "folder": "MLpWiWDlR1NO2Bk7",
+  "sort": 19000,
+  "system": {
+    "details": "<p>Campione: si può cucinare, usare in alchimia e preparati, o scambiare con chi ne apprezza le proprietà.</p><p><em>Trovato: le onde attorno a Three Masks.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "specimen"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:muralfruit-bundles"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!w8cbUxTEPNg3Iu4M"
+}

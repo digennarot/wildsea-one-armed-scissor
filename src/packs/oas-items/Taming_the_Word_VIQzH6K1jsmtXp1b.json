@@ -1,0 +1,28 @@
+{
+  "_id": "VIQzH6K1jsmtXp1b",
+  "name": "Taming the Word",
+  "type": "aspect",
+  "img": "icons/sundries/books/book-embossed-gold-red.webp",
+  "folder": "C5K0T3Kn0IMHzKrJ",
+  "sort": 10000,
+  "system": {
+    "details": "<p>Sei immune alla compulsione e alla confusione arconautica provocate da parole scritte o pronunciate, e resisti a qualsiasi danno o effetto causato dal rilascio di sussurri nel mondo.</p>",
+    "collapsed": false,
+    "track": {
+      "value": 0,
+      "burn": 0,
+      "max": 3
+    },
+    "type": "Trait"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "taming-the-word"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!VIQzH6K1jsmtXp1b"
+}

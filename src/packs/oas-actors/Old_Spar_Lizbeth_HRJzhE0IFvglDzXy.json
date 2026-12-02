@@ -1,0 +1,57 @@
+{
+  "_id": "HRJzhE0IFvglDzXy",
+  "name": "Old-Spar Lizbeth",
+  "type": "npc",
+  "img": "icons/environment/people/spearfighter.webp",
+  "folder": "jsy537D44qBD9Via",
+  "sort": 800000,
+  "system": {
+    "kind": "",
+    "bloodline": "Ironbound",
+    "profession": "Cartografa",
+    "faction": "Three Masks",
+    "appearance": "Muscoli di cime da carrucola e una pelle di assi di scafo inchiodate insieme, una scintilla d'anima tremolante",
+    "manner": "Allegra ma pesantemente lenta",
+    "voice": "",
+    "personality": "Offre consigli gratuitamente",
+    "description": "<div class=\"oas-box\"><p><strong>Essenziale:</strong> Lei, ironbound massiccia, non lascia quasi mai la cartoika (riuscirebbe anche solo a passare dalla porta?)</p><p><strong>Specialità:</strong> Conosce la storia della regione, dispensa mappe e carte utili in cambio di esemplari interessanti, offre consigli gratuitamente</p></div><p>La cartoika non è un edificio molto grande, e la mole di Old-Spar fa sì che non possa fare a meno di incombere, in modo permanente e benintenzionato. Non si cura molto degli abitanti, che hanno poco bisogno di mappe, ma è felice di scambiare conoscenze e merci con i forestieri.</p><p>Lizbeth potrebbe sapere più di quanto pensi, se stimolata con informazioni sul recente terremoto e sulle merci contrabbandate da Tzerik. Potrebbe non aver nemmeno sentito della scomparsa della Scissor... Ma se le si espone tutto, può aiutare l'equipaggio a ricostruire la posizione della Hanging Manor (tracciato di viaggio “Dirigersi alla villa”).</p>"
+  },
+  "items": [
+    {
+      "_id": "p6tBzTvkDmxPgC8P",
+      "name": "Scambiare conoscenza",
+      "type": "attribute",
+      "img": "icons/svg/target.svg",
+      "sort": 100000,
+      "system": {
+        "details": "<p>Mappe e consigli in cambio di esemplari interessanti e notizie dalle onde.</p>",
+        "collapsed": false,
+        "type": "drive"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!HRJzhE0IFvglDzXy.p6tBzTvkDmxPgC8P"
+    }
+  ],
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "old-spar-lizbeth"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Old-Spar Lizbeth",
+    "actorLink": true,
+    "disposition": 0,
+    "texture": {
+      "src": "icons/environment/people/spearfighter.webp"
+    }
+  },
+  "_key": "!actors!HRJzhE0IFvglDzXy"
+}

@@ -1,0 +1,23 @@
+{
+  "_id": "9ewp2swIYDAaUqa0",
+  "name": "Le parole nuotano sulla pagina davanti a te",
+  "type": "attribute",
+  "img": "icons/svg/hazard.svg",
+  "sort": 220000,
+  "system": {
+    "details": "<p>Mire suggerito per lo Spielographer. Trascinalo sulla scheda del personaggio.</p>",
+    "collapsed": false,
+    "type": "mire"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "mire-words-swim"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": "C5K0T3Kn0IMHzKrJ",
+  "_key": "!items!9ewp2swIYDAaUqa0"
+}

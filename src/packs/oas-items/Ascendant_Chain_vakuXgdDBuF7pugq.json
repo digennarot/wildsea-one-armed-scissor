@@ -1,0 +1,28 @@
+{
+  "_id": "vakuXgdDBuF7pugq",
+  "name": "Ascendant Chain",
+  "type": "aspect",
+  "img": "icons/tools/fasteners/chain-steel-grey.webp",
+  "folder": "m5FBCTQpVvsmdNy7",
+  "sort": 200000,
+  "system": {
+    "details": "<p>Un tratto di catena di ferro, robusta nonostante anni di ruggine. Infligge danni Blunt CQ o LR, con impatto aumentato contro bestie e predoni.</p>",
+    "collapsed": false,
+    "track": {
+      "value": 0,
+      "burn": 0,
+      "max": 2
+    },
+    "type": "Gear"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "ascendant-chain"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!vakuXgdDBuF7pugq"
+}

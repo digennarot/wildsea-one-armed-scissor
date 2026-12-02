@@ -1,0 +1,57 @@
+{
+  "_id": "tcgiXeStDvSc1Y8W",
+  "name": "Uageremit Small-Spine",
+  "type": "npc",
+  "img": "icons/environment/people/cleric-grey.webp",
+  "folder": "jsy537D44qBD9Via",
+  "sort": 1300000,
+  "system": {
+    "kind": "",
+    "bloodline": "Ektus",
+    "profession": "Cacciatore di libri",
+    "faction": "The Argument",
+    "appearance": "Una barba di petali ben curata, spine tagliate corte su quasi tutto il corpo tranne la schiena, pantaloni da corsaro a zampa passati di moda da decenni",
+    "manner": "Riservato e distaccato finché non lo si conosce, poi amichevole e appena un po' meno distaccato",
+    "voice": "Poliglotta",
+    "personality": "Altezzoso, ma con le capacità per sostenerlo",
+    "description": "<div class=\"oas-box\"><p><strong>Essenziale:</strong> Lui, ektus tarchiato, attualmente al servizio di The Argument</p><p><strong>Specialità:</strong> Domare bestie ribelli, etichetta piratesca, poliglottismo, armi da fuoco</p></div><p>C'è chi lotta tutta la vita per trovare una nicchia in cui essere rispettato, ma Uageremit sostiene di essere nato con una pistola in una mano e una lista di nomi nell'altra. È un cacciatore di libri: porta a The Argument nuovi tomi dalle onde più lontane e dà la caccia a chi osa rubare loro. Se messo alla prova, ha le capacità per sostenere i suoi modi altezzosi.</p>"
+  },
+  "items": [
+    {
+      "_id": "JRnhfWr5C2WtEXoS",
+      "name": "Recuperare ciò che è stato rubato",
+      "type": "attribute",
+      "img": "icons/svg/target.svg",
+      "sort": 100000,
+      "system": {
+        "details": "<p>Nessun ladro di libri sfugge a lungo a The Argument.</p>",
+        "collapsed": false,
+        "type": "drive"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!tcgiXeStDvSc1Y8W.JRnhfWr5C2WtEXoS"
+    }
+  ],
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "uageremit-small-spine"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Uageremit Small-Spine",
+    "actorLink": true,
+    "disposition": 0,
+    "texture": {
+      "src": "icons/environment/people/cleric-grey.webp"
+    }
+  },
+  "_key": "!actors!tcgiXeStDvSc1Y8W"
+}

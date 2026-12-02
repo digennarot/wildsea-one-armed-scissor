@@ -1,0 +1,9 @@
+<div class="oas-chat oas-chat-encounter">
+  <h3><i class="fa-solid fa-puzzle-piece"></i> {{#if encounter}}{{encounter.label}}{{else}}{{hazard.name}}{{/if}}</h3>
+  {{#if actorLink}}<p>{{actorLink}}</p>{{/if}}
+  {{#if encounter}}<p><em>{{encounter.difficultyLabel}}</em> – {{encounter.summary}}</p>{{/if}}
+  {{#if quirks.length}}<p><strong>{{localize "OAS.Board.quirks"}}:</strong> {{#each quirks}}{{name}}{{#unless @last}}, {{/unless}}{{/each}}</p>{{/if}}
+  {{#if tracks.length}}
+  <ul>{{#each tracks}}<li>{{label}} – {{max}} [{{groups}}]</li>{{/each}}</ul>
+  {{/if}}
+</div>

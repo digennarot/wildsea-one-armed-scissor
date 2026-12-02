@@ -1,0 +1,24 @@
+{
+  "_id": "ZoG0q0mvRZjhRCVn",
+  "name": "Iron Telescope",
+  "type": "resource",
+  "img": "icons/tools/hand/wrench-steel-grey.webp",
+  "folder": "Gzf816dotAuMWvKj",
+  "sort": 53000,
+  "system": {
+    "details": "<p>Materiali di recupero: servono per riparare attrezzatura, creare attrezzatura temporanea o come arma improvvisata.</p><p><em>Trovato: la sala dell'osservatorio della Hanging Manor.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "salvage"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:iron-telescope"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!ZoG0q0mvRZjhRCVn"
+}

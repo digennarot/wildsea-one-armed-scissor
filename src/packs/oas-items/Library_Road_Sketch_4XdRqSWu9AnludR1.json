@@ -1,0 +1,24 @@
+{
+  "_id": "4XdRqSWu9AnludR1",
+  "name": "Library Road Sketch",
+  "type": "resource",
+  "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+  "folder": "sFlnuYNzNFlwNAU8",
+  "sort": 77000,
+  "system": {
+    "details": "<p>Carta nautica: si consuma per scoprire un luogo, una rotta o un segreto delle onde circostanti.</p><p><em>Trovato: la librico ray.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "chart"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:library-road-sketch"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!4XdRqSWu9AnludR1"
+}

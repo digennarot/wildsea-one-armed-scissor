@@ -1,0 +1,24 @@
+{
+  "_id": "0jvsSjYYCquGs3i7",
+  "name": "Words in Bone",
+  "type": "resource",
+  "img": "icons/magic/perception/eye-slit-red-orange.webp",
+  "folder": "qjvEMl4D2bsw7UT9",
+  "sort": 4000,
+  "system": {
+    "details": "<p>Sussurro: un frammento di conoscenza o di voce. Si consuma per ottenere un aiuto o un'ispirazione legata al suo tema.</p><p><em>Trovato: The Shattered Socket, Three Masks.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "whisper"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:words-in-bone"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!0jvsSjYYCquGs3i7"
+}

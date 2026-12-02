@@ -1,0 +1,24 @@
+{
+  "_id": "JqOPHXPUiq20inKw",
+  "name": "Ink-Black Ale",
+  "type": "resource",
+  "img": "icons/consumables/plants/herb-tied-bundle-dried-yellow.webp",
+  "folder": "qjvEMl4D2bsw7UT9",
+  "sort": 6000,
+  "system": {
+    "details": "<p>La birra di Polaski's: scura come l'inchiostro, amara, macchia i denti dopo qualche sorso.</p><p><em>Trovato: Polaski's, Three Masks.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "specimen"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:ink-black-ale"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!JqOPHXPUiq20inKw"
+}

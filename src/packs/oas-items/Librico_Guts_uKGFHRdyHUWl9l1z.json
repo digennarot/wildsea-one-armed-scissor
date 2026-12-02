@@ -1,0 +1,28 @@
+{
+  "_id": "uKGFHRdyHUWl9l1z",
+  "name": "Librico Guts",
+  "type": "aspect",
+  "img": "icons/consumables/food/bowl-stew-tofu-potato-red.webp",
+  "folder": "m5FBCTQpVvsmdNy7",
+  "sort": 100000,
+  "system": {
+    "details": "<p>Hai appreso le vie d'inchiostro della ray, e puoi mangiare carta, colla e polpa di legno senza effetti negativi. Consuma una carta nautica per apprendere un segreto delle onde circostanti.</p>",
+    "collapsed": false,
+    "track": {
+      "value": 0,
+      "burn": 0,
+      "max": 3
+    },
+    "type": "Trait"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "librico-guts"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!uKGFHRdyHUWl9l1z"
+}

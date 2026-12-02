@@ -1,0 +1,561 @@
+{
+  "_id": "MJJhtnQVKARuTTtA",
+  "name": "Fyzean Pitchers",
+  "type": "hazard",
+  "img": "icons/magic/nature/plant-glowing-white-purple.webp",
+  "folder": "QlCgghJ2W8zvgd3d",
+  "sort": 400000,
+  "system": {
+    "type": "Pianta",
+    "size": "huge",
+    "traits": "La gola paziente",
+    "description": "<p>Chiamate come il porto attorno a cui sembrano ammassarsi, queste piante carnivore a otre hanno adattato le loro strategie di caccia per pescare i bocconi più gustosi: mercanti in viaggio e wildsailor incauti carichi di provviste. Perché catturare prede più piccole quando puoi attirare una cornucopia?</p><p>Usate le fyzean pitchers se volete che l'equipaggio affronti una minaccia in agguato, che lo attiri con la promessa di ricco materiale di recupero prima di scattare in un inaspettato movimento predatorio. Prosperano nei dintorni di @UUID[Compendium.wildsea-one-armed-scissor.oas-journals.JournalEntry.EPXb3cZhMoop5nNo]{Port Fyzeo}.</p><h3>Incontri d'esempio</h3><ul><li><strong>La generosità dei fiori</strong> (Più facile): Una singola pitcher attende con il suo bottino in mostra. Si anima quando qualcuno mette piede sul fiore pallido o tocca il mucchio, cercando di intrappolarlo nel sacco digerente. All'interruzione tenta di ritirarsi più in basso nel tangle, portando con sé le prede inghiottite. @Track[3,2]{Fyzean Pitcher – La generosità dei fiori}</li></ul>",
+    "sight": [
+      {
+        "id": "7wID0Z34ssA91Mg0",
+        "text": "Un nido incustodito di cianfrusaglie"
+      },
+      {
+        "id": "WxDj8tHKGqfrfxOt",
+        "text": "Una pianta dal corpo molle coperta da una coltre di foglie mimetiche"
+      },
+      {
+        "id": "YpTboAS8G4aiHMaF",
+        "text": "Un fiore pallido dai petali cadenti"
+      }
+    ],
+    "sound": [
+      {
+        "id": "ROky1JjncWquocFY",
+        "text": "Un'esplosione di fruscii se un marinaio abbocca e si avvicina abbastanza"
+      },
+      {
+        "id": "uFzsDBtqf5oLhkDR",
+        "text": "Il morbido gorgoglio degli acidi gastrici"
+      }
+    ],
+    "smell": [
+      {
+        "id": "6leYqsEYh74k4iK7",
+        "text": "Un insolito sentore acido nell'aria"
+      }
+    ],
+    "taste": [
+      {
+        "id": "cW8Kmp7jqqaRDymD",
+        "text": "Il cuoio di pitcher non è una prelibatezza, ma in caso di bisogno riempie lo stomaco"
+      }
+    ],
+    "touch": []
+  },
+  "items": [
+    {
+      "_id": "i9hJ5Jjdd5VDbXPE",
+      "name": "Restare in agguato",
+      "type": "attribute",
+      "img": "icons/svg/target.svg",
+      "sort": 100000,
+      "system": {
+        "details": "<p>Le fyzean pitchers sono capaci di muoversi, dondolandosi verso le prede che sfuggono alla trappola iniziale, ma preferiscono risparmiare energie. Il loro primo istinto è raccogliere un mucchio di relitti interessanti (spesso presi dai resti di pasti passati) e aspettare che qualche marinaio di passaggio se ne interessi.</p>",
+        "collapsed": false,
+        "type": "drive"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!MJJhtnQVKARuTTtA.i9hJ5Jjdd5VDbXPE"
+    },
+    {
+      "_id": "0unfSpbNx5poeUCt",
+      "name": "Esca spalancata",
+      "type": "attribute",
+      "img": "icons/svg/aura.svg",
+      "sort": 200000,
+      "system": {
+        "details": "<p>La pitcher giace semisepolta nel thrash, con il fiore pallido che fa da coperchio al suo sacco digerente spalancato e colmo di materiali di recupero. Solo quando i marinai si avvicinano abbastanza al bottino per esaminarlo la pianta si mette in movimento.</p>",
+        "collapsed": false,
+        "type": "aspect"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!MJJhtnQVKARuTTtA.0unfSpbNx5poeUCt"
+    },
+    {
+      "_id": "0JhJhQAOtN8MCvKM",
+      "name": "Movimento riflesso",
+      "type": "attribute",
+      "img": "icons/svg/aura.svg",
+      "sort": 300000,
+      "system": {
+        "details": "<p>Chiunque sia vicino al fiore della pitcher rischia di essere inghiottito quando si richiude (con cut sui tiri per evitarlo se il membro dell'equipaggio è sul fiore stesso). Può infliggere lievi danni Blunt CQ, ma la vera minaccia è finire nei succhi sottostanti: danni Acid CQ costanti finché il marinaio resta intrappolato.</p>",
+        "collapsed": false,
+        "type": "aspect"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!MJJhtnQVKARuTTtA.0JhJhQAOtN8MCvKM"
+    },
+    {
+      "_id": "JCnFeDi8Md9uaJMg",
+      "name": "L'affondo",
+      "type": "attribute",
+      "img": "icons/svg/aura.svg",
+      "sort": 400000,
+      "system": {
+        "details": "<p>Se la pitcher non riesce a intrappolare nessuno con il suo attacco, può scattare in avanti aprendo e chiudendo la sua 'bocca', diventando una minaccia mobile e probabilmente infliggendo mire all'equipaggio colto di sorpresa.</p>",
+        "collapsed": false,
+        "type": "aspect"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!MJJhtnQVKARuTTtA.JCnFeDi8Md9uaJMg"
+    },
+    {
+      "_id": "zzbMfDssVFOvZ7rj",
+      "name": "Manto mimetico",
+      "type": "attribute",
+      "img": "icons/svg/aura.svg",
+      "sort": 500000,
+      "system": {
+        "details": "<p>Le azioni per individuare la pitcher che si basano molto su un esame visivo dell'area trattano i conflitti come disastri, grazie a un manto di foglie mimetiche che copre il sacco digerente.</p>",
+        "collapsed": false,
+        "type": "aspect"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!MJJhtnQVKARuTTtA.zzbMfDssVFOvZ7rj"
+    },
+    {
+      "_id": "RTevltdfCmo3X9ch",
+      "name": "Traboccare d'acido",
+      "type": "attribute",
+      "img": "icons/svg/eye.svg",
+      "sort": 600000,
+      "system": {
+        "details": "<p>Lo scatto barcollante della pitcher è accompagnato da un trabocco di acidi interni, che infligge danni Acid CQ da lievi a medi a tutti i marinai vicini.</p>",
+        "collapsed": false,
+        "type": "quirk"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!MJJhtnQVKARuTTtA.RTevltdfCmo3X9ch"
+    },
+    {
+      "_id": "V8ZMa89jnzMKuBcz",
+      "name": "Un vero tesoro delle onde",
+      "type": "attribute",
+      "img": "icons/svg/eye.svg",
+      "sort": 700000,
+      "system": {
+        "details": "<p>Questa pitcher non sa cosa possiede, ma di certo si nutre più spesso delle altre. Aggiungete al suo bottino un singolo pezzo di recupero estremamente desiderabile, scelto in base a ciò che ha interessato l'equipaggio durante lo scenario: da un'arma scintillante dal disegno intricato a un curioso pezzo d'ambra levigata.</p>",
+        "collapsed": false,
+        "type": "quirk"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!MJJhtnQVKARuTTtA.V8ZMa89jnzMKuBcz"
+    },
+    {
+      "_id": "Hok6JxHuxnY0pIjy",
+      "name": "Escrescenze a viticcio",
+      "type": "attribute",
+      "img": "icons/svg/eye.svg",
+      "sort": 800000,
+      "system": {
+        "details": "<p>Un ceppo di fyzean pitcher ha un secondo modo di catturare il cibo: frustare e afferrare con sottili viticci attaccati sotto il coperchio fiorito. Sono facili da spezzare uno per uno, ma in massa possono infliggere danni Blunt LR medi ai bersagli sfortunati che non si liberano in tempo.</p>",
+        "collapsed": false,
+        "type": "quirk"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!MJJhtnQVKARuTTtA.Hok6JxHuxnY0pIjy"
+    },
+    {
+      "_id": "C0H6oZlzqMlQjCB1",
+      "name": "Il vaso rotto",
+      "type": "attribute",
+      "img": "icons/svg/eye.svg",
+      "sort": 900000,
+      "system": {
+        "details": "<p>Alcune pitcher vengono squarciate da uno scontro o da un incidente: ancora spinte ad attirare le prede ma incapaci di digerirle, appassiscono lentamente nell'inattività.</p>",
+        "collapsed": false,
+        "type": "quirk"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!MJJhtnQVKARuTTtA.C0H6oZlzqMlQjCB1"
+    },
+    {
+      "_id": "ID2SEEs1z7tNaaxa",
+      "name": "Sailor's Memento",
+      "type": "resource",
+      "img": "icons/tools/hand/wrench-steel-grey.webp",
+      "sort": 1000000,
+      "system": {
+        "details": "<p>Materiali di recupero: servono per riparare attrezzatura, creare attrezzatura temporanea o come arma improvvisata.</p><p><em>Trovato: le Fyzean Pitchers.</em></p>",
+        "collapsed": false,
+        "tags": "",
+        "type": "salvage"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea-one-armed-scissor.oas-items.Item.m9D5N4eH7KbHu1cB"
+      },
+      "_key": "!actors.items!MJJhtnQVKARuTTtA.ID2SEEs1z7tNaaxa"
+    },
+    {
+      "_id": "uBfINwg34sBHYqg1",
+      "name": "Rusting Jagserry",
+      "type": "resource",
+      "img": "icons/tools/hand/wrench-steel-grey.webp",
+      "sort": 1100000,
+      "system": {
+        "details": "<p>Materiali di recupero: servono per riparare attrezzatura, creare attrezzatura temporanea o come arma improvvisata.</p><p><em>Trovato: le Fyzean Pitchers.</em></p>",
+        "collapsed": false,
+        "tags": "",
+        "type": "salvage"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea-one-armed-scissor.oas-items.Item.DyzsAdsWgAGVWrEG"
+      },
+      "_key": "!actors.items!MJJhtnQVKARuTTtA.uBfINwg34sBHYqg1"
+    },
+    {
+      "_id": "XDhTtZPVDgPknXCN",
+      "name": "Collection of Gleaming Pre-V Coins",
+      "type": "resource",
+      "img": "icons/tools/hand/wrench-steel-grey.webp",
+      "sort": 1200000,
+      "system": {
+        "details": "<p>Materiali di recupero: servono per riparare attrezzatura, creare attrezzatura temporanea o come arma improvvisata.</p><p><em>Trovato: le Fyzean Pitchers.</em></p>",
+        "collapsed": false,
+        "tags": "",
+        "type": "salvage"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea-one-armed-scissor.oas-items.Item.Fj7f5JSzPd2DBW7w"
+      },
+      "_key": "!actors.items!MJJhtnQVKARuTTtA.XDhTtZPVDgPknXCN"
+    },
+    {
+      "_id": "T4OUrgEg1C2gl58w",
+      "name": "Engine Parts",
+      "type": "resource",
+      "img": "icons/tools/hand/wrench-steel-grey.webp",
+      "sort": 1300000,
+      "system": {
+        "details": "<p>Materiali di recupero: servono per riparare attrezzatura, creare attrezzatura temporanea o come arma improvvisata.</p><p><em>Trovato: le Fyzean Pitchers.</em></p>",
+        "collapsed": false,
+        "tags": "",
+        "type": "salvage"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea-one-armed-scissor.oas-items.Item.RADAOqsnISWA22D3"
+      },
+      "_key": "!actors.items!MJJhtnQVKARuTTtA.T4OUrgEg1C2gl58w"
+    },
+    {
+      "_id": "SrcfAZ3buL1ImDnt",
+      "name": "Bolt of Cloth",
+      "type": "resource",
+      "img": "icons/tools/hand/wrench-steel-grey.webp",
+      "sort": 1400000,
+      "system": {
+        "details": "<p>Materiali di recupero: servono per riparare attrezzatura, creare attrezzatura temporanea o come arma improvvisata.</p><p><em>Trovato: le Fyzean Pitchers.</em></p>",
+        "collapsed": false,
+        "tags": "",
+        "type": "salvage"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea-one-armed-scissor.oas-items.Item.Gw5aV6AL165o9Etg"
+      },
+      "_key": "!actors.items!MJJhtnQVKARuTTtA.SrcfAZ3buL1ImDnt"
+    },
+    {
+      "_id": "4VnmmeVAwll7PDLG",
+      "name": "Oddly-Shaped Stone",
+      "type": "resource",
+      "img": "icons/tools/hand/wrench-steel-grey.webp",
+      "sort": 1500000,
+      "system": {
+        "details": "<p>Materiali di recupero: servono per riparare attrezzatura, creare attrezzatura temporanea o come arma improvvisata.</p><p><em>Trovato: le Fyzean Pitchers.</em></p>",
+        "collapsed": false,
+        "tags": "",
+        "type": "salvage"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea-one-armed-scissor.oas-items.Item.ZuU8lxZyFYDZ9Pnj"
+      },
+      "_key": "!actors.items!MJJhtnQVKARuTTtA.4VnmmeVAwll7PDLG"
+    },
+    {
+      "_id": "NI792eHKzRRc6Qus",
+      "name": "Fyzean Stomach Acid",
+      "type": "resource",
+      "img": "icons/consumables/plants/herb-tied-bundle-dried-yellow.webp",
+      "sort": 1600000,
+      "system": {
+        "details": "<p>Campione: si può cucinare, usare in alchimia e preparati, o scambiare con chi ne apprezza le proprietà.</p><p><em>Trovato: le Fyzean Pitchers.</em></p>",
+        "collapsed": false,
+        "tags": "",
+        "type": "specimen"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea-one-armed-scissor.oas-items.Item.OOpRNkGr9ca1qimT"
+      },
+      "_key": "!actors.items!MJJhtnQVKARuTTtA.NI792eHKzRRc6Qus"
+    },
+    {
+      "_id": "DKVWjY6HICV10dSI",
+      "name": "Unlucky Bones",
+      "type": "resource",
+      "img": "icons/consumables/plants/herb-tied-bundle-dried-yellow.webp",
+      "sort": 1700000,
+      "system": {
+        "details": "<p>Campione: si può cucinare, usare in alchimia e preparati, o scambiare con chi ne apprezza le proprietà.</p><p><em>Trovato: le Fyzean Pitchers.</em></p>",
+        "collapsed": false,
+        "tags": "",
+        "type": "specimen"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea-one-armed-scissor.oas-items.Item.i9rAqawP9z5LvoHC"
+      },
+      "_key": "!actors.items!MJJhtnQVKARuTTtA.DKVWjY6HICV10dSI"
+    },
+    {
+      "_id": "yUlDYCZZVCzv7cBl",
+      "name": "Cloak of Pitcher Leaves",
+      "type": "resource",
+      "img": "icons/consumables/plants/herb-tied-bundle-dried-yellow.webp",
+      "sort": 1800000,
+      "system": {
+        "details": "<p>Campione: si può cucinare, usare in alchimia e preparati, o scambiare con chi ne apprezza le proprietà.</p><p><em>Trovato: le Fyzean Pitchers.</em></p>",
+        "collapsed": false,
+        "tags": "",
+        "type": "specimen"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea-one-armed-scissor.oas-items.Item.H1Neiz3k4TnCY6qB"
+      },
+      "_key": "!actors.items!MJJhtnQVKARuTTtA.yUlDYCZZVCzv7cBl"
+    },
+    {
+      "_id": "pzKa17yj0APcjPrq",
+      "name": "Fyzean Lid-Flower",
+      "type": "resource",
+      "img": "icons/consumables/plants/herb-tied-bundle-dried-yellow.webp",
+      "sort": 1900000,
+      "system": {
+        "details": "<p>Campione: si può cucinare, usare in alchimia e preparati, o scambiare con chi ne apprezza le proprietà.</p><p><em>Trovato: le Fyzean Pitchers.</em></p>",
+        "collapsed": false,
+        "tags": "",
+        "type": "specimen"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea-one-armed-scissor.oas-items.Item.a8EJruaNeBUDy0UH"
+      },
+      "_key": "!actors.items!MJJhtnQVKARuTTtA.pzKa17yj0APcjPrq"
+    },
+    {
+      "_id": "yJPTl1HVe5Yyw6k3",
+      "name": "Quietly Does It",
+      "type": "resource",
+      "img": "icons/magic/perception/eye-slit-red-orange.webp",
+      "sort": 2000000,
+      "system": {
+        "details": "<p>Sussurro: un frammento di conoscenza o di voce. Si consuma per ottenere un aiuto o un'ispirazione legata al suo tema.</p><p><em>Trovato: le Fyzean Pitchers.</em></p>",
+        "collapsed": false,
+        "tags": "",
+        "type": "whisper"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea-one-armed-scissor.oas-items.Item.1iIAcLkFiXGlHQgR"
+      },
+      "_key": "!actors.items!MJJhtnQVKARuTTtA.yJPTl1HVe5Yyw6k3"
+    },
+    {
+      "_id": "5df1wKeJIQybAX8D",
+      "name": "The Patience of the Waves",
+      "type": "resource",
+      "img": "icons/magic/perception/eye-slit-red-orange.webp",
+      "sort": 2100000,
+      "system": {
+        "details": "<p>Sussurro: un frammento di conoscenza o di voce. Si consuma per ottenere un aiuto o un'ispirazione legata al suo tema.</p><p><em>Trovato: le Fyzean Pitchers.</em></p>",
+        "collapsed": false,
+        "tags": "",
+        "type": "whisper"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea-one-armed-scissor.oas-items.Item.YH8CULcr2BYqbr9G"
+      },
+      "_key": "!actors.items!MJJhtnQVKARuTTtA.5df1wKeJIQybAX8D"
+    },
+    {
+      "_id": "GtnMaN8h8LO03taa",
+      "name": "A Singed Map",
+      "type": "resource",
+      "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+      "sort": 2200000,
+      "system": {
+        "details": "<p>Carta nautica: si consuma per scoprire un luogo, una rotta o un segreto delle onde circostanti.</p><p><em>Trovato: le Fyzean Pitchers.</em></p>",
+        "collapsed": false,
+        "tags": "",
+        "type": "chart"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea-one-armed-scissor.oas-items.Item.mkZgqHWV57MhUgYj"
+      },
+      "_key": "!actors.items!MJJhtnQVKARuTTtA.GtnMaN8h8LO03taa"
+    },
+    {
+      "_id": "l7Ko3FWlsCLW4jRE",
+      "name": "A Tarnished Brass Chart",
+      "type": "resource",
+      "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+      "sort": 2300000,
+      "system": {
+        "details": "<p>Carta nautica: si consuma per scoprire un luogo, una rotta o un segreto delle onde circostanti.</p><p><em>Trovato: le Fyzean Pitchers.</em></p>",
+        "collapsed": false,
+        "tags": "",
+        "type": "chart"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea-one-armed-scissor.oas-items.Item.u9N3bjt4mdDW1cHE"
+      },
+      "_key": "!actors.items!MJJhtnQVKARuTTtA.l7Ko3FWlsCLW4jRE"
+    }
+  ],
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "fyzean-pitchers",
+      "components": {
+        "encounters": [
+          {
+            "id": "bounty-in-blooms",
+            "label": "La generosità dei fiori",
+            "difficulty": "easier",
+            "summary": "Una singola pitcher attende con il suo bottino in mostra. Si anima quando qualcuno mette piede sul fiore pallido o tocca il mucchio, cercando di intrappolarlo nel sacco digerente. All'interruzione tenta di ritirarsi più in basso nel tangle, portando con sé le prede inghiottite.",
+            "quirks": [],
+            "tracks": [
+              {
+                "id": "pitcher-bounty",
+                "label": "Fyzean Pitcher – La generosità dei fiori",
+                "groups": "3,2",
+                "visibility": "open",
+                "notes": ""
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Fyzean Pitchers",
+    "actorLink": false,
+    "disposition": -1,
+    "texture": {
+      "src": "icons/magic/nature/plant-glowing-white-purple.webp"
+    }
+  },
+  "_key": "!actors!MJJhtnQVKARuTTtA"
+}

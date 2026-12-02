@@ -1,0 +1,28 @@
+{
+  "_id": "yIyVXuqRYVBeU88N",
+  "name": "The Masterpiece",
+  "type": "aspect",
+  "img": "icons/sundries/books/book-worn-brown-grey.webp",
+  "folder": "C5K0T3Kn0IMHzKrJ",
+  "sort": 100000,
+  "system": {
+    "details": "<p>È più di un diario, più di un libro... È una storia vivente di te stesso, della tua nave e dei tuoi compagni. Quando scegli il Capolavoro come aspetto, ottiene due benefici a tua scelta:</p><ul><li><strong>Note a margine:</strong> puoi leggere (ma non parlare) tutte le scritture delle onde fruscianti, come se avessi un'infarinatura di ogni lingua.</li><li><strong>Ricordati di quello:</strong> scegli tra bestie, piante, insetti, costrutti o predoni. Sei immune ai danni (ma non agli effetti associati) del primo attacco della fonte scelta in ogni scena.</li><li><strong>Lo spiel:</strong> conosci le tue storie. Tratta i conflitti come trionfi quando convinci o ti fai amico qualcuno raccontando eventi a cui hai preso parte.</li><li><strong>Aggiungere dettagli al tomo:</strong> ogni volta che un compagno ottiene un sussurro, segna il Capolavoro per ottenere una carta nautica legata a quel sussurro.</li></ul><p></p>",
+    "collapsed": false,
+    "track": {
+      "value": 0,
+      "burn": 0,
+      "max": 3
+    },
+    "type": "Complex Gear"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "the-masterpiece"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!yIyVXuqRYVBeU88N"
+}

@@ -1,0 +1,28 @@
+{
+  "_id": "AGKi7rwTyZ7WfRHl",
+  "name": "We Both Know How This Ends",
+  "type": "aspect",
+  "img": "icons/sundries/books/book-black-grey.webp",
+  "folder": "C5K0T3Kn0IMHzKrJ",
+  "sort": 50000,
+  "system": {
+    "details": "<p>Brucia per permettere a un membro dell'equipaggio a tua scelta di ignorare il cut quando attacca o si difende da un pericolo che hai già incontrato (per la durata di una scena).</p>",
+    "collapsed": false,
+    "track": {
+      "value": 0,
+      "burn": 0,
+      "max": 3
+    },
+    "type": "Trait"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "we-both-know-how-this-ends"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!AGKi7rwTyZ7WfRHl"
+}

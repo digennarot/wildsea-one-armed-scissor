@@ -1,0 +1,24 @@
+{
+  "_id": "wqTUz4dumj0VGVG9",
+  "name": "Abandoned Drum",
+  "type": "resource",
+  "img": "icons/tools/hand/wrench-steel-grey.webp",
+  "folder": "Gzf816dotAuMWvKj",
+  "sort": 68000,
+  "system": {
+    "details": "<p>Materiali di recupero: servono per riparare attrezzatura, creare attrezzatura temporanea o come arma improvvisata.</p><p><em>Trovato: il covo dei Jackalbone nella Hanging Manor.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "salvage"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:abandoned-drum"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!wqTUz4dumj0VGVG9"
+}

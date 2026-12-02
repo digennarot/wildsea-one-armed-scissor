@@ -1,0 +1,5 @@
+node_modules/
+tools/unpacked/
+packs/*/LOCK
+packs/*/LOG*
+*.zip

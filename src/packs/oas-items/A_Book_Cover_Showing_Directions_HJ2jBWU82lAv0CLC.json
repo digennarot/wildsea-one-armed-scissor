@@ -1,0 +1,24 @@
+{
+  "_id": "HJ2jBWU82lAv0CLC",
+  "name": "A Book Cover Showing Directions",
+  "type": "resource",
+  "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+  "folder": "xOWkj8bjyd2mTyyW",
+  "sort": 130000,
+  "system": {
+    "details": "<p>Carta nautica: si consuma per scoprire un luogo, una rotta o un segreto delle onde circostanti.</p><p><em>Trovato: il kit di avvio dello Spielographer.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "chart"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:a-book-cover-showing-directions"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!HJ2jBWU82lAv0CLC"
+}

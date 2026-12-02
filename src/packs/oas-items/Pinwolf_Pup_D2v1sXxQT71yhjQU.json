@@ -1,0 +1,28 @@
+{
+  "_id": "D2v1sXxQT71yhjQU",
+  "name": "Pinwolf Pup",
+  "type": "aspect",
+  "img": "icons/creatures/mammals/wolf-howl-moon-black.webp",
+  "folder": "m5FBCTQpVvsmdNy7",
+  "sort": 400000,
+  "system": {
+    "details": "<p>Non ancora pericoloso... ma un giorno lo sarà. Sa già arrampicarsi con la stessa facilità con cui cammina.</p>",
+    "collapsed": false,
+    "track": {
+      "value": 0,
+      "burn": 0,
+      "max": 3
+    },
+    "type": "Companion"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "pinwolf-pup"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!D2v1sXxQT71yhjQU"
+}

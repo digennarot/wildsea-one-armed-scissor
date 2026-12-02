@@ -1,0 +1,61 @@
+{
+  "OAS": {
+    "Firefly": "La Lucciola",
+    "Difficulty": { "easier": "Più facile", "hard": "Difficile" },
+    "Sense": { "sight": "Vista", "sound": "Udito", "smell": "Olfatto", "taste": "Gusto", "touch": "Tatto" },
+    "Resource": { "salvage": "Materiali di Recupero", "specimen": "Campioni", "whisper": "Sussurri", "chart": "Carte Nautiche", "cargo": "Carico" },
+    "Watch": { "peace": "Guardia: Pace", "order": "Guardia: Ordine", "nature": "Guardia: Natura" },
+    "Manor": { "area": "Area", "feature": "Caratteristica", "challenge": "Sfida o punto d'interesse" },
+    "Board": {
+      "title": "Plancia della Lucciola",
+      "open": "Apri la Plancia",
+      "hint": "Strumenti per la Lucciola: viaggi, incontri componibili e generatore di stanze della Hanging Manor.",
+      "keybinding": "Apri/chiudi la Plancia della Lucciola",
+      "intro": "Componi incontri e tracciati dell'avventura The One-Armed Scissor. I tracciati compaiono nel pannello tracciati di Wildsea.",
+      "refresh": "Ricarica i dati dai compendium",
+      "tabs": { "journey": "Viaggio", "encounters": "Incontri", "manor": "Hanging Manor" },
+      "journeys": "Tracciati di viaggio",
+      "startJourney": "Avvia",
+      "luckRoll": "Tiro di fortuna",
+      "watch": "Risultati di guardia",
+      "quirks": "Stranezze",
+      "compose": "Componi",
+      "composeFree": "Componi il Pericolo con le sole stranezze spuntate, senza tracciati.",
+      "presenceHint": "Mostra in chat i segni della presenza (senza nominare il Pericolo)",
+      "lootHint": "Mostra in chat le risorse raccoglibili",
+      "roomGenerator": "Generatore di stanze (3d6)",
+      "roomHint": "I tre dadi si leggono in ordine: area, caratteristica, sfida. Usa A o B per sostituire un risultato che non si accorda con gli altri.",
+      "generateRoom": "Genera stanza",
+      "manorTracks": "Tracciati della villa",
+      "addTrack": "Aggiungi",
+      "openManor": "Apri il diario della Hanging Manor",
+      "empty": "Nessun dato trovato: verifica che i compendium del modulo siano disponibili."
+    },
+    "Chat": {
+      "presence": "Qualcosa è vicino…",
+      "loot": "Risorse raccoglibili",
+      "room": "Una stanza della Hanging Manor"
+    },
+    "Import": {
+      "title": "The One-Armed Scissor",
+      "content": "Vuoi importare nel mondo l'avventura <em>The One-Armed Scissor</em> (diari, pericoli, PNG, navi, risorse, tabelle e macro)?",
+      "import": "Importa",
+      "later": "Più tardi",
+      "never": "Non chiedere più"
+    },
+    "Settings": {
+      "importPrompt": {
+        "name": "Proponi l'importazione dell'avventura",
+        "hint": "All'avvio, chiede al GM se importare l'avventura nel mondo (una volta per versione del modulo)."
+      }
+    },
+    "Info": { "trackAdded": "Tracciato aggiunto: {label} ({max} caselle)." },
+    "Warn": {
+      "gmOnly": "Solo la Lucciola (GM) può farlo.",
+      "noTrackPanel": "Il pannello tracciati del sistema Wildsea non è disponibile.",
+      "notFound": "Documento non trovato: {uuid}",
+      "noAdventure": "Compendium dell'avventura non trovato.",
+      "wrongSystem": "The One-Armed Scissor richiede il sistema The Wildsea."
+    }
+  }
+}

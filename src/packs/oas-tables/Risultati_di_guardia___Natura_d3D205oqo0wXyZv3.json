@@ -1,0 +1,112 @@
+{
+  "_id": "d3D205oqo0wXyZv3",
+  "name": "Risultati di guardia – Natura",
+  "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+  "description": "<p>Risultati di guardia durante il viaggio sulle onde attorno a Three Masks.</p>",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "xdTWgldRtavpi6Tr",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "Un brontolio dal basso: una tardiva scossa d'assestamento del terremoto del mese scorso, o i primi segnali di un movimento sismico del tutto nuovo?",
+      "description": "",
+      "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+      "range": [
+        1,
+        1
+      ],
+      "_key": "!tables.results!d3D205oqo0wXyZv3.xdTWgldRtavpi6Tr"
+    },
+    {
+      "_id": "KDR9oCsCfa31LIsd",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "Un tallshank lontano con i rami carichi di catene, che oscillano minacciose nel vento.",
+      "description": "",
+      "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+      "range": [
+        2,
+        2
+      ],
+      "_key": "!tables.results!d3D205oqo0wXyZv3.KDR9oCsCfa31LIsd"
+    },
+    {
+      "_id": "PbJxMDEahsfgek4V",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "Una nave dei Jackalbone Marauders irrompe dalla volta vicina, inseguita da un branco di pinwolf ululanti.",
+      "description": "",
+      "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+      "range": [
+        3,
+        3
+      ],
+      "_key": "!tables.results!d3D205oqo0wXyZv3.PbJxMDEahsfgek4V"
+    },
+    {
+      "_id": "I4ndZkT6SHgqJ4wm",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "Un boschetto di alberi di wormapple parassita con i segni di una battaglia recente incisi nei tronchi.",
+      "description": "",
+      "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+      "range": [
+        4,
+        4
+      ],
+      "_key": "!tables.results!d3D205oqo0wXyZv3.I4ndZkT6SHgqJ4wm"
+    },
+    {
+      "_id": "BCgG58MQGpQvoUBB",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "I resti di uno tzelicrae legato con la seta a un ramo sporgente: è stato lasciato qui come punizione, o si è trattato di un qualche atto volontario?",
+      "description": "",
+      "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+      "range": [
+        5,
+        5
+      ],
+      "_key": "!tables.results!d3D205oqo0wXyZv3.BCgG58MQGpQvoUBB"
+    },
+    {
+      "_id": "R1lwABWUzRASWYUj",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "Uccelli dai colori vivaci iniziano ad appollaiarsi sui parapetti della nave, cantando piacevolmente.",
+      "description": "",
+      "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+      "range": [
+        6,
+        6
+      ],
+      "_key": "!tables.results!d3D205oqo0wXyZv3.R1lwABWUzRASWYUj"
+    }
+  ],
+  "folder": "dnzkXmj9oLqtemHS",
+  "sort": 300000,
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "watch-nature"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!tables!d3D205oqo0wXyZv3"
+}

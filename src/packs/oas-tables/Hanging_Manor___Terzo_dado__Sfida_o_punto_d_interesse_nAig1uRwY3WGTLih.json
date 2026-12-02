@@ -1,0 +1,116 @@
+{
+  "_id": "nAig1uRwY3WGTLih",
+  "name": "Hanging Manor – Terzo dado: Sfida o punto d'interesse",
+  "img": "icons/environment/settlement/house-manor.webp",
+  "description": "<p>Generatore di stanze: il terzo dado descrive una possibile sfida o un punto d'interesse.</p>",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "tL6dSuRCE8behj4i",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "... e bava di librico spalmata sul pavimento.",
+      "description": "",
+      "img": "icons/environment/settlement/house-manor.webp",
+      "range": [
+        1,
+        1
+      ],
+      "_key": "!tables.results!nAig1uRwY3WGTLih.tL6dSuRCE8behj4i"
+    },
+    {
+      "_id": "0U3LbXBY1PQJ8gWv",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "... e cumuli di foglie di tallshank mescolate a carta strappata e brandelli di vecchio cuoio.",
+      "description": "",
+      "img": "icons/environment/settlement/house-manor.webp",
+      "range": [
+        2,
+        2
+      ],
+      "_key": "!tables.results!nAig1uRwY3WGTLih.0U3LbXBY1PQJ8gWv"
+    },
+    {
+      "_id": "kGegibYqqj2zJSfP",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "... e tracce di un accampamento dei Jackalbone.",
+      "description": "",
+      "img": "icons/environment/settlement/house-manor.webp",
+      "range": [
+        3,
+        3
+      ],
+      "_key": "!tables.results!nAig1uRwY3WGTLih.kGegibYqqj2zJSfP"
+    },
+    {
+      "_id": "X12U5G8xfy3Zxwas",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "... e un tetto crollato che la lascia aperta al cielo.",
+      "description": "",
+      "img": "icons/environment/settlement/house-manor.webp",
+      "range": [
+        4,
+        4
+      ],
+      "_key": "!tables.results!nAig1uRwY3WGTLih.X12U5G8xfy3Zxwas"
+    },
+    {
+      "_id": "hEKwIri0wBB1CsAq",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "... completamente invasa dalla vegetazione, a causa dei rami che spingono dal tallshank sovrastante.",
+      "description": "",
+      "img": "icons/environment/settlement/house-manor.webp",
+      "range": [
+        5,
+        5
+      ],
+      "_key": "!tables.results!nAig1uRwY3WGTLih.hEKwIri0wBB1CsAq"
+    },
+    {
+      "_id": "TtALwLAcGlFm4Ft3",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "... e un branco di pinwolf addormentati, facili da svegliare.",
+      "description": "",
+      "img": "icons/environment/settlement/house-manor.webp",
+      "range": [
+        6,
+        6
+      ],
+      "_key": "!tables.results!nAig1uRwY3WGTLih.TtALwLAcGlFm4Ft3"
+    }
+  ],
+  "folder": "1C4nuNFx4l32tAiz",
+  "sort": 700000,
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "manor-challenge",
+      "alternatives": {
+        "A": "... e una barricata costruita in fretta in fondo.",
+        "B": "... e pile di libri pre-V negli angoli."
+      }
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!tables!nAig1uRwY3WGTLih"
+}

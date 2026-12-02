@@ -1,0 +1,24 @@
+{
+  "_id": "Uhec5nLBmfVgl39o",
+  "name": "Parasite Wormapple",
+  "type": "resource",
+  "img": "icons/consumables/plants/herb-tied-bundle-dried-yellow.webp",
+  "folder": "qjvEMl4D2bsw7UT9",
+  "sort": 11000,
+  "system": {
+    "details": "<p>Campione: si può cucinare, usare in alchimia e preparati, o scambiare con chi ne apprezza le proprietà.</p><p><em>Trovato: Overlook House, Three Masks.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "specimen"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:parasite-wormapple"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!Uhec5nLBmfVgl39o"
+}

@@ -1,0 +1,24 @@
+{
+  "_id": "w9C1PcaHoTpxpkjN",
+  "name": "Mouldering Pre-V Tomes",
+  "type": "resource",
+  "img": "icons/tools/hand/wrench-steel-grey.webp",
+  "folder": "sFlnuYNzNFlwNAU8",
+  "sort": 72000,
+  "system": {
+    "details": "<p>Materiali di recupero: servono per riparare attrezzatura, creare attrezzatura temporanea o come arma improvvisata.</p><p><em>Trovato: la librico ray.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "salvage"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:mouldering-pre-v-tomes"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!w9C1PcaHoTpxpkjN"
+}

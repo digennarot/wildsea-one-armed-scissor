@@ -1,0 +1,562 @@
+{
+  "_id": "1FGSxGf6PHVXt9kB",
+  "name": "Le parole di un mondo verdant",
+  "img": "icons/sundries/books/book-stack.webp",
+  "description": "<p>Libri e pergamene post-verdant, scritti o stampati negli ultimi secoli, che l'equipaggio può trovare a Port Fyzeo (ad esempio da The Argument). Leggete i due dadi come decine e unità (1-1 … 6-6).</p>",
+  "formula": "(1d6*10)+1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "9z48ouNTIlDzPbB3",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "1-1: Trattato sulle tecniche di caccia al pinwolf",
+      "description": "",
+      "img": "icons/sundries/books/book-stack.webp",
+      "range": [
+        11,
+        11
+      ],
+      "_key": "!tables.results!1FGSxGf6PHVXt9kB.9z48ouNTIlDzPbB3"
+    },
+    {
+      "_id": "Ksry73sRGJLTGPXA",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "1-2: Sull'acqua, e su come raccoglierla",
+      "description": "",
+      "img": "icons/sundries/books/book-stack.webp",
+      "range": [
+        12,
+        12
+      ],
+      "_key": "!tables.results!1FGSxGf6PHVXt9kB.Ksry73sRGJLTGPXA"
+    },
+    {
+      "_id": "APF9LOkRSMpzwmve",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "1-3: Il longjaw: bestia da soma delle onde",
+      "description": "",
+      "img": "icons/sundries/books/book-stack.webp",
+      "range": [
+        13,
+        13
+      ],
+      "_key": "!tables.results!1FGSxGf6PHVXt9kB.APF9LOkRSMpzwmve"
+    },
+    {
+      "_id": "Dvbo8KH1rkIadWQO",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "1-4: Capitaneria efficace",
+      "description": "",
+      "img": "icons/sundries/books/book-stack.webp",
+      "range": [
+        14,
+        14
+      ],
+      "_key": "!tables.results!1FGSxGf6PHVXt9kB.Dvbo8KH1rkIadWQO"
+    },
+    {
+      "_id": "O6tkBFXTNARBHcx7",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "1-5: La conflagrazione, ovvero 'Come cominciò la fine'",
+      "description": "",
+      "img": "icons/sundries/books/book-stack.webp",
+      "range": [
+        15,
+        15
+      ],
+      "_key": "!tables.results!1FGSxGf6PHVXt9kB.O6tkBFXTNARBHcx7"
+    },
+    {
+      "_id": "AGe7L4NjuJgxyrZf",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "1-6: Fisiologia dei gau e pulsioni di sporificazione",
+      "description": "",
+      "img": "icons/sundries/books/book-stack.webp",
+      "range": [
+        16,
+        16
+      ],
+      "_key": "!tables.results!1FGSxGf6PHVXt9kB.AGe7L4NjuJgxyrZf"
+    },
+    {
+      "_id": "txDkxd3oSxrFoNxy",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "2-1: 101 ricette per il char in movimento",
+      "description": "",
+      "img": "icons/sundries/books/book-stack.webp",
+      "range": [
+        21,
+        21
+      ],
+      "_key": "!tables.results!1FGSxGf6PHVXt9kB.txDkxd3oSxrFoNxy"
+    },
+    {
+      "_id": "fvdJU4n4SBSFGkra",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "2-2: I segreti dell'antler: la versione di un mixologo",
+      "description": "",
+      "img": "icons/sundries/books/book-stack.webp",
+      "range": [
+        22,
+        22
+      ],
+      "_key": "!tables.results!1FGSxGf6PHVXt9kB.fvdJU4n4SBSFGkra"
+    },
+    {
+      "_id": "na2CuDzgeLpRSTAR",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "2-3: Trovare il caffè",
+      "description": "",
+      "img": "icons/sundries/books/book-stack.webp",
+      "range": [
+        23,
+        23
+      ],
+      "_key": "!tables.results!1FGSxGf6PHVXt9kB.na2CuDzgeLpRSTAR"
+    },
+    {
+      "_id": "oFvnJwEZrcCA6MJ7",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "2-4: Lievitare: storia del pane selvatico",
+      "description": "",
+      "img": "icons/sundries/books/book-stack.webp",
+      "range": [
+        24,
+        24
+      ],
+      "_key": "!tables.results!1FGSxGf6PHVXt9kB.oFvnJwEZrcCA6MJ7"
+    },
+    {
+      "_id": "h7EWP29W3TecnBVz",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "2-5: I sapori del deserto divorato",
+      "description": "",
+      "img": "icons/sundries/books/book-stack.webp",
+      "range": [
+        25,
+        25
+      ],
+      "_key": "!tables.results!1FGSxGf6PHVXt9kB.h7EWP29W3TecnBVz"
+    },
+    {
+      "_id": "bzBHcngZhe1zegrd",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "2-6: Cucinare con i ragni",
+      "description": "",
+      "img": "icons/sundries/books/book-stack.webp",
+      "range": [
+        26,
+        26
+      ],
+      "_key": "!tables.results!1FGSxGf6PHVXt9kB.bzBHcngZhe1zegrd"
+    },
+    {
+      "_id": "QkrLWefmwYO4jNRq",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "3-1: Terremoti di radici: uno studio nell'oscurità",
+      "description": "",
+      "img": "icons/sundries/books/book-stack.webp",
+      "range": [
+        31,
+        31
+      ],
+      "_key": "!tables.results!1FGSxGf6PHVXt9kB.QkrLWefmwYO4jNRq"
+    },
+    {
+      "_id": "SOniqpAZuLYlgVxg",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "3-2: Il cielo che si oscura: le tempeste viventi e le loro abitudini",
+      "description": "",
+      "img": "icons/sundries/books/book-stack.webp",
+      "range": [
+        32,
+        32
+      ],
+      "_key": "!tables.results!1FGSxGf6PHVXt9kB.SOniqpAZuLYlgVxg"
+    },
+    {
+      "_id": "T4etoJ2nuK9711xa",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "3-3: I vantaggi del surf sui semi",
+      "description": "",
+      "img": "icons/sundries/books/book-stack.webp",
+      "range": [
+        33,
+        33
+      ],
+      "_key": "!tables.results!1FGSxGf6PHVXt9kB.T4etoJ2nuK9711xa"
+    },
+    {
+      "_id": "UYH4yaLR9hdz98iY",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "3-4: Pergamena dell'abbraccio d'inverno",
+      "description": "",
+      "img": "icons/sundries/books/book-stack.webp",
+      "range": [
+        34,
+        34
+      ],
+      "_key": "!tables.results!1FGSxGf6PHVXt9kB.UYH4yaLR9hdz98iY"
+    },
+    {
+      "_id": "hocElABIVrytfokb",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "3-5: I giorni liminali, ovvero 'Tra i quarti'",
+      "description": "",
+      "img": "icons/sundries/books/book-stack.webp",
+      "range": [
+        35,
+        35
+      ],
+      "_key": "!tables.results!1FGSxGf6PHVXt9kB.hocElABIVrytfokb"
+    },
+    {
+      "_id": "We2Nb65sAzq5MVSz",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "3-6: Cavalcare la marea di fioritura",
+      "description": "",
+      "img": "icons/sundries/books/book-stack.webp",
+      "range": [
+        36,
+        36
+      ],
+      "_key": "!tables.results!1FGSxGf6PHVXt9kB.We2Nb65sAzq5MVSz"
+    },
+    {
+      "_id": "sXrjsSC655QAujDK",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "4-1: Padroneggiare la jag-lash in quattordici difficili passi",
+      "description": "",
+      "img": "icons/sundries/books/book-stack.webp",
+      "range": [
+        41,
+        41
+      ],
+      "_key": "!tables.results!1FGSxGf6PHVXt9kB.sXrjsSC655QAujDK"
+    },
+    {
+      "_id": "lHbh9qlvVgIsadxw",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "4-2: Calico slink: minaccia o birbanti?",
+      "description": "",
+      "img": "icons/sundries/books/book-stack.webp",
+      "range": [
+        42,
+        42
+      ],
+      "_key": "!tables.results!1FGSxGf6PHVXt9kB.lHbh9qlvVgIsadxw"
+    },
+    {
+      "_id": "ZpNpSBoBF4P1j9vc",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "4-3: 60 usi non medicinali delle sanguisughe",
+      "description": "",
+      "img": "icons/sundries/books/book-stack.webp",
+      "range": [
+        43,
+        43
+      ],
+      "_key": "!tables.results!1FGSxGf6PHVXt9kB.ZpNpSBoBF4P1j9vc"
+    },
+    {
+      "_id": "2cyNJ1kgiFj7FUvc",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "4-4: Profezie di seta",
+      "description": "",
+      "img": "icons/sundries/books/book-stack.webp",
+      "range": [
+        44,
+        44
+      ],
+      "_key": "!tables.results!1FGSxGf6PHVXt9kB.2cyNJ1kgiFj7FUvc"
+    },
+    {
+      "_id": "AUSjupiEmphVTlsr",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "4-5: Come addestrare il tuo sporehund",
+      "description": "",
+      "img": "icons/sundries/books/book-stack.webp",
+      "range": [
+        45,
+        45
+      ],
+      "_key": "!tables.results!1FGSxGf6PHVXt9kB.AUSjupiEmphVTlsr"
+    },
+    {
+      "_id": "7GymODZ60ipu4uGQ",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "4-6: Dal rottame alla jagserry: guida per l'operaio",
+      "description": "",
+      "img": "icons/sundries/books/book-stack.webp",
+      "range": [
+        46,
+        46
+      ],
+      "_key": "!tables.results!1FGSxGf6PHVXt9kB.7GymODZ60ipu4uGQ"
+    },
+    {
+      "_id": "0CBjkP9MQ9iF5SRC",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "5-1: Comporre poesia in Brasstongue",
+      "description": "",
+      "img": "icons/sundries/books/book-stack.webp",
+      "range": [
+        51,
+        51
+      ],
+      "_key": "!tables.results!1FGSxGf6PHVXt9kB.0CBjkP9MQ9iF5SRC"
+    },
+    {
+      "_id": "WuHXLiFfLUFo3SMa",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "5-2: Il lamento dell'alchimista",
+      "description": "",
+      "img": "icons/sundries/books/book-stack.webp",
+      "range": [
+        52,
+        52
+      ],
+      "_key": "!tables.results!1FGSxGf6PHVXt9kB.WuHXLiFfLUFo3SMa"
+    },
+    {
+      "_id": "kPB6AajJVb0nHiq8",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "5-3: Una fine immeritata: visioni di un futuro ancorato",
+      "description": "",
+      "img": "icons/sundries/books/book-stack.webp",
+      "range": [
+        53,
+        53
+      ],
+      "_key": "!tables.results!1FGSxGf6PHVXt9kB.kPB6AajJVb0nHiq8"
+    },
+    {
+      "_id": "uViNnfLOUiZNwuIy",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "5-4: Sogni nel sonno dorato",
+      "description": "",
+      "img": "icons/sundries/books/book-stack.webp",
+      "range": [
+        54,
+        54
+      ],
+      "_key": "!tables.results!1FGSxGf6PHVXt9kB.uViNnfLOUiZNwuIy"
+    },
+    {
+      "_id": "D3SSJJevUmp8AvZP",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "5-5: Rime in Raka Spit",
+      "description": "",
+      "img": "icons/sundries/books/book-stack.webp",
+      "range": [
+        55,
+        55
+      ],
+      "_key": "!tables.results!1FGSxGf6PHVXt9kB.D3SSJJevUmp8AvZP"
+    },
+    {
+      "_id": "mwz6t2uo3cb3pL3v",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "5-6: Fare amicizia con l'abjad",
+      "description": "",
+      "img": "icons/sundries/books/book-stack.webp",
+      "range": [
+        56,
+        56
+      ],
+      "_key": "!tables.results!1FGSxGf6PHVXt9kB.mwz6t2uo3cb3pL3v"
+    },
+    {
+      "_id": "e2xWjH54cZcmNHzp",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "6-1: Capitan Basch contro le stelle del Segugio d'Argento",
+      "description": "",
+      "img": "icons/sundries/books/book-stack.webp",
+      "range": [
+        61,
+        61
+      ],
+      "_key": "!tables.results!1FGSxGf6PHVXt9kB.e2xWjH54cZcmNHzp"
+    },
+    {
+      "_id": "CJtygTQtM7FlDgpo",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "6-2: Oltre l'ultima collina: un racconto di viaggio",
+      "description": "",
+      "img": "icons/sundries/books/book-stack.webp",
+      "range": [
+        62,
+        62
+      ],
+      "_key": "!tables.results!1FGSxGf6PHVXt9kB.CJtygTQtM7FlDgpo"
+    },
+    {
+      "_id": "YUx8O2PzzGZlOTGn",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "6-3: Mercury (prima tiratura)",
+      "description": "",
+      "img": "icons/sundries/books/book-stack.webp",
+      "range": [
+        63,
+        63
+      ],
+      "_key": "!tables.results!1FGSxGf6PHVXt9kB.YUx8O2PzzGZlOTGn"
+    },
+    {
+      "_id": "bJhv1GqxpS3AsFMY",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "6-4: Ciò che avremmo potuto essere",
+      "description": "",
+      "img": "icons/sundries/books/book-stack.webp",
+      "range": [
+        64,
+        64
+      ],
+      "_key": "!tables.results!1FGSxGf6PHVXt9kB.bJhv1GqxpS3AsFMY"
+    },
+    {
+      "_id": "AdaG8c6yAXMkCX41",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "6-5: Racconti da BRIVIDO per le lunghe notti di guardia",
+      "description": "",
+      "img": "icons/sundries/books/book-stack.webp",
+      "range": [
+        65,
+        65
+      ],
+      "_key": "!tables.results!1FGSxGf6PHVXt9kB.AdaG8c6yAXMkCX41"
+    },
+    {
+      "_id": "0kCHvTD3a7CmVjXQ",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "6-6: Necessità, ovvero 'E poi ne rimase uno'",
+      "description": "",
+      "img": "icons/sundries/books/book-stack.webp",
+      "range": [
+        66,
+        66
+      ],
+      "_key": "!tables.results!1FGSxGf6PHVXt9kB.0kCHvTD3a7CmVjXQ"
+    }
+  ],
+  "folder": "hxniSHx8dDzxZuCd",
+  "sort": 1000000,
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "verdant-words"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!tables!1FGSxGf6PHVXt9kB"
+}

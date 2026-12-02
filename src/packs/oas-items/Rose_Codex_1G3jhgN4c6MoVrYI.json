@@ -1,0 +1,28 @@
+{
+  "_id": "1G3jhgN4c6MoVrYI",
+  "name": "Rose Codex",
+  "type": "aspect",
+  "img": "icons/commodities/stone/boulder-grey.webp",
+  "folder": "C5K0T3Kn0IMHzKrJ",
+  "sort": 70000,
+  "system": {
+    "details": "<p>Una bellissima pietra incisa in più lingue. Usa un compito per studiare il codice e ottieni un rango temporaneo in due lingue a tua scelta finché non usi di nuovo questo aspetto. Se segni il codice durante il compito, anche i tuoi compagni ottengono un rango temporaneo in una di quelle lingue per la stessa durata.</p>",
+    "collapsed": false,
+    "track": {
+      "value": 0,
+      "burn": 0,
+      "max": 2
+    },
+    "type": "Gear"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "rose-codex"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!1G3jhgN4c6MoVrYI"
+}

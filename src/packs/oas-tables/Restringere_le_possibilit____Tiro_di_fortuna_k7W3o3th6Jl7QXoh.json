@@ -1,0 +1,67 @@
+{
+  "_id": "k7W3o3th6Jl7QXoh",
+  "name": "Restringere le possibilità – Tiro di fortuna",
+  "img": "icons/sundries/gaming/dice-runed-brown.webp",
+  "description": "<p>Da tirare a ogni interruzione del tracciato di viaggio “Restringere le possibilità”. Se l'equipaggio arriva alla fine del tracciato trova la nave perduta senza tirare.</p>",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "akJM6b13H39itScM",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "Lì non c'è niente.",
+      "description": "",
+      "img": "icons/sundries/gaming/dice-runed-brown.webp",
+      "range": [
+        1,
+        3
+      ],
+      "_key": "!tables.results!k7W3o3th6Jl7QXoh.akJM6b13H39itScM"
+    },
+    {
+      "_id": "Go4X7zdLp859OXiA",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "Trovano una traccia della One-Armed Scissor.",
+      "description": "",
+      "img": "icons/sundries/gaming/dice-runed-brown.webp",
+      "range": [
+        4,
+        5
+      ],
+      "_key": "!tables.results!k7W3o3th6Jl7QXoh.Go4X7zdLp859OXiA"
+    },
+    {
+      "_id": "ZBBUNY2eErkjZ7Ww",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "La One-Armed Scissor è qui!",
+      "description": "",
+      "img": "icons/sundries/gaming/dice-runed-brown.webp",
+      "range": [
+        6,
+        6
+      ],
+      "_key": "!tables.results!k7W3o3th6Jl7QXoh.ZBBUNY2eErkjZ7Ww"
+    }
+  ],
+  "folder": "dnzkXmj9oLqtemHS",
+  "sort": 400000,
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "narrowing-luck"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!tables!k7W3o3th6Jl7QXoh"
+}

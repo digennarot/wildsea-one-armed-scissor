@@ -1,0 +1,24 @@
+{
+  "_id": "qwX8aAB0JGM4YTUa",
+  "name": "Stories Never End",
+  "type": "resource",
+  "img": "icons/magic/perception/eye-slit-red-orange.webp",
+  "folder": "xOWkj8bjyd2mTyyW",
+  "sort": 128000,
+  "system": {
+    "details": "<p>Sussurro: un frammento di conoscenza o di voce. Si consuma per ottenere un aiuto o un'ispirazione legata al suo tema.</p><p><em>Trovato: il kit di avvio dello Spielographer.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "whisper"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:stories-never-end"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!qwX8aAB0JGM4YTUa"
+}

@@ -1,0 +1,24 @@
+{
+  "_id": "YlOdEbODSKfdVKe9",
+  "name": "Barrel of Takings",
+  "type": "resource",
+  "img": "icons/containers/boxes/crate-reinforced-brown.webp",
+  "folder": "vptvMd46iZPnG2wr",
+  "sort": 95000,
+  "system": {
+    "details": "<p>Un barile di beni materiali messi da parte per la tassa chimica: finirà nelle tramogge del motore che tiene in volo il porto.</p><p><em>Trovato: la tassa chimica di Port Fyzeo.</em></p>",
+    "collapsed": false,
+    "tags": "Carico",
+    "type": ""
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:barrel-of-takings"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!YlOdEbODSKfdVKe9"
+}

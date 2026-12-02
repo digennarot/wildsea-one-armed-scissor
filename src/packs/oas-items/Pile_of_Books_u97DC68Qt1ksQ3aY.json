@@ -1,0 +1,24 @@
+{
+  "_id": "u97DC68Qt1ksQ3aY",
+  "name": "Pile of Books",
+  "type": "resource",
+  "img": "icons/containers/boxes/crate-reinforced-brown.webp",
+  "folder": "sFlnuYNzNFlwNAU8",
+  "sort": 87000,
+  "system": {
+    "details": "<p>Carico: troppo grande per essere portato addosso, viaggia nella stiva della nave e si può commerciare.</p><p><em>Trovato: i Jackalbone Marauders.</em></p>",
+    "collapsed": false,
+    "tags": "Carico",
+    "type": ""
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:pile-of-books"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!u97DC68Qt1ksQ3aY"
+}

@@ -1,0 +1,24 @@
+{
+  "_id": "REuiRP2EuhzYGYbV",
+  "name": "Page-Stuffed Pillow",
+  "type": "resource",
+  "img": "icons/tools/hand/wrench-steel-grey.webp",
+  "folder": "GWdMfd9hzs82W1Dm",
+  "sort": 37000,
+  "system": {
+    "details": "<p>Materiali di recupero: servono per riparare attrezzatura, creare attrezzatura temporanea o come arma improvvisata.</p><p><em>Trovato: gli alloggi dell'equipaggio della One-Armed Scissor.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "salvage"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:page-stuffed-pillow"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!REuiRP2EuhzYGYbV"
+}

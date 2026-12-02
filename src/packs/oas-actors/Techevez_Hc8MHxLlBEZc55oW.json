@@ -1,0 +1,57 @@
+{
+  "_id": "Hc8MHxLlBEZc55oW",
+  "name": "Techevez",
+  "type": "npc",
+  "img": "icons/environment/people/cleric-orange.webp",
+  "folder": "jsy537D44qBD9Via",
+  "sort": 1000000,
+  "system": {
+    "kind": "",
+    "bloodline": "Tzelicrae",
+    "profession": "Ingegnera della One-Armed Scissor",
+    "faction": "Equipaggio della One-Armed Scissor",
+    "appearance": "Simile a Carshaw, ha la pelle di tela e iuta e almeno tre braccia",
+    "manner": "Ferita e spaventata",
+    "voice": "",
+    "personality": "Sollevata nel vedere il fratello (se Carshaw viaggia con l'equipaggio)",
+    "description": "<div class=\"oas-box\"><p><strong>Essenziale:</strong> Lei, tzelicrae, trovata nascosta nella sala macchine o nella stiva (a seconda di cosa si adatta meglio alla narrazione)</p><p><strong>Specialità:</strong> È sulla Scissor da un po' e conosce la nave, forse ha visitato la Hanging Manor</p></div><p><em>Possibile sopravvissuta.</em> Techevez è forse l'ultima sopravvissuta dell'attuale equipaggio della Scissor: è affamata, ferita e nervosa, ma ha anche una buona idea di cosa sia successo alla nave e all'equipaggio. Potrebbe essersi nascosta dai predoni, da un attacco di pinwolf, o perfino da un attacco a caccia di libri da parte della librico ray della villa.</p><p>Nel finale potrebbe trovarsi nel nido della ray: prigioniera, nascosta, o perfino diventata sua amica.</p>"
+  },
+  "items": [
+    {
+      "_id": "nvIleitd29XIFQ6V",
+      "name": "Sopravvivere e tornare a casa",
+      "type": "attribute",
+      "img": "icons/svg/target.svg",
+      "sort": 100000,
+      "system": {
+        "details": "<p>Affamata, ferita e nervosa: vuole uscire viva dalle onde e riabbracciare il fratello.</p>",
+        "collapsed": false,
+        "type": "drive"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!Hc8MHxLlBEZc55oW.nvIleitd29XIFQ6V"
+    }
+  ],
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "techevez"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Techevez",
+    "actorLink": true,
+    "disposition": 0,
+    "texture": {
+      "src": "icons/environment/people/cleric-orange.webp"
+    }
+  },
+  "_key": "!actors!Hc8MHxLlBEZc55oW"
+}

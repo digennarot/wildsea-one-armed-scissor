@@ -1,0 +1,24 @@
+{
+  "_id": "bGHH52cXUcCsYdVC",
+  "name": "Half-Drunk Ale",
+  "type": "resource",
+  "img": "icons/consumables/plants/herb-tied-bundle-dried-yellow.webp",
+  "folder": "GWdMfd9hzs82W1Dm",
+  "sort": 36000,
+  "system": {
+    "details": "<p>Campione: si può cucinare, usare in alchimia e preparati, o scambiare con chi ne apprezza le proprietà.</p><p><em>Trovato: gli alloggi dell'equipaggio della One-Armed Scissor.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "specimen"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:half-drunk-ale"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!bGHH52cXUcCsYdVC"
+}

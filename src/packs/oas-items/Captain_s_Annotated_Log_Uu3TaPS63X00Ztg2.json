@@ -1,0 +1,24 @@
+{
+  "_id": "Uu3TaPS63X00Ztg2",
+  "name": "Captain's Annotated Log",
+  "type": "resource",
+  "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+  "folder": "GWdMfd9hzs82W1Dm",
+  "sort": 35000,
+  "system": {
+    "details": "<p>Il diario di bordo annotato del capitano: rotte, piani futuri e successi passati della nave-biblioteca. Può rivelare la posizione della Hanging Manor.</p><p><em>Trovato: la cabina del capitano della One-Armed Scissor.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "chart"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:captains-annotated-log"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!Uu3TaPS63X00Ztg2"
+}

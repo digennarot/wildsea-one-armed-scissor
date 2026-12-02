@@ -1,0 +1,24 @@
+{
+  "_id": "Wsn1G0gDU07C5uZZ",
+  "name": "Dried Fruit Rations",
+  "type": "resource",
+  "img": "icons/consumables/plants/herb-tied-bundle-dried-yellow.webp",
+  "folder": "GWdMfd9hzs82W1Dm",
+  "sort": 43000,
+  "system": {
+    "details": "<p>Campione: si può cucinare, usare in alchimia e preparati, o scambiare con chi ne apprezza le proprietà.</p><p><em>Trovato: la cambusa della One-Armed Scissor.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "specimen"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:dried-fruit-rations"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!Wsn1G0gDU07C5uZZ"
+}

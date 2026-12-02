@@ -1,0 +1,153 @@
+{
+  "_id": "lJvXeHnyf6EjRqfI",
+  "name": "Le onde circostanti",
+  "folder": "OZ0dnn0dxFIosH2k",
+  "sort": 300000,
+  "pages": [
+    {
+      "_id": "wN4bGqo2Hrfi3wqB",
+      "name": "Descrivere le onde circostanti",
+      "type": "text",
+      "sort": 100000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><i class=\"fa-solid fa-map\"></i> <strong>Scena:</strong> @UUID[Compendium.wildsea-one-armed-scissor.oas-scenes.Scene.GcTx2F8IAKRmsdEC]{Le onde circostanti}</p><blockquote class=\"oas-fiction\"><p>“Preso!”</p><p>La quartiermastro tirò indietro la canna da pesca, e il suo impassibile volto di cactoid riuscì in qualche modo a mostrare qualcosa di simile a un ghigno di eccitazione.</p><p>Qualunque cosa avesse agganciato oppose resistenza, ma alla fine i muscoli vegetali ebbero la meglio: con un fruscio di foglie, uno scricchiolio di rami piegati e un grugnito di sforzo, depose la sua preda sul ponte davanti alla ciurma a bocca aperta.</p><p>“È un... Mmh... Un almanacco di qualche tipo. Chthonic antico, credo. Lo aggiungo alla pila.”</p><p>Lo posò con delicatezza accanto alla collezione di altri tomi al suo fianco.</p><p>“Fanno quattro romanzi, due manuali di istruzioni, una specie di dizionario da chissà-cosa a chissà-dove, e una guida alla... vegetazione, forse?”</p><p>Risistemò gli ami, rilanciò la lenza.</p><p>“Inutile fermarsi adesso!”</p></blockquote><p>Che sia per andare a caccia della One-Armed Scissor o meno, a un certo punto l'equipaggio porterà probabilmente la propria nave sulle onde fruscianti che circondano Three Masks. Lasciare la relativa sicurezza del porto e lanciarsi verso l'ignoto è un'ottima occasione per chiedere ai giocatori cosa provano i loro personaggi nei confronti del wildsea, e quali esperienze particolari hanno vissuto navigando o fendendolo.</p><p>Descriverle bene è importante quanto il porto stesso: prima i giocatori afferrano l'immensità e la varietà della foresta-mondo, prima ragioneranno in termini che li aiuteranno a interagire con l'ambientazione.</p><ul><li><strong>Vista:</strong> Il molo che si allontana dietro la nave, l'orizzonte che si apre. Una scia di rami spezzati che lentamente si ricuciono dietro la nave. Le cime degli alberi che premono contro lo scafo, ondeggiando nel vento. Insetti e uccelli in una danza predatoria. Spore e foglie trascinate dalle raffiche. Il vasto verde ruvido della marea di lignina. Alture e avvallamenti nella volta, e ogni tanto la chioma di un albero che svetta sulle altre, offrendo ombra o un ormeggio sotto grandi rami spessi.</li><li><strong>Udito:</strong> Il rombo del motore di una nave e lo schianto dei rami. Foglie che frusciano, onnipresenti. Richiami di uccelli e ululati lontani. La ciurma che scherza e grida mentre svolge i propri compiti.</li><li><strong>Olfatto:</strong> Polpa di foglie e corteccia ruvida e terrosa. Pungenti note chimiche ogni tanto, quando una sacca di vegetazione intensamente intrisa di crezzerin viene rimestata dal morso della nave. Sterco di lupo e foglie nuove.</li><li><strong>Gusto:</strong> Spore sulla lingua, sgradevolmente vivaci. Agrumi di splineapple nella brezza. Prosciutto di qualche ignota bestia suina, in un panino di segale, condiviso da un membro della ciurma.</li></ul>"
+      },
+      "flags": {
+        "wildsea-one-armed-scissor": {
+          "key": "describe"
+        }
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!lJvXeHnyf6EjRqfI.wN4bGqo2Hrfi3wqB"
+    },
+    {
+      "_id": "J5ZD6K99ezF9FK4J",
+      "name": "Gestire un viaggio",
+      "type": "text",
+      "sort": 200000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Quando l'equipaggio parte, la Lucciola dovrebbe impostare una traccia di viaggio, da riempire compiendo azioni che spingono la nave verso la destinazione scelta (per la maggior parte degli equipaggi sarà probabilmente la direzione da cui la One-Armed Scissor si sarebbe avvicinata a Three Masks). Chi ha approfondito le opzioni dei PNG potrebbe aver ristretto la possibile posizione della Hanging Manor (anche senza sapere ancora se esiste davvero). Potrebbero perfino dirigersi verso una zona di attività piratesca, con l'intenzione di trattare con una banda di Jackalbone Marauders per ottenere più informazioni.</p><p>La lunghezza della traccia dovrebbe dipendere da quanta guida e conoscenza preventiva hanno della destinazione e della zona che attraversano. Un clic su un tracciato lo aggiunge al pannello tracciati.</p><h3>@Track[5,1]{Trovare la One-Armed Scissor}</h3><p>Una traccia di sei caselle, con un'interruzione dopo la quinta, che rappresenta un equipaggio con un'idea approssimativa di dove possa trovarsi la Scissor. Le prime cinque caselle si possono segnare procedendo normalmente, la sesta solo esplorando la zona e usando le proprie abilità o i valori della nave per scovare con successo la nave perduta.</p><h3>@Track[4]{Dirigersi alla villa}</h3><p>Una traccia di quattro caselle, che rappresenta un viaggio breve e diretto alla Hanging Manor (la cui possibile posizione è stata probabilmente fornita da @UUID[Compendium.wildsea-one-armed-scissor.oas-actors.Actor.HRJzhE0IFvglDzXy]{Old-Spar Lizbeth}).</p><h3>@Track[3,3,3]{Restringere le possibilità}</h3><p>Una traccia di nove caselle con un'interruzione ogni tre. Ogni volta che l'equipaggio raggiunge un'interruzione ha trovato una possibile posizione della Scissor, ma è un tiro di fortuna con un d6 a stabilire se si trova lì (@UUID[Compendium.wildsea-one-armed-scissor.oas-tables.RollTable.k7W3o3th6Jl7QXoh]{Restringere le possibilità – Tiro di fortuna}). Con 6 c'è, con 4 o 5 trovano una traccia, con 3, 2 o 1 lì non c'è niente. Se arrivano alla fine della traccia, troveranno la nave perduta senza bisogno di tirare.</p>"
+      },
+      "flags": {
+        "wildsea-one-armed-scissor": {
+          "key": "journey"
+        }
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!lJvXeHnyf6EjRqfI.J5ZD6K99ezF9FK4J"
+    },
+    {
+      "_id": "1oWDQSObPlBatLiX",
+      "name": "Risultati di guardia",
+      "type": "text",
+      "sort": 300000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Tirate su @UUID[Compendium.wildsea-one-armed-scissor.oas-tables.RollTable.MzZkxfFrsC2kGkPe]{Risultati di guardia – Pace}, @UUID[Compendium.wildsea-one-armed-scissor.oas-tables.RollTable.K8KA21IvANa5SHXs]{Risultati di guardia – Ordine} o @UUID[Compendium.wildsea-one-armed-scissor.oas-tables.RollTable.d3D205oqo0wXyZv3]{Risultati di guardia – Natura}, oppure usate la macro “Turno di guardia”.</p><h3>Pace</h3><ol reversed>\n<li>Una cima d'albero avvolta da pergamene di tela stampata, in una scrittura che nessuno dell'equipaggio riconosce.</li>\n<li>Tamburi lontani, che battono senza dubbio un ritmo Jackalbone, ma si stanno allontanando: nessuna minaccia.</li>\n<li>Un tallshank disabitato con la corteccia imbrattata degli stessi murales di Three Masks.</li>\n<li>Un membro della ciurma si fa avanti, offrendo una carta locale pescata dal fondo del suo zaino.</li>\n<li>Una nave mercantile incrocia la vostra rotta, carica di pelli di pinwolf e ossa da brodo.</li>\n<li>Il lontano luccichio della luce sul metallo: potrebbe essere ciò che state cercando?</li>\n</ol><h3>Ordine</h3><ol reversed>\n<li>Una piccola nave-biblioteca di proprietà di un ektus, specializzata nel raccogliere e scambiare carte di regioni lontane.</li>\n<li>Un enorme tesoro di libri antichi, in parte imballati ma abbandonati alle onde.</li>\n<li>Una minuscola lingua di terra, adatta solo a dieci o dodici abitanti, ma la casa costruita sopra è fredda e vuota.</li>\n<li>Un insieme di antiche catene che si snodano tra le cime degli alberi, perfette per impigliare il morso di una nave.</li>\n<li>Tamburi in avvicinamento.</li>\n<li>Un relitto, con il carico scomparso: probabilmente opera dei Jackalbone.</li>\n</ol><h3>Natura</h3><ol reversed>\n<li>Uccelli dai colori vivaci iniziano ad appollaiarsi sui parapetti della nave, cantando piacevolmente.</li>\n<li>I resti di uno tzelicrae legato con la seta a un ramo sporgente: è stato lasciato qui come punizione, o si è trattato di un qualche atto volontario?</li>\n<li>Un boschetto di alberi di wormapple parassita con i segni di una battaglia recente incisi nei tronchi.</li>\n<li>Una nave dei Jackalbone Marauders irrompe dalla volta vicina, inseguita da un branco di pinwolf ululanti.</li>\n<li>Un tallshank lontano con i rami carichi di catene, che oscillano minacciose nel vento.</li>\n<li>Un brontolio dal basso: una tardiva scossa d'assestamento del terremoto del mese scorso, o i primi segnali di un movimento sismico del tutto nuovo?</li>\n</ol>"
+      },
+      "flags": {
+        "wildsea-one-armed-scissor": {
+          "key": "watch"
+        }
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!lJvXeHnyf6EjRqfI.1oWDQSObPlBatLiX"
+    },
+    {
+      "_id": "KmLMFw90BH4OsmLI",
+      "name": "Istantanee e fili narrativi",
+      "type": "text",
+      "sort": 400000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>I viaggi sono una vera finestra sulla natura imprevedibile del wildsea dal punto di vista dei giocatori, ma come Lucciola potete pianificare certi eventi o sfide in cui l'equipaggio si imbatterà probabilmente (in base alla zona che attraversa). Con questo in mente...</p><p><strong>Se l'equipaggio trova risorse:</strong> potrebbe raccogliere [Sp] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.ZiQmm0F4JYJp5djA]{Fresh Splineapples}, [Sp] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.w8cbUxTEPNg3Iu4M]{Muralfruit Bundles}, [Sa] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.KaqhvyYWiiELzEVA]{Ancient Literature}, [Sa] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.ZPFiLFHFJs9lH6AH]{Leather Twists}, [Sa] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.q3uDyvfUI5mowNei]{Binding Glue}, [Wh] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.tVOPwuFcaW0pf5qd]{The Open Waves}, [Wh] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.VTawEazbXVH5oms1]{Words on the Wind}, [Ch] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.GXe48nlUJbYZBpz9]{A Bark Carving} (@UUID[Compendium.wildsea-one-armed-scissor.oas-tables.RollTable.FuNDy1zUwMtUnzDO]{Risorse trovate sulle onde}). I twist potrebbero aggiungere la parola chiave pre-V o Heirloom alle risorse trovate.</p><p><strong>Se l'equipaggio incontra dei pinwolf:</strong> avrà la possibilità di affrontarli o di tirare dritto, ma i @UUID[Compendium.wildsea-one-armed-scissor.oas-actors.Actor.MBrminiXexTT6oDd]{Pinwolf} adorano cacciare: anche se l'equipaggio ignora il possibile incontro, le bestie potrebbero rintracciarlo più avanti nella sessione. I twist sulle azioni correlate potrebbero individuare un pinwolf alfa, sconfiggendo il quale il resto del branco si darebbe alla fuga.</p><p><strong>Se l'equipaggio incontra i Jackalbone Marauders:</strong> probabilmente dovrà combattere, ma non necessariamente. Avvicinarsi con doni o tributi, o semplicemente sembrare una preda che non vale la pena attaccare, può portare a un incontro pacifico con i @UUID[Compendium.wildsea-one-armed-scissor.oas-actors.Actor.ekwfzGmbDWc4vQ0n]{pirati}. I twist sulle azioni correlate potrebbero far sì che i predoni offrano informazioni sulla One-Armed Scissor, o perfino sulla Hanging Manor (se non la state usando come loro base operativa). In alternativa, sconfiggere i predoni potrebbe permettere di saccheggiare una delle loro navi (@UUID[Compendium.wildsea-one-armed-scissor.oas-actors.Actor.yv3QsxrB7AhOVKJ7]{The Southern March}), che potrebbe contenere carte delle onde circostanti aggiornate dopo il terremoto.</p><p><strong>Se l'equipaggio non riesce a trovare la Hanging Manor o la One-Armed Scissor:</strong> potrebbe imbattersi in una nave mercantile proveniente da una delle isole vicine, che potrebbe aver scorto l'uno o l'altro di questi due punti d'interesse nei suoi viaggi (o aver sentito di qualcuno che l'ha fatto). I twist sulle azioni correlate potrebbero portare a bordo dei mercanti un sopravvissuto dell'equipaggio della Scissor come passeggero, o perfino far imbattere l'equipaggio nel cadavere di un membro della nave-biblioteca (forse addirittura la sorella di Carshaw, a seconda del tono della partita), segno che si stanno avvicinando.</p>"
+      },
+      "flags": {
+        "wildsea-one-armed-scissor": {
+          "key": "threads"
+        }
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!lJvXeHnyf6EjRqfI.KmLMFw90BH4OsmLI"
+    }
+  ],
+  "categories": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "waves",
+      "components": {
+        "journeys": [
+          {
+            "id": "find-scissor",
+            "label": "Trovare la One-Armed Scissor",
+            "summary": "Sei caselle con un'interruzione dopo la quinta: le prime cinque si segnano procedendo normalmente, la sesta solo esplorando la zona e usando abilità o valori della nave per scovare la nave perduta.",
+            "track": {
+              "id": "journey-find-scissor",
+              "label": "Viaggio – Trovare la One-Armed Scissor",
+              "groups": "5,1",
+              "visibility": "open",
+              "notes": ""
+            },
+            "luckTable": ""
+          },
+          {
+            "id": "to-manor",
+            "label": "Dirigersi alla villa",
+            "summary": "Viaggio breve e diretto alla Hanging Manor (posizione probabilmente fornita da Old-Spar Lizbeth).",
+            "track": {
+              "id": "journey-to-manor",
+              "label": "Viaggio – Dirigersi alla villa",
+              "groups": "4",
+              "visibility": "open",
+              "notes": ""
+            },
+            "luckTable": ""
+          },
+          {
+            "id": "narrowing",
+            "label": "Restringere le possibilità",
+            "summary": "Nove caselle con un'interruzione ogni tre: a ogni interruzione, tiro di fortuna d6 (6 c'è, 4-5 una traccia, 1-3 niente). Alla fine del tracciato la nave si trova senza tirare.",
+            "track": {
+              "id": "journey-narrowing",
+              "label": "Viaggio – Restringere le possibilità",
+              "groups": "3,3,3",
+              "visibility": "open",
+              "notes": ""
+            },
+            "luckTable": "narrowing-luck"
+          }
+        ]
+      }
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!journal!lJvXeHnyf6EjRqfI"
+}

@@ -1,0 +1,24 @@
+{
+  "_id": "J89bEIJqHmCAqAki",
+  "name": "Jackal-Skin Drums",
+  "type": "resource",
+  "img": "icons/tools/hand/wrench-steel-grey.webp",
+  "folder": "sFlnuYNzNFlwNAU8",
+  "sort": 81000,
+  "system": {
+    "details": "<p>Materiali di recupero: servono per riparare attrezzatura, creare attrezzatura temporanea o come arma improvvisata.</p><p><em>Trovato: i Jackalbone Marauders.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "salvage"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:jackal-skin-drums"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!J89bEIJqHmCAqAki"
+}

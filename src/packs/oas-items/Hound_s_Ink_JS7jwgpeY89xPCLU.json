@@ -1,0 +1,24 @@
+{
+  "_id": "JS7jwgpeY89xPCLU",
+  "name": "Hound's Ink",
+  "type": "resource",
+  "img": "icons/tools/hand/wrench-steel-grey.webp",
+  "folder": "xOWkj8bjyd2mTyyW",
+  "sort": 132000,
+  "system": {
+    "details": "<p>Materiali di recupero: servono per riparare attrezzatura, creare attrezzatura temporanea o come arma improvvisata.</p><p><em>Trovato: il compagno Quillhound.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "salvage"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:hounds-ink"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!JS7jwgpeY89xPCLU"
+}

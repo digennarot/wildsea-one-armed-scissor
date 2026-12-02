@@ -1,0 +1,57 @@
+{
+  "_id": "Gy5RVy5DuagIVbA0",
+  "name": "Zendai Deeps",
+  "type": "npc",
+  "img": "icons/environment/people/commoner.webp",
+  "folder": "jsy537D44qBD9Via",
+  "sort": 1200000,
+  "system": {
+    "kind": "",
+    "bloodline": "Mothryn",
+    "profession": "Gruista",
+    "faction": "Port Fyzeo",
+    "appearance": "Completamente senz'ali, mai vista senza un libro in mano",
+    "manner": "Affascinante e con gli occhi che brillano",
+    "voice": "",
+    "personality": "Sogna di salpare come char",
+    "description": "<div class=\"oas-box\"><p><strong>Essenziale:</strong> Lei, giovane mothryn, si trova a sollevare le navi dalle onde fino ai moli</p><p><strong>Specialità:</strong> Meccanismi complessi, costruzione navale, pettegolezzi locali, ricette di terre lontane</p></div><p>Zendai ha grandi sogni, che vanno ben oltre il sollevare navi nei loro alloggiamenti: vuole essere a bordo quando una nave salpa, idealmente come char. Non è la mancanza di una formazione a trattenerla, ma la paura che, se dovesse reimpuparsi, dimenticherebbe del tutto la sua casa a Fyzeo. La sua conoscenza culinaria è notevole per qualcuno che non ha mai messo piede in una cucina diversa dalla propria: l'equipaggio che la prende a bordo come passeggera si ritroverà con una cuoca con cui fare i conti.</p>"
+  },
+  "items": [
+    {
+      "_id": "2Kajr3E89IitADJH",
+      "name": "Salpare come char",
+      "type": "attribute",
+      "img": "icons/svg/target.svg",
+      "sort": 100000,
+      "system": {
+        "details": "<p>Vuole lasciare Fyzeo su una nave, senza dimenticare la sua casa.</p>",
+        "collapsed": false,
+        "type": "drive"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!Gy5RVy5DuagIVbA0.2Kajr3E89IitADJH"
+    }
+  ],
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "zendai-deeps"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Zendai Deeps",
+    "actorLink": true,
+    "disposition": 0,
+    "texture": {
+      "src": "icons/environment/people/commoner.webp"
+    }
+  },
+  "_key": "!actors!Gy5RVy5DuagIVbA0"
+}

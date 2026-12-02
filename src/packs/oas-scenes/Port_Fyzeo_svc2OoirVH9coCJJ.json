@@ -1,0 +1,210 @@
+{
+  "_id": "svc2OoirVH9coCJJ",
+  "name": "Port Fyzeo",
+  "navName": "Port Fyzeo",
+  "navigation": true,
+  "navOrder": 4,
+  "thumb": "modules/wildsea-one-armed-scissor/assets/scenes/fyzeo-thumb.webp",
+  "width": 2400,
+  "height": 1600,
+  "padding": 0,
+  "grid": {
+    "type": 0,
+    "size": 100
+  },
+  "tokenVision": false,
+  "background": {
+    "src": "modules/wildsea-one-armed-scissor/assets/scenes/fyzeo.webp",
+    "fit": "fill"
+  },
+  "backgroundColor": "#1a201c",
+  "levels": [
+    {
+      "_id": "I5Pc7CwK7V0sDcFX",
+      "name": "Port Fyzeo",
+      "sort": 0,
+      "elevation": {
+        "bottom": 0
+      },
+      "background": {
+        "src": "modules/wildsea-one-armed-scissor/assets/scenes/fyzeo.webp",
+        "color": "#1a201c"
+      },
+      "textures": {
+        "fit": "fill"
+      },
+      "flags": {},
+      "_key": "!scenes.levels!svc2OoirVH9coCJJ.I5Pc7CwK7V0sDcFX"
+    }
+  ],
+  "initialLevel": "I5Pc7CwK7V0sDcFX",
+  "notes": [
+    {
+      "_id": "MAhfQd7wcXiyY3hD",
+      "entryId": "EPXb3cZhMoop5nNo",
+      "pageId": "M1CoWIvWbk0JOHGC",
+      "x": 288,
+      "y": 192,
+      "elevation": 0,
+      "sort": 0,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "tint": "#f4ecd6"
+      },
+      "iconSize": 64,
+      "text": "Il porto",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#f4ecd6",
+      "global": true,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.notes!svc2OoirVH9coCJJ.MAhfQd7wcXiyY3hD"
+    },
+    {
+      "_id": "CJNCN0RwFm53DmFq",
+      "entryId": "EPXb3cZhMoop5nNo",
+      "pageId": "kSCiNx9lgE0GwWiR",
+      "x": 720,
+      "y": 160,
+      "elevation": 0,
+      "sort": 1,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "tint": "#f4ecd6"
+      },
+      "iconSize": 64,
+      "text": "La tassa chimica",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#f4ecd6",
+      "global": true,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.notes!svc2OoirVH9coCJJ.CJNCN0RwFm53DmFq"
+    },
+    {
+      "_id": "8qduncHEZhbf3rbg",
+      "entryId": "EPXb3cZhMoop5nNo",
+      "pageId": "UCXgaU9stKuOgLBR",
+      "x": 1680,
+      "y": 160,
+      "elevation": 0,
+      "sort": 2,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "tint": "#f4ecd6"
+      },
+      "iconSize": 64,
+      "text": "The Argument",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#f4ecd6",
+      "global": true,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.notes!svc2OoirVH9coCJJ.8qduncHEZhbf3rbg"
+    },
+    {
+      "_id": "tIhGRM8C8aDVnrVH",
+      "entryId": "EPXb3cZhMoop5nNo",
+      "pageId": "zAllyV0Eq0uSJlLB",
+      "x": 2112,
+      "y": 192,
+      "elevation": 0,
+      "sort": 3,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "tint": "#f4ecd6"
+      },
+      "iconSize": 64,
+      "text": "Such Great Heights",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#f4ecd6",
+      "global": true,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.notes!svc2OoirVH9coCJJ.tIhGRM8C8aDVnrVH"
+    },
+    {
+      "_id": "vjAr3YlRlviWAjkm",
+      "entryId": "EPXb3cZhMoop5nNo",
+      "pageId": "3tq2nQ88gKgnSBdj",
+      "x": 288,
+      "y": 880,
+      "elevation": 0,
+      "sort": 4,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "tint": "#f4ecd6"
+      },
+      "iconSize": 64,
+      "text": "Abitanti notevoli",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#f4ecd6",
+      "global": true,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.notes!svc2OoirVH9coCJJ.vjAr3YlRlviWAjkm"
+    },
+    {
+      "_id": "Bu5K9dY0bljxyfaP",
+      "entryId": "EPXb3cZhMoop5nNo",
+      "pageId": "5bEKtm06Rct7p5HB",
+      "x": 2112,
+      "y": 880,
+      "elevation": 0,
+      "sort": 5,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "tint": "#f4ecd6"
+      },
+      "iconSize": 64,
+      "text": "Le parole di un mondo verdant",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#f4ecd6",
+      "global": true,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.notes!svc2OoirVH9coCJJ.Bu5K9dY0bljxyfaP"
+    },
+    {
+      "_id": "JBtVYGDfZARThGfL",
+      "entryId": "EPXb3cZhMoop5nNo",
+      "pageId": "KIP1kAq3yerXJkGh",
+      "x": 288,
+      "y": 1152,
+      "elevation": 0,
+      "sort": 6,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "tint": "#f4ecd6"
+      },
+      "iconSize": 64,
+      "text": "Pericoli dei dintorni",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#f4ecd6",
+      "global": true,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.notes!svc2OoirVH9coCJJ.JBtVYGDfZARThGfL"
+    }
+  ],
+  "journal": "EPXb3cZhMoop5nNo",
+  "journalEntryPage": "M1CoWIvWbk0JOHGC",
+  "folder": "XhR7uOz3gIaIS5oW",
+  "sort": 500000,
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "fyzeo"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!scenes!svc2OoirVH9coCJJ"
+}

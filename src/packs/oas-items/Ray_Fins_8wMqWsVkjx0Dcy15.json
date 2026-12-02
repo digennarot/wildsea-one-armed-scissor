@@ -1,0 +1,24 @@
+{
+  "_id": "8wMqWsVkjx0Dcy15",
+  "name": "Ray Fins",
+  "type": "resource",
+  "img": "icons/consumables/plants/herb-tied-bundle-dried-yellow.webp",
+  "folder": "sFlnuYNzNFlwNAU8",
+  "sort": 74000,
+  "system": {
+    "details": "<p>Campione: si può cucinare, usare in alchimia e preparati, o scambiare con chi ne apprezza le proprietà.</p><p><em>Trovato: la librico ray.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "specimen"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:ray-fins"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!8wMqWsVkjx0Dcy15"
+}

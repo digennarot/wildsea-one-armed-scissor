@@ -1,0 +1,24 @@
+{
+  "_id": "PBmMFmgFQuNZjoEH",
+  "name": "Blood or Cargo",
+  "type": "resource",
+  "img": "icons/magic/perception/eye-slit-red-orange.webp",
+  "folder": "sFlnuYNzNFlwNAU8",
+  "sort": 82000,
+  "system": {
+    "details": "<p>Sussurro: un frammento di conoscenza o di voce. Si consuma per ottenere un aiuto o un'ispirazione legata al suo tema.</p><p><em>Trovato: i Jackalbone Marauders.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "whisper"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:blood-or-cargo"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!PBmMFmgFQuNZjoEH"
+}

@@ -1,0 +1,112 @@
+{
+  "_id": "K8KA21IvANa5SHXs",
+  "name": "Risultati di guardia – Ordine",
+  "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+  "description": "<p>Risultati di guardia durante il viaggio sulle onde attorno a Three Masks.</p>",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "Hwb83bGGPvlo6cdW",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "Un relitto, con il carico scomparso: probabilmente opera dei Jackalbone.",
+      "description": "",
+      "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+      "range": [
+        1,
+        1
+      ],
+      "_key": "!tables.results!K8KA21IvANa5SHXs.Hwb83bGGPvlo6cdW"
+    },
+    {
+      "_id": "IfpHlfEuuqyavKk6",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "Tamburi in avvicinamento.",
+      "description": "",
+      "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+      "range": [
+        2,
+        2
+      ],
+      "_key": "!tables.results!K8KA21IvANa5SHXs.IfpHlfEuuqyavKk6"
+    },
+    {
+      "_id": "CvGTlRbXLTVdfQC8",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "Un insieme di antiche catene che si snodano tra le cime degli alberi, perfette per impigliare il morso di una nave.",
+      "description": "",
+      "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+      "range": [
+        3,
+        3
+      ],
+      "_key": "!tables.results!K8KA21IvANa5SHXs.CvGTlRbXLTVdfQC8"
+    },
+    {
+      "_id": "KhbE7fJlXubmMT0t",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "Una minuscola lingua di terra, adatta solo a dieci o dodici abitanti, ma la casa costruita sopra è fredda e vuota.",
+      "description": "",
+      "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+      "range": [
+        4,
+        4
+      ],
+      "_key": "!tables.results!K8KA21IvANa5SHXs.KhbE7fJlXubmMT0t"
+    },
+    {
+      "_id": "VpDPQ5KvFQKkc7V2",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "Un enorme tesoro di libri antichi, in parte imballati ma abbandonati alle onde.",
+      "description": "",
+      "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+      "range": [
+        5,
+        5
+      ],
+      "_key": "!tables.results!K8KA21IvANa5SHXs.VpDPQ5KvFQKkc7V2"
+    },
+    {
+      "_id": "68Ez3y9LKxfgwykm",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "Una piccola nave-biblioteca di proprietà di un ektus, specializzata nel raccogliere e scambiare carte di regioni lontane.",
+      "description": "",
+      "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+      "range": [
+        6,
+        6
+      ],
+      "_key": "!tables.results!K8KA21IvANa5SHXs.68Ez3y9LKxfgwykm"
+    }
+  ],
+  "folder": "dnzkXmj9oLqtemHS",
+  "sort": 200000,
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "watch-order"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!tables!K8KA21IvANa5SHXs"
+}

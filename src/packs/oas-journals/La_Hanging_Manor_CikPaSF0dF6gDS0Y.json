@@ -1,0 +1,342 @@
+{
+  "_id": "CikPaSF0dF6gDS0Y",
+  "name": "La Hanging Manor",
+  "folder": "OZ0dnn0dxFIosH2k",
+  "sort": 500000,
+  "pages": [
+    {
+      "_id": "9s3of79hh4Ff7nJ1",
+      "name": "La Hanging Manor",
+      "type": "image",
+      "sort": 100000,
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "src": "modules/wildsea-one-armed-scissor/assets/art/hanging-manor.webp",
+      "image": {
+        "caption": "La Hanging Manor, incatenata ai rami del tallshank"
+      },
+      "flags": {
+        "wildsea-one-armed-scissor": {
+          "key": "image"
+        }
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!CikPaSF0dF6gDS0Y.9s3of79hh4Ff7nJ1"
+    },
+    {
+      "_id": "xMJOQFBrQwiBYcOj",
+      "name": "La villa",
+      "type": "text",
+      "sort": 200000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><i class=\"fa-solid fa-map\"></i> <strong>Scena:</strong> @UUID[Compendium.wildsea-one-armed-scissor.oas-scenes.Scene.JK0P77HPW6q970q8]{La Hanging Manor}</p><p>Incatenata ai rami di un tallshank rivelato dallo spostamento della volta dopo l'ultimo terremoto di radici, la Hanging Manor è un complesso vasto e fatiscente che un tempo (in epoca pre-verdant) era la tenuta di un noto bibliofilo. Chi l'ha incatenata ai rami? Non si sa, anche se è evidente che negli ultimi secoli è stata abbastanza vicina alla superficie perché gli abitanti del wildsea l'abbiano già visitata (e perché le lingue di terra e gli insediamenti circostanti abbiano una leggenda o due sull'esistenza della villa). Muri bianchi e tegole rosse custodiscono segreti letterari che sazierebbero le onde circostanti per un secolo, ma gli edifici ospitano cose molto più pericolose dei libri...</p><h2>La villa è sicuramente...</h2><ul>\n<li>Un deposito di notevole letteratura pre-verdant</li>\n<li>L'ultima dimora della maggior parte dell'equipaggio della One-Armed Scissor</li>\n<li>Il luogo di nidificazione della @UUID[Compendium.wildsea-one-armed-scissor.oas-actors.Actor.2RAEhstDSRLLblFC]{librico ray}</li>\n</ul><h2>La villa potrebbe essere...</h2><ul>\n<li>Una base operativa dei @UUID[Compendium.wildsea-one-armed-scissor.oas-actors.Actor.ekwfzGmbDWc4vQ0n]{Jackalbone Marauders}</li>\n<li>Un sito di nidificazione per un branco di @UUID[Compendium.wildsea-one-armed-scissor.oas-actors.Actor.MBrminiXexTT6oDd]{Pinwolf}</li>\n<li>Abbastanza instabile dopo il terremoto da poter crollare da un momento all'altro</li>\n</ul><h2>Quando l'equipaggio arriva, potreste...</h2><ul><li><strong>Far percepire</strong> loro le dimensioni della villa, che in realtà è un intero complesso di edifici appesi ad angolazioni strane</li><li><strong>Suggerire</strong> all'equipaggio di restare unito una volta dentro, a causa dell'instabilità degli edifici e delle catene</li><li><strong>Mostrare</strong> che l'equipaggio della Scissor è stato qui indicando un piccolo accampamento o i resti di attrezzature</li><li><strong>Metterli alla prova</strong> con il problema di trovare un modo sicuro per salire nella villa (vedi Entrare nella villa)</li></ul><h2>Entrare nella villa</h2><p>La prima sfida per molti equipaggi sarà trovare un modo per accedere alla Hanging Manor, sospesa ai rami di un tallshank senza nome qualche centinaio di piedi sopra la volta. A seconda della narrazione fin qui e delle capacità dell'equipaggio, potrebbero...</p><ul>\n<li>Prendere una via già tracciata dall'equipaggio della Scissor, sfruttando le gru e gli arpioni della loro nave, o una catena che pende dalla villa sovrastante.</li>\n<li>Arrampicarsi sulla corteccia del tallshank, magari aiutati da una serie di appigli per mani e piedi scavati nel tronco, o dai fori di arti appuntiti lasciati dai predatori.</li>\n<li>Usare una gabbia-ascensore o una scala a chiocciola costruita nel tronco dai Jackalbone Marauders, a cui forse si accede da un molo a livello delle onde per le loro navi da incursione.</li>\n<li>Costruire una sorta di montacarichi, un pallone temporaneo o una scala, se l'equipaggio è particolarmente abile nel trasformare rottami casuali in meccanismi funzionanti.</li>\n</ul>"
+      },
+      "flags": {
+        "wildsea-one-armed-scissor": {
+          "key": "overview"
+        }
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!CikPaSF0dF6gDS0Y.xMJOQFBrQwiBYcOj"
+    },
+    {
+      "_id": "ueVyiRJJgP3q8H3K",
+      "name": "Generare le stanze",
+      "type": "text",
+      "sort": 300000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Se volete un'esperienza davvero casuale nell'esplorazione della Hanging Manor, potete usare un tiro di 3d6 e le tabelle seguenti per creare una serie di stanze casuali da far esplorare all'equipaggio. Non è pensato per mappare l'intera villa, ma per generare rapidamente zone dell'edificio da far esplorare ai personaggi.</p><p>Quando l'equipaggio si sposta da una stanza all'altra, tirate 3d6 e leggete i numeri in ordine da sinistra a destra (per esempio 4, 1, 2). Il primo risultato descrive l'area generale, il secondo una sua caratteristica e il terzo una possibile sfida o punto d'interesse. Se l'area tirata proprio non si accorda con la precedente, potete sostituire a qualsiasi risultato le opzioni A e B, più generiche.</p><p>Tabelle: @UUID[Compendium.wildsea-one-armed-scissor.oas-tables.RollTable.sqidV03s4NkC3mWY]{Hanging Manor – Primo dado: Area}, @UUID[Compendium.wildsea-one-armed-scissor.oas-tables.RollTable.M1LPy8HBVNSitRaH]{Hanging Manor – Secondo dado: Caratteristica}, @UUID[Compendium.wildsea-one-armed-scissor.oas-tables.RollTable.nAig1uRwY3WGTLih]{Hanging Manor – Terzo dado: Sfida o punto d'interesse}. La Plancia della Lucciola (scheda Hanging Manor) e la macro “Genera stanza della Hanging Manor” fanno tutto con un clic.</p><h3>Primo dado – Area</h3><ol>\n<li>Un sottotetto fatiscente, simile a una soffitta...</li>\n<li>Una grande stanza dal soffitto a volta, con muri che si sgretolano e mobili rotti...</li>\n<li>Una sala di lettura con le scrivanie rovesciate...</li>\n<li>Un piccolo ma splendido giardino recintato, pieno di alberi da frutto pre-verdant...</li>\n<li>Una sala di ricevimento, con il pavimento deformato e spaccato da un'enorme catena che sale fino al tetto...</li>\n<li>Un balcone o soppalco che si affaccia su una stanza piena di vetrine per libri, colme di volumi rari...</li>\n</ol><p><strong>A</strong> Un lungo corridoio... <strong>B</strong> Una grande stanza...</p>\n<h3>Secondo dado – Caratteristica</h3><ol>\n<li>... punteggiata di scaffali vuoti e armadi saccheggiati...</li>\n<li>... con una scala rotta in un angolo, che sale a un sottotetto o scende in un seminterrato...</li>\n<li>... con un cadavere, un tempo membro dell'equipaggio della Scissor...</li>\n<li>... con un enorme buco in una delle pareti, forse causato dai movimenti della librico ray...</li>\n<li>... con ampie finestre di vetro, che offrono una vista sulla villa che si estende attorno a voi e sulle onde sottostanti...</li>\n<li>... con impronte e segni di trascinamento nella polvere...</li>\n</ol><p><strong>A</strong> ... fiancheggiata da librerie... <strong>B</strong> ... con un pavimento scricchiolante e instabile...</p>\n<h3>Terzo dado – Sfida o punto d'interesse</h3><ol>\n<li>... e bava di librico spalmata sul pavimento.</li>\n<li>... e cumuli di foglie di tallshank mescolate a carta strappata e brandelli di vecchio cuoio.</li>\n<li>... e tracce di un accampamento dei Jackalbone.</li>\n<li>... e un tetto crollato che la lascia aperta al cielo.</li>\n<li>... completamente invasa dalla vegetazione, a causa dei rami che spingono dal tallshank sovrastante.</li>\n<li>... e un branco di pinwolf addormentati, facili da svegliare.</li>\n</ol><p><strong>A</strong> ... e una barricata costruita in fretta in fondo. <strong>B</strong> ... e pile di libri pre-V negli angoli.</p>"
+      },
+      "flags": {
+        "wildsea-one-armed-scissor": {
+          "key": "rooms"
+        }
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!CikPaSF0dF6gDS0Y.ueVyiRJJgP3q8H3K"
+    },
+    {
+      "_id": "zpgfQEpT0LK55U2B",
+      "name": "Descrivere la Hanging Manor",
+      "type": "text",
+      "sort": 400000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Ultimo luogo dell'avventura, la Hanging Manor è troppo grande (e architettonicamente troppo pericolosa) perché un equipaggio la esplori per intero, ma anche i luoghi a cui hanno accesso andrebbero descritti in modo impressionante e coinvolgente.</p><ul><li><strong>Vista (esterno):</strong> Un antico insieme di edifici, fatiscenti e macchiati di muschio ma ancora mozzafiato. Spesse catene a centinaia che si tendono verso l'alto da tetti, statue, zolle di terra smossa. Un gioco di luci e ombre sotto la chioma del tallshank. Finestre di vetro del vecchio mondo, alcune rotte ma altre sorprendentemente intatte.</li><li><strong>Vista (interno):</strong> Dipinti un tempo grandiosi e tappeti in decomposizione. Librerie, teche e armadi con le ante di vetro pieni di tomi e pergamene. Buchi nei muri e nei pavimenti, alcuni che mostrano la volta centinaia di piedi più in basso, altri i rami del tallshank sopra. Spessi strati di polvere, alcuni solcati da tracce che suggeriscono impronte o oggetti trascinati. Macchie o strisciate di una bava simile a inchiostro.</li><li><strong>Udito:</strong> Un silenzio come quello di una biblioteca, sottolineato dal clangore di catene lontane e dallo scricchiolio dei rami. Un suono umido e viscido da dietro un muro o una porta. Passi leggeri che i tuoi compagni giurano non essere i loro.</li><li><strong>Olfatto:</strong> Carta vecchia, un odore insieme stantio e confortante. Polvere e muffa. Il profumo di foglie e agrumi nel vento.</li><li><strong>Gusto:</strong> Inchiostro, polvere e parole antiche.</li></ul>"
+      },
+      "flags": {
+        "wildsea-one-armed-scissor": {
+          "key": "describe"
+        }
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!CikPaSF0dF6gDS0Y.zpgfQEpT0LK55U2B"
+    },
+    {
+      "_id": "zYXpGgEru8OlOR0U",
+      "name": "Istantanee e fili narrativi",
+      "type": "text",
+      "sort": 500000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>La Hanging Manor, ultimo luogo dell'avventura, è dove tutti i fili narrativi vengono annodati. Quali siano dipende da come avete condotto l'avventura, quali opportunità avete offerto ai giocatori e con quali trame l'equipaggio ha interagito. Con questo in mente...</p><p><strong>Se l'obiettivo dell'equipaggio era trovare l'equipaggio della Scissor:</strong> probabilmente lo troveranno barricato in una vecchia biblioteca, probabilmente morto... ma forse vivo! I twist sulle azioni correlate potrebbero permettere di trovare un sopravvissuto, un diario degli ultimi giorni dell'equipaggio, una mappa incompleta della villa che rivela stanze segrete con attrezzature pre-V di enorme importanza (come una macchina da stampa funzionante), o perfino scoprire un'alleanza tra l'equipaggio della Scissor e i Jackalbone di fronte ai pinwolf o alla librico ray.</p><p><strong>Se l'equipaggio affronta la librico ray:</strong> sarà uno scontro duro, e tutt'altro che lineare. I twist sulle azioni correlate potrebbero mostrare modi per distrarre la creatura lanciando libri dal complesso fatiscente, o trovare la sorella di Carshaw (@UUID[Compendium.wildsea-one-armed-scissor.oas-actors.Actor.Hc8MHxLlBEZc55oW]{Techevez}) nel nido della ray: prigioniera, nascosta, o perfino diventata sua amica.</p><p><strong>Se l'equipaggio affronta un'orda di pinwolf o i predoni:</strong> lo scontro potrebbe spingerli verso parti meno stabili della villa. I twist sulle azioni correlate potrebbero comportare il destabilizzare ulteriormente la struttura, o perfino tagliare di proposito le catene che reggono un'intera sezione per far precipitare i nemici nella volta.</p>"
+      },
+      "flags": {
+        "wildsea-one-armed-scissor": {
+          "key": "threads"
+        }
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!CikPaSF0dF6gDS0Y.zYXpGgEru8OlOR0U"
+    },
+    {
+      "_id": "PfM2HCXyvdSiE5zK",
+      "name": "Dare forma alla villa",
+      "type": "text",
+      "sort": 600000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<blockquote class=\"oas-fiction\"><p>Il fruscio delle onde era attutito così in alto sopra la volta, ma era ancora lì: un sussurro al limite dell'udibile, una costante alla base del mondo.</p><p>Ma c'erano anche altri sussurri.</p><p>Passò un dito nella sostanza simile a catrame spalmata sui muri, e sentì storie in agonia. La parola scritta, masticata, ridotta in poltiglia, digerita, espulsa, ma ancora aggrappata alla vita. Racconti in lingue che non conosceva, che non avrebbe mai potuto sperare di leggere. Di una sorella che affronta un uomo dal cappello a tesa larga, con una rivoltella pesante sul fianco. Di uno spiantato, un perdigiorno, che legge un diario destinato a cambiare per sempre il suo modo di vedere il mondo. Di un giovane in un labirinto senza fine, che parlava alle statue.</p><p>Erano storie che volevano sopravvivere. Essere lette. Che non lo sarebbero mai più state.</p><p>Pianse per la loro scomparsa.</p></blockquote><p>A seconda degli elementi dell'avventura con cui l'equipaggio ha interagito, la villa potrebbe essere un enorme complesso vuoto di tutto tranne bottino e cadaveri, una tana di pinwolf, una base dei Jackalbone Marauders o il nido della librico ray, sollevato dai livelli inferiori dal terremoto del mese precedente.</p><p>Il generatore casuale di stanze dovrebbe aiutare nell'esplorazione generale, ma le pagine seguenti offrono stanze d'esempio da usare così come sono, a tema con le diverse versioni della villa: standard, nido della ray, tana dei pinwolf o covo dei Jackalbone.</p>"
+      },
+      "flags": {
+        "wildsea-one-armed-scissor": {
+          "key": "shaping"
+        }
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!CikPaSF0dF6gDS0Y.PfM2HCXyvdSiE5zK"
+    },
+    {
+      "_id": "XIpXd95ejkfYaWxi",
+      "name": "Corridoi echeggianti (Standard)",
+      "type": "text",
+      "sort": 700000,
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"oas-box\">\n<p><strong>Essenziale:</strong> Lunghi corridoi che collegano stanze più grandi, ognuno largo abbastanza da far passare due carri contemporaneamente</p>\n<p><strong>Risorse suggerite:</strong> [Sp] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.JBYO5bx750JNFhRO]{Roof-Roots}, [Sp] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.4acYQlOMjAyNECij]{Wallpaper Fungus}, [Wh] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.vPDFN7dT5Mzhfy6i]{To And Fro}, [Wh] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.0MSVHfxrBgkL1CPF]{Right Back at You}</p>\n<p><strong>Punti d'interesse:</strong> Carta da parati sbiadita a motivi a spirale, le radici di alberi parassiti che spingono giù attraverso il tetto aprendo i corridoi al cielo</p>\n</div><p>Vuoti ed echeggianti, i corridoi della villa parlano di un passato ricco e vibrante perduto nell'oscurità sotto la volta. La carta da parati in particolare è chiaramente il residuo di un progetto un tempo grandioso, ora ingiallita e butterata da graffi e muffe. Gli echi nati in questi spazi sembrano farsi più strani quanto più tempo vi si trascorre, al punto che i marinai potrebbero giurare che le parole udite non fossero una ripetizione delle proprie, ma una provocazione, o una risposta. Questo potrebbe causare mire, o perfino persistere da un'area all'altra sotto forma di una traccia di attività spettrale insolita: @Track[4]{Attività spettrale insolita}.</p>"
+      },
+      "flags": {
+        "wildsea-one-armed-scissor": {
+          "key": "echoing-halls"
+        }
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!CikPaSF0dF6gDS0Y.XIpXd95ejkfYaWxi"
+    },
+    {
+      "_id": "Kl6Qoj1m252TkWpP",
+      "name": "Attraversamento delle catene (Standard)",
+      "type": "text",
+      "sort": 800000,
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"oas-box\">\n<p><strong>Essenziale:</strong> Un intreccio di catene collegate su cui si riesce a camminare a malapena, se si sta attenti, che unisce due sezioni della Hanging Manor</p>\n<p><strong>Risorse suggerite:</strong> [Sa] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.AQUQE3m9WF0uMK4D]{Rusting Iron Scrap}, [Wh] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.VwffoYLnv7JMOZqT]{Chain Sweet Chain}</p>\n<p><strong>Punti d'interesse:</strong> Un anello spezzato, un tratto troppo arrugginito per camminarci sopra</p>\n</div><p>Spostarsi da un gruppo di edifici rubati della villa a un altro a volte si può fare con un salto vertiginoso da un tetto all'altro, o da una parte di un giardino rialzato e sfilacciato a una fontana ornata e inclinata... Ma a volte l'unico modo per avanzare è camminare su alcune delle catene che tengono insieme l'edificio. Per quanto un personaggio sia abituato all'altezza, è pericoloso: uno shankling potrebbe non segnare mire per aver attraversato una superficie instabile poco più larga dei propri piedi, sospesa mezzo miglio sopra la volta, ma la maggior parte degli altri marinai lo farebbe.</p>"
+      },
+      "flags": {
+        "wildsea-one-armed-scissor": {
+          "key": "chain-crossing"
+        }
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!CikPaSF0dF6gDS0Y.Kl6Qoj1m252TkWpP"
+    },
+    {
+      "_id": "FODbWZAbKLBUmuQe",
+      "name": "Sala dell'osservatorio (Standard)",
+      "type": "text",
+      "sort": 900000,
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"oas-box\">\n<p><strong>Essenziale:</strong> Anche le stelle raccontano storie: quale collezionista appassionato potrebbe resistere a un osservatorio?</p>\n<p><strong>Risorse suggerite:</strong> [Sa] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.R1It49l9zV0MZIit]{Broken Lens}, [Sa] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.ZoG0q0mvRZjhRCVn]{Iron Telescope}, [Wh] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.C8iuhVoKg0UG5TMx]{Astral Tale}, [Ch] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.GH2w2iCQ5XMOXEKB]{Ancient Starchart}, [Ch] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.7jPgCfeM39ZB2grB]{Speculative Map of the Planets}</p>\n<p><strong>Punti d'interesse:</strong> Un planetario meccanico di pianeti sconosciuti, scaffali di carte stellari, un tetto a cupola di vetro (miracolosamente quasi intatto), un enorme telescopio pre-V</p>\n</div><p>Si trova da qualche parte vicino alla cima di una delle strutture della villa, e vi si accede da una scala a chiocciola particolarmente pericolosa. Gli abitanti del wildsea sanno poco dei regni oltre il cielo notturno: i loro predecessori unverdant ne sapevano forse di più?</p>"
+      },
+      "flags": {
+        "wildsea-one-armed-scissor": {
+          "key": "observatory"
+        }
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!CikPaSF0dF6gDS0Y.FODbWZAbKLBUmuQe"
+    },
+    {
+      "_id": "iL6eLaaxS2iPbV1W",
+      "name": "Tesoro di parole inquiete (Nido della ray)",
+      "type": "text",
+      "sort": 1000000,
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"oas-box\">\n<p><strong>Essenziale:</strong> Il nido della librico ray (e la sua camera di nutrimento)</p>\n<p><strong>Risorse suggerite:</strong> [Sp] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.jDWheJhVO51i9QvI]{Librico Slime}, [Sp] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.V9avLI6XZh9bqPDl]{Pulsing Egg}, [Sa] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.0ptJhEM1EMEvBN9j]{Slime-Stained Book}, [Sp] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.H1g23tmGh1sra5PL]{Leather Binding Scraps}, [Wh] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.OiX6EsZxI6MEKNr7]{Spinning a Sentence}, [Wh] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.HDTu44TR4zLhwmky]{Belly of the Beast}, [Ch] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.fg43GNaGNh8FG3xV]{Smudged Historical Scraps}</p>\n<p><strong>Punti d'interesse:</strong> Muri crollati e soffitti cedevoli, cumuli di libri semidigeriti, una covata di uova in un nido di pagine che perdono inchiostro</p>\n</div><p>Ogni superficie del tesoro della ray è coperta da una bava simile a inchiostro, un sottoprodotto dei succhi digestivi a vocazione letteraria della creatura. I wildsailor che arrancano in questa melma si trovano in pericolo non solo per la ray, ma anche per i frammenti perduti di storie sfuggiti allo stomaco della bestia: l'intero spazio è pervaso da un brusio silenzioso e borbottante. Forse queste parole perdute temono di non essere mai lette, o rimpiangono i cugini scomparsi già divorati. La sostanza scura che ricopre tutte le superfici si increspa in modi inquietanti, sembrando muoversi verso l'equipaggio che avanza. Se la ray non è ancora stata incontrata, probabilmente sarà qui, intenta a nutrirsi (o a sorvegliare le uova): @UUID[Compendium.wildsea-one-armed-scissor.oas-actors.Actor.2RAEhstDSRLLblFC]{Librico Ray}, incontro “Vantaggio in casa”.</p>"
+      },
+      "flags": {
+        "wildsea-one-armed-scissor": {
+          "key": "ray-nest"
+        }
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!CikPaSF0dF6gDS0Y.iL6eLaaxS2iPbV1W"
+    },
+    {
+      "_id": "KgxBt4yHC9Zslwph",
+      "name": "Sottotetto in rovina (Tana dei pinwolf)",
+      "type": "text",
+      "sort": 1100000,
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"oas-box\">\n<p><strong>Essenziale:</strong> Una soffitta che il branco di pinwolf usa come covo, con ogni superficie coperta di solchi e buchi</p>\n<p><strong>Risorse suggerite:</strong> [Sp] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.RUkFHmBe3jcChk1O]{Pinwolf Fur}, [Sp] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.6TEPDI6pbPVHhhiQ]{Gnawed Bones}, [Wh] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.0KCmfmiLodCGRpCt]{This Is Where They Sleep}</p>\n<p><strong>Punti d'interesse:</strong> Travi segnate, mucchio di tegole rotte, buco che porta all'interno della villa</p>\n</div><p>I @UUID[Compendium.wildsea-one-armed-scissor.oas-actors.Actor.MBrminiXexTT6oDd]{Pinwolf} tendono a dormire a testa in giù, con gli arti appuntiti ancorati a una superficie da cui possono lasciarsi cadere in un attimo. Nel sottotetto della villa, i lupi hanno preso a dormire tra le travi e i travetti sotto le tegole: l'equipaggio, se arriva mentre il branco dorme, potrebbe riuscire a passare senza allertarli. Quando un pinwolf si sveglia, è molto probabile che si sveglino tutti. Sarebbe una buona occasione per impostare un segreto da segnare ogni volta che l'equipaggio fa rumore mentre attraversa l'area (o anche solo nelle vicinanze): @Track[4]{Il branco si sveglia} (impostatelo come <em>Segreto</em>). Così sapranno che la traccia esiste e quando viene segnata, ma non quanto margine hanno mentre esplorano.</p>"
+      },
+      "flags": {
+        "wildsea-one-armed-scissor": {
+          "key": "pinwolf-den"
+        }
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!CikPaSF0dF6gDS0Y.KgxBt4yHC9Zslwph"
+    },
+    {
+      "_id": "44lib7pGZt38ZMhx",
+      "name": "Porto riconvertito (Covo dei Jackalbone)",
+      "type": "text",
+      "sort": 1200000,
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"oas-box\">\n<p><strong>Essenziale:</strong> Un seminterrato e una cantina privi di pavimento, aperti sui mari molto più in basso</p>\n<p><strong>Risorse suggerite:</strong> [Sa] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.wgBGZ9GmyfixmPHC]{Coil of Rope}, [Sa] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.7qsxIbztZndOFo1b]{Winch Equipment}, [Sa] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.wqTUz4dumj0VGVG9]{Abandoned Drum}, [Wh] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.BB18BDe5RWFWKQXT]{Staging Area}, [Ch] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.DGKVchYmWeYgNUoD]{Map Of Where We Hit Them}, [Ca] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.lcE11HvkMcVBTYjt]{Barrel of Wine}</p>\n<p><strong>Punti d'interesse:</strong> Una nave dei Jackalbone sorretta da un apparato di sollevamento, pile di bottino smistate a metà nelle casse, un bar improvvisato rifornito di liquori rubati</p>\n</div><p>Se i predoni usano la Hanging Manor come base operativa, l'improvvisa ascesa della struttura dal Tangle ai cieli è stata probabilmente un bello shock. Ma i predoni, proprio come i wildsailor che probabilmente un tempo erano, sono gente adattabile: la cantina che avevano trasformato in un porto basso è stata riconvertita ancora una volta, attrezzata con gru e argani per calare le navi sulle onde quando è il momento di un'incursione. La nave attraccata in questa stanza (@UUID[Compendium.wildsea-one-armed-scissor.oas-actors.Actor.yv3QsxrB7AhOVKJ7]{The Southern March}) può essere un enorme vantaggio o un pericolo orribile, perché le armi di coperta (che infliggono danni massicci) potrebbero essere rivolte contro l'equipaggio in caso di scontro... Oppure reclamate per uso proprio!</p>"
+      },
+      "flags": {
+        "wildsea-one-armed-scissor": {
+          "key": "jackalbone-port"
+        }
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!CikPaSF0dF6gDS0Y.44lib7pGZt38ZMhx"
+    },
+    {
+      "_id": "uJ3GhGV2ds3O2FSE",
+      "name": "Il gran finale!",
+      "type": "text",
+      "sort": 1300000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>L'avventura, qualunque forma abbia preso, finirà probabilmente nella Hanging Manor. Questo richiede una scena grande e d'impatto, un crescendo che lasci all'equipaggio un vero senso di realizzazione. Potreste considerare di offrire l'occasione di...</p><ul>\n<li>Concludere con una battaglia culminante contro i pinwolf, i predoni o la librico ray... o magari uno scontro a tre che coinvolga due di loro! Se finisce con un combattimento, ricordate di renderlo il più dinamico possibile.</li>\n<li>Far sì che qualunque cosa l'equipaggio faccia nella villa la destabilizzi, portando a una corsa verso la salvezza mentre l'intera struttura inizia a staccarsi dal tallshank e a precipitare verso le cime delle onde: @Track[6]{La villa si stacca dal tallshank}.</li>\n<li>Far sì che i personaggi scoprano uno o più membri scomparsi dell'equipaggio della One-Armed Scissor, miracolosamente e inaspettatamente ancora vivi da qualche parte nella villa. In questo caso torneranno a Three Masks da eroi, qualunque altra cosa sia successa.</li>\n</ul><h2>Quando la polvere si posa...</h2><p>La storia è finita: l'equipaggio ha trovato la nave scomparsa, forse anche uno o due membri del suo equipaggio, ed esplorato la Hanging Manor (sistemando nel frattempo predoni, pinwolf o una librico ray). E quindi... Cosa succede adesso?</p><p>Questa potrebbe essere la fine dell'avventura, e se è così non c'è niente di male, purché tutti si siano divertiti. Potrebbe essere l'inizio di un arco del tutto nuovo in un luogo nuovo, con gli stessi personaggi che esplorano altre onde fruscianti usando il manuale base. Potrebbe perfino essere la continuazione della stessa storia: ci sono altri problemi da risolvere a Three Masks? Possono portare le loro pile di letteratura saccheggiata in un porto lontano per commerciarle? Techevez si unirà a loro, desiderosa di vedere altre onde? Diventeranno loro stessi una nave-biblioteca, magari?</p><p>Se l'avventura diventa una campagna, valutate di offrire uno o più degli aspetti seguenti come ricompensa per essere sopravvissuti alla villa (trascinateli sulla scheda del personaggio):</p><table><thead><tr><th>Aspetto</th><th>Traccia</th><th>Tipo</th></tr></thead><tbody>\n<tr><td>@UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.uKGFHRdyHUWl9l1z]{Librico Guts}</td><td>3</td><td>Tratto</td></tr>\n<tr><td>@UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.vakuXgdDBuF7pugq]{Ascendant Chain}</td><td>2</td><td>Equipaggiamento</td></tr>\n<tr><td>@UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.hXRQHzmFdQSR7YIj]{Weighty Scissor-Satchel}</td><td>4</td><td>Equipaggiamento</td></tr>\n<tr><td>@UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.D2v1sXxQT71yhjQU]{Pinwolf Pup}</td><td>3</td><td>Compagno</td></tr>\n</tbody></table><p>Per riportare la villa nella storia settimane o mesi dopo: @UUID[Compendium.wildsea-one-armed-scissor.oas-journals.JournalEntry.E9XTpVKZJRERDiNI]{La villa risorge (seguiti)}. Per un nuovo porto da esplorare: @UUID[Compendium.wildsea-one-armed-scissor.oas-journals.JournalEntry.EPXb3cZhMoop5nNo]{Port Fyzeo}.</p>"
+      },
+      "flags": {
+        "wildsea-one-armed-scissor": {
+          "key": "finale"
+        }
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!CikPaSF0dF6gDS0Y.uJ3GhGV2ds3O2FSE"
+    }
+  ],
+  "categories": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "manor",
+      "components": {
+        "tracks": [
+          {
+            "id": "pinwolf-wake",
+            "label": "Il branco si sveglia",
+            "groups": "4",
+            "visibility": "secret",
+            "notes": "Segreto: segnatelo ogni volta che l'equipaggio fa rumore nella tana dei pinwolf (o nelle vicinanze)."
+          },
+          {
+            "id": "spectral-echoes",
+            "label": "Attività spettrale insolita",
+            "groups": "4",
+            "visibility": "hidden",
+            "notes": "Gli echi dei corridoi si fanno più strani: può causare mire e seguire l'equipaggio da un'area all'altra."
+          },
+          {
+            "id": "manor-collapse",
+            "label": "La villa si stacca dal tallshank",
+            "groups": "6",
+            "visibility": "open",
+            "notes": "Gran finale: corsa verso la salvezza mentre la struttura precipita verso le cime delle onde."
+          }
+        ]
+      }
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!journal!CikPaSF0dF6gDS0Y"
+}

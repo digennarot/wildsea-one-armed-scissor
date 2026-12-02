@@ -1,0 +1,465 @@
+{
+  "_id": "yv3QsxrB7AhOVKJ7",
+  "name": "The Southern March",
+  "type": "raider",
+  "img": "icons/environment/settlement/ship.webp",
+  "folder": "0mwp71zUPOCvhV8u",
+  "sort": 1600000,
+  "items": [
+    {
+      "_id": "euadaa8RsKfRHuI0",
+      "name": "Saccheggiare le navi mercantili",
+      "type": "attribute",
+      "img": "icons/svg/target.svg",
+      "sort": 0,
+      "system": {
+        "details": "<p>Semplici e diretti, i Jackalbone non hanno scrupoli a spogliare una nave del suo carico.</p>",
+        "collapsed": false,
+        "type": "drive"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!yv3QsxrB7AhOVKJ7.euadaa8RsKfRHuI0"
+    },
+    {
+      "_id": "mvLb6EvYPmKimgVO",
+      "name": "Piccola",
+      "type": "design",
+      "img": "icons/environment/vehicles/boat-fishing-masted.webp",
+      "sort": 100000,
+      "system": {
+        "details": "<p>Adatta a 2-4 persone, angusta ma utilizzabile per il doppio. Ideale come prima nave.</p>",
+        "collapsed": false,
+        "ratingMods": [
+          {
+            "rating": "speed",
+            "value": 1,
+            "id": "NCv9gHqWot7cx2VL"
+          }
+        ],
+        "stakes": 1,
+        "type": "size",
+        "track": {
+          "max": ""
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea.ship_aspects.Item.fc4XCgUWVwyRpOS9"
+      },
+      "_key": "!actors.items!yv3QsxrB7AhOVKJ7.mvLb6EvYPmKimgVO"
+    },
+    {
+      "_id": "fCqmqTD3f58cvQ4t",
+      "name": "Leggero",
+      "type": "design",
+      "img": "icons/magic/light/beam-rays-teal-large.webp",
+      "sort": 200000,
+      "system": {
+        "details": "<p>Realizzato con i materiali più leggeri possibili, nelle quantità più ridotte possibili.</p>",
+        "collapsed": false,
+        "ratingMods": [
+          {
+            "rating": "speed",
+            "value": 1,
+            "id": "cSSCHKzHs8wpLcdt"
+          }
+        ],
+        "stakes": 1,
+        "type": "frame",
+        "track": {
+          "max": ""
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea.ship_aspects.Item.4oA3o2gHvBSWfIcK"
+      },
+      "_key": "!actors.items!yv3QsxrB7AhOVKJ7.fCqmqTD3f58cvQ4t"
+    },
+    {
+      "_id": "H3G1DVMDfgUUkzgh",
+      "name": "Ferrovena",
+      "type": "design",
+      "img": "icons/tools/fasteners/screw-flat-steel-brown.webp",
+      "sort": 300000,
+      "system": {
+        "details": "<p>Placcatura metallica proveniente da navi dismesse, rimodellata per il tuo profilo. Durevole e resistente alla ruggine.</p>",
+        "collapsed": false,
+        "ratingMods": [
+          {
+            "rating": "armour",
+            "value": 1,
+            "id": "FGH8kWsQJQnsA5ti"
+          }
+        ],
+        "stakes": 1,
+        "type": "hull",
+        "track": {
+          "max": ""
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea.ship_aspects.Item.HOH0GiDJyoqclO2d"
+      },
+      "_key": "!actors.items!yv3QsxrB7AhOVKJ7.H3G1DVMDfgUUkzgh"
+    },
+    {
+      "_id": "H45xpz1GzJu1dRoa",
+      "name": "Osso di Leviatano",
+      "type": "design",
+      "img": "icons/commodities/bones/bones-rib-white.webp",
+      "sort": 400000,
+      "system": {
+        "details": "<p>Uno scafo ricavato da uno o più pezzi dello scheletro di un leviatano. Solido, anche se un po' macabro.</p>",
+        "collapsed": false,
+        "ratingMods": [
+          {
+            "rating": "seals",
+            "value": 1,
+            "id": "YrL6YCIfztVlPAZH"
+          }
+        ],
+        "stakes": 1,
+        "type": "hull",
+        "track": {
+          "max": ""
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea.ship_aspects.Item.jDxfAObas4SC7k0A"
+      },
+      "_key": "!actors.items!yv3QsxrB7AhOVKJ7.H45xpz1GzJu1dRoa"
+    },
+    {
+      "_id": "BLEQdne0KAtPSvCp",
+      "name": "A Rotore",
+      "type": "design",
+      "img": "icons/creatures/abilities/mouth-teeth-sharp.webp",
+      "sort": 500000,
+      "system": {
+        "details": "<p>Grandi motori fuoribordo a getto che spingono la nave tra le onde con la forza bruta.</p><p>Infligge danni RAV Laceranti a impatto totale.</p>",
+        "collapsed": false,
+        "ratingMods": [
+          {
+            "rating": "speed",
+            "value": 1,
+            "id": "sHJA2O7Vv3AzCLEA"
+          }
+        ],
+        "stakes": 1,
+        "type": "bite",
+        "track": {
+          "max": ""
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea.ship_aspects.Item.iUtFmadqq4stygnt"
+      },
+      "_key": "!actors.items!yv3QsxrB7AhOVKJ7.BLEQdne0KAtPSvCp"
+    },
+    {
+      "_id": "JyzGXDsDcnuAnLti",
+      "name": "Ruminante",
+      "type": "design",
+      "img": "icons/creatures/abilities/mouth-teeth-rows-white.webp",
+      "sort": 600000,
+      "system": {
+        "details": "<p>Denti trituranti in una bocca simile a quella di una lampreda. Terribilmente rumoroso ma spaventosamente efficace.</p><p>Infligge danni RAV Laceranti a impatto totale.</p>",
+        "collapsed": false,
+        "ratingMods": [
+          {
+            "rating": "armour",
+            "value": 1,
+            "id": "GOePK6zC2FweOMhK"
+          },
+          {
+            "rating": "saws",
+            "value": 2,
+            "id": "LdP6MGGH0To3BneG"
+          },
+          {
+            "rating": "stealth",
+            "value": -1,
+            "id": "EQPFMYJe6VCqJ3Xa"
+          }
+        ],
+        "stakes": 2,
+        "type": "bite",
+        "track": {
+          "max": ""
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea.ship_aspects.Item.ZspThAbR7WVjLJdD"
+      },
+      "_key": "!actors.items!yv3QsxrB7AhOVKJ7.JyzGXDsDcnuAnLti"
+    },
+    {
+      "_id": "qyDiBrYeCRzxC5i6",
+      "name": "A Moto Perpetuo",
+      "type": "design",
+      "img": "icons/commodities/tech/coil-steel-green.webp",
+      "sort": 700000,
+      "system": {
+        "details": "<p>Cilindri rotanti che, idealmente, mantengono uno stato di moto quasi perpetuo.</p><p>Alimentato con rottami magnetici.</p>",
+        "collapsed": false,
+        "ratingMods": [
+          {
+            "rating": "stealth",
+            "value": 1,
+            "id": "okJb6AfliGl4FqB6"
+          },
+          {
+            "rating": "tilt",
+            "value": 1,
+            "id": "kFHmTBKBWsTdCqVL"
+          }
+        ],
+        "stakes": 2,
+        "type": "engine",
+        "track": {
+          "max": ""
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea.ship_aspects.Item.prRrx9ZKdc1oqkyX"
+      },
+      "_key": "!actors.items!yv3QsxrB7AhOVKJ7.qyDiBrYeCRzxC5i6"
+    },
+    {
+      "_id": "7EpaDv4nla1xtujO",
+      "name": "Sistema d'Ancoraggio",
+      "type": "fitting",
+      "img": "icons/tools/nautical/anchor-chain-white.webp",
+      "sort": 800000,
+      "system": {
+        "details": "<p>Tratti di catena con pesanti ganci ricurvi, usati per ancorare le navi ai rami del Selvapelago. Quasi tutte le navi ne sono dotate di serie.</p>",
+        "collapsed": false,
+        "ratingMods": [],
+        "stakes": 0,
+        "type": "Moduli Generici",
+        "damaged": false,
+        "track": {
+          "max": ""
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea.ship_aspects.Item.sFUdfmBexHNNNJvw"
+      },
+      "_key": "!actors.items!yv3QsxrB7AhOVKJ7.7EpaDv4nla1xtujO"
+    },
+    {
+      "_id": "GyKe6TjagLYpOPxq",
+      "name": "Da Brigantaggio",
+      "type": "fitting",
+      "img": "icons/commodities/tech/engine-tech-thrust-yellow.webp",
+      "sort": 900000,
+      "system": {
+        "details": "<ul><li><p>Parapetti fortificati per dare copertura all'equipaggio mentre spara (o gli sparano addosso).</p></li><li><p>Porte stagne che possono essere chiuse e sbarrate per isolare le squadre d'abbordaggio.</p></li><li><p>Una cassa armeria con armi prese come bottino in incontri precedenti, che dà all'equipaggio che combatte sul ponte o sottocoperta facile accesso ai danni Contundenti o Esplosivi.</p></li></ul>",
+        "collapsed": false,
+        "ratingMods": [],
+        "stakes": 2,
+        "type": "Funzione",
+        "damaged": false,
+        "track": {
+          "max": ""
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea.ship_aspects.Item.av7HagjEySpyigOe"
+      },
+      "_key": "!actors.items!yv3QsxrB7AhOVKJ7.GyKe6TjagLYpOPxq"
+    },
+    {
+      "_id": "JdkF7WEkC6HOopYT",
+      "name": "Gru Magnetica",
+      "type": "fitting",
+      "img": "icons/commodities/tech/frame-steel.webp",
+      "sort": 1000000,
+      "system": {
+        "details": "<p>Una curiosa gru elettromagnetica, spesso usata dai rovistatori. I comandi della gru possono aumentare, diminuire o interrompere del tutto il magnetismo.</p>",
+        "collapsed": false,
+        "ratingMods": [],
+        "stakes": 1,
+        "type": "Moduli Generici",
+        "damaged": false,
+        "track": {
+          "max": ""
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea.ship_aspects.Item.8Y2hVsFyVN9qWOBB"
+      },
+      "_key": "!actors.items!yv3QsxrB7AhOVKJ7.JdkF7WEkC6HOopYT"
+    },
+    {
+      "_id": "MGzagWafmfzOxVu9",
+      "name": "Cambusa",
+      "type": "fitting",
+      "img": "icons/environment/settlement/tavern-tan.webp",
+      "sort": 1100000,
+      "system": {
+        "details": "<p>Uno spazio per riunirsi, cucinare e mangiare, pieno di padelle e pentolame, di solito con un fornello chimico.</p>",
+        "collapsed": false,
+        "ratingMods": [],
+        "stakes": 1,
+        "type": "Cabine Comuni",
+        "damaged": false,
+        "track": {
+          "max": ""
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea.ship_aspects.Item.jSHd0qFVn47cPYeQ"
+      },
+      "_key": "!actors.items!yv3QsxrB7AhOVKJ7.MGzagWafmfzOxVu9"
+    },
+    {
+      "_id": "NMk6gw4CDINTwjRu",
+      "name": "Bombarda",
+      "type": "fitting",
+      "img": "icons/weapons/artillery/cannon-energy-plasma.webp",
+      "sort": 1200000,
+      "system": {
+        "details": "<p>Spara nubi di metallo lacerante, di solito bracciate di ritagli di rottami gettati nella canna. Infligge danni AD Laceranti a impatto totale.</p>",
+        "collapsed": false,
+        "ratingMods": [],
+        "stakes": 2,
+        "type": "Armamenti da Ponte",
+        "damaged": false,
+        "track": {
+          "max": ""
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea.ship_aspects.Item.1uSghHZK4Su4bnKW"
+      },
+      "_key": "!actors.items!yv3QsxrB7AhOVKJ7.NMk6gw4CDINTwjRu"
+    }
+  ],
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "southern-march",
+      "notes": "<p>La nave dei Jackalbone Marauders, per i combattimenti navali.</p><p><strong>Raiding Motif:</strong> fornisce porte stagne robuste, parapetti fortificati e un armadietto blindato con armi aggiuntive.</p><p><strong>Attacchi:</strong> Impellers (Blast CQ massiccio) · Mulcher (Serrated CQ massiccio) · Shrapnel Cannon (Serrated LR massiccio).</p><p><strong>Valutazioni:</strong> Armour 3, Seals 2, Speed 4, Saws 3, Stealth 1, Tilt 2 · <strong>Poste:</strong> 15.</p>"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "type": "Nave dei Jackalbone Marauders",
+    "size": "small",
+    "traits": "Tamburi da incursione e mulcher a prua",
+    "description": "<p>La nave dei Jackalbone Marauders, per i combattimenti navali.</p><p><strong>Raiding Motif:</strong> fornisce porte stagne robuste, parapetti fortificati e un armadietto blindato con armi aggiuntive.</p><p><strong>Attacchi:</strong> Impellers (Blast CQ massiccio) · Mulcher (Serrated CQ massiccio) · Shrapnel Cannon (Serrated LR massiccio).</p><p><strong>Valutazioni:</strong> Armour 3, Seals 2, Speed 4, Saws 3, Stealth 1, Tilt 2 · <strong>Poste:</strong> 15.</p>",
+    "damageMode": "equal",
+    "ratings": {
+      "armour": {
+        "value": 0,
+        "burn": 0,
+        "max": 3
+      },
+      "saws": {
+        "value": 0,
+        "burn": 0,
+        "max": 3
+      },
+      "seals": {
+        "value": 0,
+        "burn": 0,
+        "max": 2
+      },
+      "speed": {
+        "value": 0,
+        "burn": 0,
+        "max": 4
+      },
+      "stealth": {
+        "value": 0,
+        "burn": 0,
+        "max": 1
+      },
+      "tilt": {
+        "value": 0,
+        "burn": 0,
+        "max": 2
+      },
+      "depth": {
+        "value": 0,
+        "burn": 0,
+        "max": 3
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "The Southern March",
+    "actorLink": false,
+    "disposition": -1,
+    "texture": {
+      "src": "icons/environment/settlement/ship.webp"
+    }
+  },
+  "_key": "!actors!yv3QsxrB7AhOVKJ7"
+}

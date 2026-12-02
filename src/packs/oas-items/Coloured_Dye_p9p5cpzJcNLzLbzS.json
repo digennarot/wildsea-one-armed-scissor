@@ -1,0 +1,24 @@
+{
+  "_id": "p9p5cpzJcNLzLbzS",
+  "name": "Coloured Dye",
+  "type": "resource",
+  "img": "icons/consumables/plants/herb-tied-bundle-dried-yellow.webp",
+  "folder": "xOWkj8bjyd2mTyyW",
+  "sort": 125000,
+  "system": {
+    "details": "<p>Campione: si può cucinare, usare in alchimia e preparati, o scambiare con chi ne apprezza le proprietà.</p><p><em>Trovato: il kit di avvio dello Spielographer.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "specimen"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:coloured-dye"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!p9p5cpzJcNLzLbzS"
+}

@@ -1,0 +1,19 @@
+{
+  "_id": "19FMTUY29COZViV5",
+  "name": "Risorse del Pericolo selezionato",
+  "type": "script",
+  "scope": "global",
+  "img": "icons/containers/bags/sack-simple-leather-brown.webp",
+  "command": "const api = game.modules.get(\"wildsea-one-armed-scissor\")?.api;\nif (!api) return ui.notifications.error(\"Modulo The One-Armed Scissor non attivo.\");\nconst actor = canvas.tokens?.controlled[0]?.actor;\nif (!actor) return ui.notifications.warn(\"Seleziona il token di un Pericolo.\");\nawait api.Hazards.loot(actor.uuid);",
+  "folder": "e7L2GcBJkhefh975",
+  "sort": 700000,
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "hazard-loot"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!macros!19FMTUY29COZViV5"
+}

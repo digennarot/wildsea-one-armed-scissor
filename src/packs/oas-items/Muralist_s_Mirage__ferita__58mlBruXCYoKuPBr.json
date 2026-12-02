@@ -1,0 +1,28 @@
+{
+  "_id": "58mlBruXCYoKuPBr",
+  "name": "Muralist's Mirage (ferita)",
+  "type": "temporaryTrack",
+  "img": "icons/magic/unholy/orb-glowing-purple.webp",
+  "folder": "rr7LgLJR7N8VOPLd",
+  "sort": 0,
+  "system": {
+    "details": "<p>Malattia lieve trasmessa dall'acaro della muralfruit: tracciato ferita da 3 o 4 caselle (riducete il massimo a 3 se preferite). Si cura con riposo e risorse; ogni notte passata a dormire stringendo dei libri cura una casella. Sintomi: Carapace di pagine (mire senza un libro in mano; cut di uno per la stanchezza se non si fascia con pagine strappate).</p>",
+    "collapsed": false,
+    "track": {
+      "value": 0,
+      "burn": 0,
+      "max": 4
+    },
+    "type": "Malattia"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "muralists-mirage-injury"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!58mlBruXCYoKuPBr"
+}

@@ -1,0 +1,150 @@
+{
+  "_id": "FuNDy1zUwMtUnzDO",
+  "name": "Risorse trovate sulle onde",
+  "img": "icons/consumables/fruit/apple-glowing-green.webp",
+  "description": "<p>Risorse che l'equipaggio può raccogliere viaggiando. I twist potrebbero aggiungere la parola chiave pre-V o Heirloom.</p>",
+  "formula": "1d8",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "4MMD6IuBSXUvAOz8",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "document",
+      "name": "Fresh Splineapples",
+      "description": "",
+      "documentUuid": "Compendium.wildsea-one-armed-scissor.oas-items.Item.ZiQmm0F4JYJp5djA",
+      "img": "icons/svg/item-bag.svg",
+      "range": [
+        1,
+        1
+      ],
+      "_key": "!tables.results!FuNDy1zUwMtUnzDO.4MMD6IuBSXUvAOz8"
+    },
+    {
+      "_id": "4QdGFtsbA1Du7KGC",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "document",
+      "name": "Muralfruit Bundles",
+      "description": "",
+      "documentUuid": "Compendium.wildsea-one-armed-scissor.oas-items.Item.w8cbUxTEPNg3Iu4M",
+      "img": "icons/svg/item-bag.svg",
+      "range": [
+        2,
+        2
+      ],
+      "_key": "!tables.results!FuNDy1zUwMtUnzDO.4QdGFtsbA1Du7KGC"
+    },
+    {
+      "_id": "SFpxFLbryGMHGheK",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "document",
+      "name": "Ancient Literature",
+      "description": "",
+      "documentUuid": "Compendium.wildsea-one-armed-scissor.oas-items.Item.KaqhvyYWiiELzEVA",
+      "img": "icons/svg/item-bag.svg",
+      "range": [
+        3,
+        3
+      ],
+      "_key": "!tables.results!FuNDy1zUwMtUnzDO.SFpxFLbryGMHGheK"
+    },
+    {
+      "_id": "rLEDteHf2nz0Zkxs",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "document",
+      "name": "Leather Twists",
+      "description": "",
+      "documentUuid": "Compendium.wildsea-one-armed-scissor.oas-items.Item.ZPFiLFHFJs9lH6AH",
+      "img": "icons/svg/item-bag.svg",
+      "range": [
+        4,
+        4
+      ],
+      "_key": "!tables.results!FuNDy1zUwMtUnzDO.rLEDteHf2nz0Zkxs"
+    },
+    {
+      "_id": "MpBFKx1PGWJvkpHM",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "document",
+      "name": "Binding Glue",
+      "description": "",
+      "documentUuid": "Compendium.wildsea-one-armed-scissor.oas-items.Item.q3uDyvfUI5mowNei",
+      "img": "icons/svg/item-bag.svg",
+      "range": [
+        5,
+        5
+      ],
+      "_key": "!tables.results!FuNDy1zUwMtUnzDO.MpBFKx1PGWJvkpHM"
+    },
+    {
+      "_id": "ZkF33jUUAzqO9rGB",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "document",
+      "name": "The Open Waves",
+      "description": "",
+      "documentUuid": "Compendium.wildsea-one-armed-scissor.oas-items.Item.tVOPwuFcaW0pf5qd",
+      "img": "icons/svg/item-bag.svg",
+      "range": [
+        6,
+        6
+      ],
+      "_key": "!tables.results!FuNDy1zUwMtUnzDO.ZkF33jUUAzqO9rGB"
+    },
+    {
+      "_id": "qBPtGQTfLJKHKcSF",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "document",
+      "name": "Words on the Wind",
+      "description": "",
+      "documentUuid": "Compendium.wildsea-one-armed-scissor.oas-items.Item.VTawEazbXVH5oms1",
+      "img": "icons/svg/item-bag.svg",
+      "range": [
+        7,
+        7
+      ],
+      "_key": "!tables.results!FuNDy1zUwMtUnzDO.qBPtGQTfLJKHKcSF"
+    },
+    {
+      "_id": "eeoMEpT0DW9pv357",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "document",
+      "name": "A Bark Carving",
+      "description": "",
+      "documentUuid": "Compendium.wildsea-one-armed-scissor.oas-items.Item.GXe48nlUJbYZBpz9",
+      "img": "icons/svg/item-bag.svg",
+      "range": [
+        8,
+        8
+      ],
+      "_key": "!tables.results!FuNDy1zUwMtUnzDO.eeoMEpT0DW9pv357"
+    }
+  ],
+  "folder": "dnzkXmj9oLqtemHS",
+  "sort": 800000,
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "waves-resources"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!tables!FuNDy1zUwMtUnzDO"
+}

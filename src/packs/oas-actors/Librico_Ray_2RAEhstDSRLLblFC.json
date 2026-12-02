@@ -1,0 +1,434 @@
+{
+  "_id": "2RAEhstDSRLLblFC",
+  "name": "Librico Ray",
+  "type": "hazard",
+  "img": "modules/wildsea-one-armed-scissor/assets/art/librico-ray.webp",
+  "folder": "QlCgghJ2W8zvgd3d",
+  "sort": 100000,
+  "system": {
+    "type": "Bestia",
+    "size": "huge",
+    "traits": "Una fame di parola scritta",
+    "description": "<p>Creature rare con un appetito ancora più raro, le librico ray (che in realtà sono una specie di lumaca e non hanno nulla a che fare con i vecchi mari salati) sono impegnate in una caccia infinita e vorace alla parola stampata. Si rimpinzano di libri e pergamene, bevendo l'inchiostro e masticando la carta per farne polpa con cui costruire il nido: non è la materia che cercano, ma il nebuloso potenziale, simile a un sussurro, delle parole su una pagina.</p><p>La ray della Hanging Manor vive da cinquant'anni nei polverosi saloni del vecchio edificio, ed è stata portata in superficie insieme alla sua casa dal recente terremoto. È confusa e disorientata, e cerca di proteggere la sua letteratura accumulata e il suo territorio familiare dalle incursioni di saccheggiatori in cerca di libri come l'equipaggio della One-Armed Scissor.</p><p>Usate una librico ray quando volete che l'equipaggio affronti un avversario che potrebbe cercare lo stesso tipo di bottino, ma per una ragione molto diversa, o quando volete metterlo alla prova con qualcosa più interessato a divorare la sua scorta di carte nautiche che i suoi compagni o la sua ciurma.</p><h3>Incontri d'esempio</h3><ul><li><strong>Vantaggio in casa</strong> (Difficile): Nella Hanging Manor la ray cala da un soffitto a volta o sfonda una fila di librerie. Alla prima interruzione cambia luogo (torre fatiscente, esterno dei muri); alla seconda si ritira nei seminterrati tra i cumuli di libri. @Track[6,6,4]{Librico Ray – Vantaggio in casa}</li><li><strong>Carico affamato</strong> (Difficile): Nella stiva della Scissor, lo spazio ristretto le permette di colpire più membri dell'equipaggio (Blunt CQ). All'interruzione sfonda il soffitto e porta lo scontro sul ponte, destabilizzando la nave (tracciato a tempo), oppure fugge verso il suo territorio. @Track[8,5]{Librico Ray – Carico affamato} @Track[5]{La Scissor scivola tra le onde}</li></ul>",
+    "sight": [
+      {
+        "id": "0JxrSADUOC47QOdb",
+        "text": "Bava simile a inchiostro sulle foglie"
+      },
+      {
+        "id": "nLg9uRuwVN1DDvUS",
+        "text": "Una massa pulsante di carne viscida e coriacea"
+      },
+      {
+        "id": "e9UCxTMCrDAgQ1FM",
+        "text": "Copertine di libri abbandonate"
+      }
+    ],
+    "sound": [
+      {
+        "id": "MCUmkXf4uBSzw6c9",
+        "text": "Lo spruzzo dell'inchiostro"
+      },
+      {
+        "id": "XQVU1vgDQTcvrpJY",
+        "text": "Lo schiocco umido di un fianco"
+      }
+    ],
+    "smell": [
+      {
+        "id": "M1LNu9nUFXmR2KGG",
+        "text": "Polveroso, umido, una biblioteca con il tetto che perde"
+      }
+    ],
+    "taste": [
+      {
+        "id": "cKCjtHLZKgR4y3sm",
+        "text": "Sangue amaro come inchiostro, ma pelle burrosa"
+      }
+    ],
+    "touch": []
+  },
+  "items": [
+    {
+      "_id": "rSFx3pWParOFxIeT",
+      "name": "Nascondersi e consumare",
+      "type": "attribute",
+      "img": "icons/svg/target.svg",
+      "sort": 100000,
+      "system": {
+        "details": "<p>Le ray sono quasi una specie in via d'estinzione sulle onde, soprattutto per la mancanza di nuovo materiale stampato. Si trovano molto più spesso a strisciare nei passaggi di antiche rovine, templi della conoscenza e cortili scolastici, spesso trascinate nel Sink o nel Drown dallo spostamento delle radici molto più in basso.</p>",
+        "collapsed": false,
+        "type": "drive"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!2RAEhstDSRLLblFC.rSFx3pWParOFxIeT"
+    },
+    {
+      "_id": "CrfaIxv1kZA46HMH",
+      "name": "Invertebrata",
+      "type": "attribute",
+      "img": "icons/svg/aura.svg",
+      "sort": 200000,
+      "system": {
+        "details": "<p>Ma appiccicosa di inchiostro lavorato e colla da rilegatura. Può infilarsi in spazi ristretti nonostante le grandi dimensioni, e lascia scie viscide che la rendono difficile da seguire. Le librico ray sono vulnerabili ai danni Flame, Salt e Acid, ma resistenti a Toxin e Spike.</p>",
+        "collapsed": false,
+        "type": "aspect"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!2RAEhstDSRLLblFC.CrfaIxv1kZA46HMH"
+    },
+    {
+      "_id": "0WxWIHV6oBrNDeyt",
+      "name": "Fauci di ray",
+      "type": "attribute",
+      "img": "icons/svg/aura.svg",
+      "sort": 300000,
+      "system": {
+        "details": "<p>Senza denti ma abbastanza larghe da mordere e inghiottire. Infligge danni Blunt CQ.</p>",
+        "collapsed": false,
+        "type": "aspect"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!2RAEhstDSRLLblFC.0WxWIHV6oBrNDeyt"
+    },
+    {
+      "_id": "aka01YQEWF8hVOSd",
+      "name": "Fame di carte",
+      "type": "attribute",
+      "img": "icons/svg/aura.svg",
+      "sort": 400000,
+      "system": {
+        "details": "<p>Anche mentre difende il suo territorio, l'istinto primordiale della ray è consumare informazioni scritte: preferisce prendere di mira membri dell'equipaggio che portano con sé carte nautiche o libri, cercando di inghiottirli interi o di avvolgerli nel suo corpo gelatinoso (infliggendo pesanti danni Salt CQ e rubando quelle risorse nel processo).</p>",
+        "collapsed": false,
+        "type": "aspect"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!2RAEhstDSRLLblFC.aka01YQEWF8hVOSd"
+    },
+    {
+      "_id": "wlG3gYgwT3Cax0BD",
+      "name": "Pinne come pagine che si girano",
+      "type": "attribute",
+      "img": "icons/svg/eye.svg",
+      "sort": 500000,
+      "system": {
+        "details": "<p>Le pinne della librico ray sono molto sviluppate e decorate con glifi simili a parole, che le permettono di muoversi a velocità incredibile.</p>",
+        "collapsed": false,
+        "type": "quirk"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!2RAEhstDSRLLblFC.wlG3gYgwT3Cax0BD"
+    },
+    {
+      "_id": "OWHFBNND3T213wjY",
+      "name": "Sapere d'inchiostro",
+      "type": "attribute",
+      "img": "icons/svg/eye.svg",
+      "sort": 600000,
+      "system": {
+        "details": "<p>Scritte in Highvin percorrono la pelle di alcune librico ray, raccontando antichi segreti se si riesce a leggerle sotto lo spesso strato di bava mangia-carta.</p>",
+        "collapsed": false,
+        "type": "quirk"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!2RAEhstDSRLLblFC.OWHFBNND3T213wjY"
+    },
+    {
+      "_id": "2d9uB1giL67cZNv5",
+      "name": "Ray navigatrice",
+      "type": "attribute",
+      "img": "icons/svg/eye.svg",
+      "sort": 700000,
+      "system": {
+        "details": "<p>Mentre la maggior parte delle ray consuma carte nautiche solo quando capita, questa ne ha sviluppato il gusto. Gli attacchi con le Fauci di ray distruggono le risorse Charts prima di infliggere danni all'equipaggio.</p>",
+        "collapsed": false,
+        "type": "quirk"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!2RAEhstDSRLLblFC.2d9uB1giL67cZNv5"
+    },
+    {
+      "_id": "mad9IaeKlmoMjuQh",
+      "name": "Pericolo liquido",
+      "type": "attribute",
+      "img": "icons/svg/eye.svg",
+      "sort": 800000,
+      "system": {
+        "details": "<p>Quando è infuriata o messa all'angolo, una librico ray potrebbe iniziare a spruzzare bava simile a inchiostro nell'area circostante, rendendo il terreno pericolosamente scivoloso o fastidiosamente appiccicoso. Un getto di questa sostanza può infliggere danni Toxin o Acid LR, e potrebbe oscurare la vista.</p>",
+        "collapsed": false,
+        "type": "quirk"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!2RAEhstDSRLLblFC.mad9IaeKlmoMjuQh"
+    },
+    {
+      "_id": "dmhzPqcx4IUquACY",
+      "name": "Mouldering Pre-V Tomes",
+      "type": "resource",
+      "img": "icons/tools/hand/wrench-steel-grey.webp",
+      "sort": 900000,
+      "system": {
+        "details": "<p>Materiali di recupero: servono per riparare attrezzatura, creare attrezzatura temporanea o come arma improvvisata.</p><p><em>Trovato: la librico ray.</em></p>",
+        "collapsed": false,
+        "tags": "",
+        "type": "salvage"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea-one-armed-scissor.oas-items.Item.w9C1PcaHoTpxpkjN"
+      },
+      "_key": "!actors.items!2RAEhstDSRLLblFC.dmhzPqcx4IUquACY"
+    },
+    {
+      "_id": "5AzCx2hwTpdeLUzA",
+      "name": "Binding Glue",
+      "type": "resource",
+      "img": "icons/tools/hand/wrench-steel-grey.webp",
+      "sort": 1000000,
+      "system": {
+        "details": "<p>Materiali di recupero: servono per riparare attrezzatura, creare attrezzatura temporanea o come arma improvvisata.</p><p><em>Trovato: le onde attorno a Three Masks; anche dalla librico ray.</em></p>",
+        "collapsed": false,
+        "tags": "",
+        "type": "salvage"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea-one-armed-scissor.oas-items.Item.q3uDyvfUI5mowNei"
+      },
+      "_key": "!actors.items!2RAEhstDSRLLblFC.5AzCx2hwTpdeLUzA"
+    },
+    {
+      "_id": "4k9cTr5pHUvseZ7G",
+      "name": "Inkblot Stomach",
+      "type": "resource",
+      "img": "icons/consumables/plants/herb-tied-bundle-dried-yellow.webp",
+      "sort": 1100000,
+      "system": {
+        "details": "<p>Campione: si può cucinare, usare in alchimia e preparati, o scambiare con chi ne apprezza le proprietà.</p><p><em>Trovato: la librico ray.</em></p>",
+        "collapsed": false,
+        "tags": "",
+        "type": "specimen"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea-one-armed-scissor.oas-items.Item.oKx5GneJk2s59o1b"
+      },
+      "_key": "!actors.items!2RAEhstDSRLLblFC.4k9cTr5pHUvseZ7G"
+    },
+    {
+      "_id": "4GWosCSY6fOCOd6F",
+      "name": "Ray Fins",
+      "type": "resource",
+      "img": "icons/consumables/plants/herb-tied-bundle-dried-yellow.webp",
+      "sort": 1200000,
+      "system": {
+        "details": "<p>Campione: si può cucinare, usare in alchimia e preparati, o scambiare con chi ne apprezza le proprietà.</p><p><em>Trovato: la librico ray.</em></p>",
+        "collapsed": false,
+        "tags": "",
+        "type": "specimen"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea-one-armed-scissor.oas-items.Item.8wMqWsVkjx0Dcy15"
+      },
+      "_key": "!actors.items!2RAEhstDSRLLblFC.4GWosCSY6fOCOd6F"
+    },
+    {
+      "_id": "P1VDsvUg5TEdKesD",
+      "name": "Hunger for Knowledge",
+      "type": "resource",
+      "img": "icons/magic/perception/eye-slit-red-orange.webp",
+      "sort": 1300000,
+      "system": {
+        "details": "<p>Sussurro: un frammento di conoscenza o di voce. Si consuma per ottenere un aiuto o un'ispirazione legata al suo tema.</p><p><em>Trovato: la librico ray.</em></p>",
+        "collapsed": false,
+        "tags": "",
+        "type": "whisper"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea-one-armed-scissor.oas-items.Item.zXF2o9mjpweybOFz"
+      },
+      "_key": "!actors.items!2RAEhstDSRLLblFC.P1VDsvUg5TEdKesD"
+    },
+    {
+      "_id": "mBRfJMBT5rlxo7QG",
+      "name": "Eat to Learn",
+      "type": "resource",
+      "img": "icons/magic/perception/eye-slit-red-orange.webp",
+      "sort": 1400000,
+      "system": {
+        "details": "<p>Sussurro: un frammento di conoscenza o di voce. Si consuma per ottenere un aiuto o un'ispirazione legata al suo tema.</p><p><em>Trovato: la librico ray.</em></p>",
+        "collapsed": false,
+        "tags": "",
+        "type": "whisper"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea-one-armed-scissor.oas-items.Item.eGbWaQQJEL9qGeYV"
+      },
+      "_key": "!actors.items!2RAEhstDSRLLblFC.mBRfJMBT5rlxo7QG"
+    },
+    {
+      "_id": "SskwEALKmyWD0f0v",
+      "name": "Library Road Sketch",
+      "type": "resource",
+      "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+      "sort": 1500000,
+      "system": {
+        "details": "<p>Carta nautica: si consuma per scoprire un luogo, una rotta o un segreto delle onde circostanti.</p><p><em>Trovato: la librico ray.</em></p>",
+        "collapsed": false,
+        "tags": "",
+        "type": "chart"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea-one-armed-scissor.oas-items.Item.4XdRqSWu9AnludR1"
+      },
+      "_key": "!actors.items!2RAEhstDSRLLblFC.SskwEALKmyWD0f0v"
+    },
+    {
+      "_id": "vp2jfvFMQCbwxwrK",
+      "name": "A Slimy Chart",
+      "type": "resource",
+      "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+      "sort": 1600000,
+      "system": {
+        "details": "<p>Carta nautica: si consuma per scoprire un luogo, una rotta o un segreto delle onde circostanti.</p><p><em>Trovato: la librico ray.</em></p>",
+        "collapsed": false,
+        "tags": "",
+        "type": "chart"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea-one-armed-scissor.oas-items.Item.6DQcA7NPje8KDfIH"
+      },
+      "_key": "!actors.items!2RAEhstDSRLLblFC.vp2jfvFMQCbwxwrK"
+    }
+  ],
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "librico-ray",
+      "components": {
+        "encounters": [
+          {
+            "id": "home-advantage",
+            "label": "Vantaggio in casa",
+            "difficulty": "hard",
+            "summary": "Nella Hanging Manor la ray cala da un soffitto a volta o sfonda una fila di librerie. Alla prima interruzione cambia luogo (torre fatiscente, esterno dei muri); alla seconda si ritira nei seminterrati tra i cumuli di libri.",
+            "quirks": [],
+            "tracks": [
+              {
+                "id": "ray-home",
+                "label": "Librico Ray – Vantaggio in casa",
+                "groups": "6,6,4",
+                "visibility": "open",
+                "notes": ""
+              }
+            ]
+          },
+          {
+            "id": "hungry-cargo",
+            "label": "Carico affamato",
+            "difficulty": "hard",
+            "summary": "Nella stiva della Scissor, lo spazio ristretto le permette di colpire più membri dell'equipaggio (Blunt CQ). All'interruzione sfonda il soffitto e porta lo scontro sul ponte, destabilizzando la nave (tracciato a tempo), oppure fugge verso il suo territorio.",
+            "quirks": [],
+            "tracks": [
+              {
+                "id": "ray-cargo",
+                "label": "Librico Ray – Carico affamato",
+                "groups": "8,5",
+                "visibility": "open",
+                "notes": ""
+              },
+              {
+                "id": "scissor-sinking",
+                "label": "La Scissor scivola tra le onde",
+                "groups": "5",
+                "visibility": "open",
+                "notes": "Tracciato a tempo aggiuntivo: da aggiungere solo se la ray porta lo scontro sul ponte. Lunghezza proposta dal modulo (il PDF non la indica)."
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Librico Ray",
+    "actorLink": false,
+    "disposition": -1,
+    "texture": {
+      "src": "modules/wildsea-one-armed-scissor/assets/tokens/librico-ray.webp"
+    }
+  },
+  "_key": "!actors!2RAEhstDSRLLblFC"
+}

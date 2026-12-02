@@ -1,0 +1,28 @@
+{
+  "_id": "StV6iwQPaA6MTTJs",
+  "name": "Quillhound",
+  "type": "aspect",
+  "img": "icons/creatures/mammals/wolf-shadow-black.webp",
+  "folder": "C5K0T3Kn0IMHzKrJ",
+  "sort": 90000,
+  "system": {
+    "details": "<p>Un lontano cugino del pinwolf che infligge danni Spike CQ. Puoi usare un compito per ottenere una risorsa: Hound's Ink, Hound's Quill o Hound's Binding.</p>",
+    "collapsed": false,
+    "track": {
+      "value": 0,
+      "burn": 0,
+      "max": 2
+    },
+    "type": "Companion"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "quillhound"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!StV6iwQPaA6MTTJs"
+}

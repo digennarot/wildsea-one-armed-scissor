@@ -1,0 +1,19 @@
+{
+  "_id": "Bg4XHuTd6cFnmX2N",
+  "name": "Tiro di fortuna (Restringere le possibilità)",
+  "type": "script",
+  "scope": "global",
+  "img": "icons/sundries/gaming/dice-runed-brown.webp",
+  "command": "const api = game.modules.get(\"wildsea-one-armed-scissor\")?.api;\nif (!api) return ui.notifications.error(\"Modulo The One-Armed Scissor non attivo.\");\nawait api.Journeys.luckRoll();",
+  "folder": "e7L2GcBJkhefh975",
+  "sort": 500000,
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "luck-roll"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!macros!Bg4XHuTd6cFnmX2N"
+}

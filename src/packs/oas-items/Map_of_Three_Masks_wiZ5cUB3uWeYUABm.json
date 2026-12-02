@@ -1,0 +1,24 @@
+{
+  "_id": "wiZ5cUB3uWeYUABm",
+  "name": "Map of Three Masks",
+  "type": "resource",
+  "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+  "folder": "qjvEMl4D2bsw7UT9",
+  "sort": 9000,
+  "system": {
+    "details": "<p>Carta nautica: si consuma per scoprire un luogo, una rotta o un segreto delle onde circostanti.</p><p><em>Trovato: Polaski's, Three Masks.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "chart"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:map-of-three-masks"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!wiZ5cUB3uWeYUABm"
+}

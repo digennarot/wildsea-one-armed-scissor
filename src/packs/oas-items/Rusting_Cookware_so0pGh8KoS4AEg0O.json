@@ -1,0 +1,24 @@
+{
+  "_id": "so0pGh8KoS4AEg0O",
+  "name": "Rusting Cookware",
+  "type": "resource",
+  "img": "icons/tools/hand/wrench-steel-grey.webp",
+  "folder": "GWdMfd9hzs82W1Dm",
+  "sort": 44000,
+  "system": {
+    "details": "<p>Materiali di recupero: servono per riparare attrezzatura, creare attrezzatura temporanea o come arma improvvisata.</p><p><em>Trovato: la cambusa della One-Armed Scissor.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "salvage"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:rusting-cookware"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!so0pGh8KoS4AEg0O"
+}

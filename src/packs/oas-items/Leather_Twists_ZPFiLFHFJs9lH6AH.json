@@ -1,0 +1,24 @@
+{
+  "_id": "ZPFiLFHFJs9lH6AH",
+  "name": "Leather Twists",
+  "type": "resource",
+  "img": "icons/tools/hand/wrench-steel-grey.webp",
+  "folder": "MLpWiWDlR1NO2Bk7",
+  "sort": 21000,
+  "system": {
+    "details": "<p>Materiali di recupero: servono per riparare attrezzatura, creare attrezzatura temporanea o come arma improvvisata.</p><p><em>Trovato: le onde attorno a Three Masks.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "salvage"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:leather-twists"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!ZPFiLFHFJs9lH6AH"
+}

@@ -1,0 +1,24 @@
+{
+  "_id": "GimpibQoUEIkdjbR",
+  "name": "Fresh Fireflies",
+  "type": "resource",
+  "img": "icons/consumables/plants/herb-tied-bundle-dried-yellow.webp",
+  "folder": "vptvMd46iZPnG2wr",
+  "sort": 98000,
+  "system": {
+    "details": "<p>Campione: si può cucinare, usare in alchimia e preparati, o scambiare con chi ne apprezza le proprietà.</p><p><em>Trovato: The Argument, Port Fyzeo.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "specimen"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:fresh-fireflies"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!GimpibQoUEIkdjbR"
+}

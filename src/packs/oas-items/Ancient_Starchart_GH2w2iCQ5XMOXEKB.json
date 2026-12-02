@@ -1,0 +1,24 @@
+{
+  "_id": "GH2w2iCQ5XMOXEKB",
+  "name": "Ancient Starchart",
+  "type": "resource",
+  "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+  "folder": "Gzf816dotAuMWvKj",
+  "sort": 55000,
+  "system": {
+    "details": "<p>Carta nautica: si consuma per scoprire un luogo, una rotta o un segreto delle onde circostanti.</p><p><em>Trovato: la sala dell'osservatorio della Hanging Manor.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "chart"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:ancient-starchart"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!GH2w2iCQ5XMOXEKB"
+}

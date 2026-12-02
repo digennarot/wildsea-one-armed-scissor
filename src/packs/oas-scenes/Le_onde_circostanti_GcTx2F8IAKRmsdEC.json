@@ -1,0 +1,144 @@
+{
+  "_id": "GcTx2F8IAKRmsdEC",
+  "name": "Le onde circostanti",
+  "navName": "Le onde circostanti",
+  "navigation": true,
+  "navOrder": 1,
+  "thumb": "modules/wildsea-one-armed-scissor/assets/scenes/waves-thumb.webp",
+  "width": 2400,
+  "height": 1600,
+  "padding": 0,
+  "grid": {
+    "type": 0,
+    "size": 100
+  },
+  "tokenVision": false,
+  "background": {
+    "src": "modules/wildsea-one-armed-scissor/assets/scenes/waves.webp",
+    "fit": "fill"
+  },
+  "backgroundColor": "#1a201c",
+  "levels": [
+    {
+      "_id": "ujL7Xe5uhlmPvutJ",
+      "name": "Le onde circostanti",
+      "sort": 0,
+      "elevation": {
+        "bottom": 0
+      },
+      "background": {
+        "src": "modules/wildsea-one-armed-scissor/assets/scenes/waves.webp",
+        "color": "#1a201c"
+      },
+      "textures": {
+        "fit": "fill"
+      },
+      "flags": {},
+      "_key": "!scenes.levels!GcTx2F8IAKRmsdEC.ujL7Xe5uhlmPvutJ"
+    }
+  ],
+  "initialLevel": "ujL7Xe5uhlmPvutJ",
+  "notes": [
+    {
+      "_id": "1N7CsOhzTEowADCL",
+      "entryId": "lJvXeHnyf6EjRqfI",
+      "pageId": "wN4bGqo2Hrfi3wqB",
+      "x": 288,
+      "y": 192,
+      "elevation": 0,
+      "sort": 0,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "tint": "#f4ecd6"
+      },
+      "iconSize": 64,
+      "text": "Descrivere le onde circostanti",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#f4ecd6",
+      "global": true,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.notes!GcTx2F8IAKRmsdEC.1N7CsOhzTEowADCL"
+    },
+    {
+      "_id": "EDG5EPJsLD7iGCPJ",
+      "entryId": "lJvXeHnyf6EjRqfI",
+      "pageId": "J5ZD6K99ezF9FK4J",
+      "x": 2112,
+      "y": 192,
+      "elevation": 0,
+      "sort": 1,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "tint": "#f4ecd6"
+      },
+      "iconSize": 64,
+      "text": "Gestire un viaggio",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#f4ecd6",
+      "global": true,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.notes!GcTx2F8IAKRmsdEC.EDG5EPJsLD7iGCPJ"
+    },
+    {
+      "_id": "3Jl7O7aegxyiHm9A",
+      "entryId": "lJvXeHnyf6EjRqfI",
+      "pageId": "1oWDQSObPlBatLiX",
+      "x": 288,
+      "y": 880,
+      "elevation": 0,
+      "sort": 2,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "tint": "#f4ecd6"
+      },
+      "iconSize": 64,
+      "text": "Risultati di guardia",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#f4ecd6",
+      "global": true,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.notes!GcTx2F8IAKRmsdEC.3Jl7O7aegxyiHm9A"
+    },
+    {
+      "_id": "ArCQdraqZkG4l6Zb",
+      "entryId": "lJvXeHnyf6EjRqfI",
+      "pageId": "KmLMFw90BH4OsmLI",
+      "x": 2112,
+      "y": 880,
+      "elevation": 0,
+      "sort": 3,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "tint": "#f4ecd6"
+      },
+      "iconSize": 64,
+      "text": "Istantanee e fili narrativi",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#f4ecd6",
+      "global": true,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.notes!GcTx2F8IAKRmsdEC.ArCQdraqZkG4l6Zb"
+    }
+  ],
+  "journal": "lJvXeHnyf6EjRqfI",
+  "journalEntryPage": "wN4bGqo2Hrfi3wqB",
+  "folder": "XhR7uOz3gIaIS5oW",
+  "sort": 200000,
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "waves"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!scenes!GcTx2F8IAKRmsdEC"
+}

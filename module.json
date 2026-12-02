@@ -1,0 +1,160 @@
+{
+  "id": "wildsea-one-armed-scissor",
+  "type": "module",
+  "title": "The Wildsea – The One-Armed Scissor (IT)",
+  "description": "<p>L'avventura introduttiva <em>The One-Armed Scissor</em> per The Wildsea, in italiano: diario della Lucciola, pericoli, PNG, navi, risorse, tabelle casuali, macro e una Plancia della Lucciola (ApplicationV2) per comporre incontri e tracciati con un approccio Entity-Component-Composition. Include le scene illustrate e i contenuti dell&#39;edizione Enhanced Digital (seguiti, Port Fyzeo, Fyzean Pitchers, Muralist&#39;s Mirage, post Spielographer).</p>",
+  "version": "1.1.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14.370"
+  },
+  "authors": [
+    {
+      "name": "Tiziano Di Gennaro"
+    }
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "wildsea",
+        "type": "system",
+        "manifest": "https://github.com/digennarot/wildsea-foundry/releases/latest/download/system.json",
+        "compatibility": {
+          "minimum": "0.2.23"
+        }
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/module.mjs"
+  ],
+  "styles": [
+    "styles/one-armed-scissor.css"
+  ],
+  "languages": [
+    {
+      "lang": "it",
+      "name": "Italiano",
+      "path": "lang/it.json"
+    },
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "packs": [
+    {
+      "name": "oas-adventure",
+      "label": "One-Armed Scissor – Avventura",
+      "path": "packs/oas-adventure",
+      "type": "Adventure",
+      "system": "wildsea",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "oas-journals",
+      "label": "One-Armed Scissor – Diario della Lucciola",
+      "path": "packs/oas-journals",
+      "type": "JournalEntry",
+      "system": "wildsea",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "oas-scenes",
+      "label": "One-Armed Scissor – Scene",
+      "path": "packs/oas-scenes",
+      "type": "Scene",
+      "system": "wildsea",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "oas-actors",
+      "label": "One-Armed Scissor – Pericoli, PNG e Navi",
+      "path": "packs/oas-actors",
+      "type": "Actor",
+      "system": "wildsea",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "oas-items",
+      "label": "One-Armed Scissor – Risorse e Aspetti",
+      "path": "packs/oas-items",
+      "type": "Item",
+      "system": "wildsea",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "oas-tables",
+      "label": "One-Armed Scissor – Tabelle",
+      "path": "packs/oas-tables",
+      "type": "RollTable",
+      "system": "wildsea",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "oas-macros",
+      "label": "One-Armed Scissor – Macro della Lucciola",
+      "path": "packs/oas-macros",
+      "type": "Macro",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "The One-Armed Scissor",
+      "sorting": "m",
+      "color": "#3b5323",
+      "packs": [
+        "oas-adventure",
+        "oas-journals",
+        "oas-scenes",
+        "oas-actors",
+        "oas-items",
+        "oas-tables",
+        "oas-macros"
+      ]
+    }
+  ],
+  "flags": {
+    "hotReload": {
+      "extensions": [
+        "css",
+        "hbs",
+        "json"
+      ],
+      "paths": [
+        "styles",
+        "templates",
+        "lang"
+      ]
+    }
+  },
+  "media": [
+    {
+      "type": "cover",
+      "url": "modules/wildsea-one-armed-scissor/assets/art/hanging-manor.webp"
+    }
+  ]
+}

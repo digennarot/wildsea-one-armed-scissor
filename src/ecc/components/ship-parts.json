@@ -1,0 +1,758 @@
+{
+  "Anchor System": {
+    "name": "Sistema d'Ancoraggio",
+    "nameEn": "Anchor System",
+    "type": "fitting",
+    "img": "icons/tools/nautical/anchor-chain-white.webp",
+    "system": {
+      "details": "<p>Tratti di catena con pesanti ganci ricurvi, usati per ancorare le navi ai rami del Selvapelago. Quasi tutte le navi ne sono dotate di serie.</p>",
+      "collapsed": false,
+      "ratingMods": [],
+      "stakes": 0,
+      "type": "Moduli Generici",
+      "damaged": false,
+      "track": {
+        "max": ""
+      }
+    },
+    "source": "Compendium.wildsea.ship_aspects.Item.sFUdfmBexHNNNJvw"
+  },
+  "Broadwood": {
+    "name": "Duraquercia",
+    "nameEn": "Broadwood",
+    "type": "design",
+    "img": "icons/commodities/wood/log-cut-hickory-brown.webp",
+    "system": {
+      "details": "<p>Assi di legno ricavate dagli alberi più affidabili del Selvapelago. Robuste e flessibili.</p>",
+      "collapsed": false,
+      "ratingMods": [
+        {
+          "rating": "tilt",
+          "value": 1
+        }
+      ],
+      "stakes": 1,
+      "type": "hull",
+      "track": {
+        "max": ""
+      }
+    },
+    "source": "Compendium.wildsea.ship_aspects.Item.cogbEAUzW0T33j2D"
+  },
+  "Cargo Bay Extension": {
+    "name": "Estensione della Stiva",
+    "nameEn": "Cargo Bay Extension",
+    "type": "fitting",
+    "img": "icons/environment/settlement/house-construction.webp",
+    "system": {
+      "details": "<p>Uno spazio più ampio con reti da carico, rastrelliere a muro e sezioni rinforzate per gli oggetti più pericolosi.</p>",
+      "collapsed": false,
+      "ratingMods": [],
+      "stakes": 1,
+      "type": "Cabine Comuni",
+      "damaged": false,
+      "track": {
+        "max": ""
+      }
+    },
+    "source": "Compendium.wildsea.ship_aspects.Item.3NpN6Zz6u0wpm4OJ"
+  },
+  "Cargo Crane": {
+    "name": "Carroponte",
+    "nameEn": "Cargo Crane",
+    "type": "fitting",
+    "img": "icons/commodities/tech/lever.webp",
+    "system": {
+      "details": "<p>Una robusta gru per caricare e scaricare le merci, capace di sollevare oggetti estremamente pesanti senza sbilanciare la nave.</p>",
+      "collapsed": false,
+      "ratingMods": [],
+      "stakes": 1,
+      "type": "Moduli Generici",
+      "damaged": false,
+      "track": {
+        "max": ""
+      }
+    },
+    "source": "Compendium.wildsea.ship_aspects.Item.iLgMGdb2s95t00It"
+  },
+  "Ceramic": {
+    "name": "Ceramica",
+    "nameEn": "Ceramic",
+    "type": "design",
+    "img": "icons/commodities/stone/clay-orange.webp",
+    "system": {
+      "details": "<p>Un guscio di pesante argilla cotta. Appariscente e fragile, a meno che non venga mantenuto con grande cura.</p>",
+      "collapsed": false,
+      "ratingMods": [
+        {
+          "rating": "armour",
+          "value": 1
+        },
+        {
+          "rating": "seals",
+          "value": 1
+        }
+      ],
+      "stakes": 2,
+      "type": "hull",
+      "track": {
+        "max": ""
+      }
+    },
+    "source": "Compendium.wildsea.ship_aspects.Item.0NAqHulrK4biDccm"
+  },
+  "Chemical Compressor": {
+    "name": "Compressore Chimico",
+    "nameEn": "Chemical Compressor",
+    "type": "design",
+    "img": "icons/commodities/tech/furnace-modern.webp",
+    "system": {
+      "details": "<p>Il motore più comune delle onde fruscianti, affidabilmente inaffidabile ma estremamente facile da alimentare.</p><p>Alimentato con frutta schiacciata e gusci di insetti.</p>",
+      "collapsed": false,
+      "ratingMods": [
+        {
+          "rating": "speed",
+          "value": 1
+        }
+      ],
+      "stakes": 1,
+      "type": "engine",
+      "track": {
+        "max": ""
+      }
+    },
+    "source": "Compendium.wildsea.ship_aspects.Item.NigZhvVjZ27OvX3X"
+  },
+  "Firefly Lanterns": {
+    "name": "Lanterne a Lucciola",
+    "nameEn": "Firefly Lanterns",
+    "type": "fitting",
+    "img": "icons/sundries/lights/torch-brown.webp",
+    "system": {
+      "details": "<p>Una rete di lanterne i cui luminosi abitanti si svegliano o si addormentano con un colpetto sul vetro, pronte a illuminare qualsiasi parte della nave.</p>",
+      "collapsed": false,
+      "ratingMods": [],
+      "stakes": 1,
+      "type": "Moduli Generici",
+      "damaged": false,
+      "track": {
+        "max": ""
+      }
+    },
+    "source": "Compendium.wildsea.ship_aspects.Item.nvBwGxy6rh8NplbP"
+  },
+  "Flatbed": {
+    "name": "Pianale",
+    "nameEn": "Flatbed",
+    "type": "fitting",
+    "img": "icons/tools/nautical/anchor-blue.webp",
+    "system": {
+      "details": "<p>Ti permette di trasportare un piccolo numero di membri dell'equipaggio o di carichi.</p>",
+      "collapsed": false,
+      "ratingMods": [],
+      "stakes": 1,
+      "type": "Moduli da Battistrada",
+      "damaged": false,
+      "track": {
+        "max": ""
+      }
+    },
+    "source": "Compendium.wildsea.ship_aspects.Item.gNmm6aq4GGegrNPt"
+  },
+  "Galley": {
+    "name": "Cambusa",
+    "nameEn": "Galley",
+    "type": "fitting",
+    "img": "icons/environment/settlement/tavern-tan.webp",
+    "system": {
+      "details": "<p>Uno spazio per riunirsi, cucinare e mangiare, pieno di padelle e pentolame, di solito con un fornello chimico.</p>",
+      "collapsed": false,
+      "ratingMods": [],
+      "stakes": 1,
+      "type": "Cabine Comuni",
+      "damaged": false,
+      "track": {
+        "max": ""
+      }
+    },
+    "source": "Compendium.wildsea.ship_aspects.Item.jSHd0qFVn47cPYeQ"
+  },
+  "Grappling Array": {
+    "name": "A Rampini",
+    "nameEn": "Grappling Array",
+    "type": "design",
+    "img": "icons/tools/fishing/hook-barbed-steel-white.webp",
+    "system": {
+      "details": "<p>Rampini montati a prua che vengono lanciati per agganciarsi ai rami e poi riavvolti con fatica, per un avanzamento lento e inesorabile.</p><p>Una nave che si muove solo con un mordente a rampini non può andare Avanti Tutta durante un viaggio.\n\nInfligge danni AD Perforanti a impatto totale.</p>",
+      "collapsed": false,
+      "ratingMods": [
+        {
+          "rating": "speed",
+          "value": -1
+        },
+        {
+          "rating": "tilt",
+          "value": 2
+        }
+      ],
+      "stakes": 1,
+      "type": "bite",
+      "track": {
+        "max": ""
+      }
+    },
+    "source": "Compendium.wildsea.ship_aspects.Item.U2LUfD5yF2OHPJU5"
+  },
+  "Harpoon Turret": {
+    "name": "Torretta ad Arpioni",
+    "nameEn": "Harpoon Turret",
+    "type": "fitting",
+    "img": "icons/weapons/polearms/spear-simple-hooked-grey.webp",
+    "system": {
+      "details": "<p>Spara lance uncinate per perforare gli scafi delle navi e le pelli delle creature più grandi. Infligge danni AD Perforanti a impatto totale.</p>",
+      "collapsed": false,
+      "ratingMods": [],
+      "stakes": 2,
+      "type": "Armamenti da Ponte",
+      "damaged": false,
+      "track": {
+        "max": ""
+      }
+    },
+    "source": "Compendium.wildsea.ship_aspects.Item.qIGhNcZivclxASrj"
+  },
+  "Impellers": {
+    "name": "A Rotore",
+    "nameEn": "Impellers",
+    "type": "design",
+    "img": "icons/creatures/abilities/mouth-teeth-sharp.webp",
+    "system": {
+      "details": "<p>Grandi motori fuoribordo a getto che spingono la nave tra le onde con la forza bruta.</p><p>Infligge danni RAV Laceranti a impatto totale.</p>",
+      "collapsed": false,
+      "ratingMods": [
+        {
+          "rating": "speed",
+          "value": 1
+        }
+      ],
+      "stakes": 1,
+      "type": "bite",
+      "track": {
+        "max": ""
+      }
+    },
+    "source": "Compendium.wildsea.ship_aspects.Item.iUtFmadqq4stygnt"
+  },
+  "Large": {
+    "name": "Grande",
+    "nameEn": "Large",
+    "type": "design",
+    "img": "icons/environment/settlement/ship.webp",
+    "system": {
+      "details": "<p>Può ospitare 10-20 membri d'equipaggio con spazio in abbondanza, e molti di più se necessario, a seconda del design interno e dei moduli aggiuntivi. Le navi grandi sono usate soprattutto per pattugliare le rotte commerciali nelle aree più rispettose della legge, o per trasportare coloni e squadre di ricerca per conto delle grandi fazioni.</p>",
+      "collapsed": false,
+      "ratingMods": [
+        {
+          "rating": "armour",
+          "value": 1
+        },
+        {
+          "rating": "stealth",
+          "value": -1
+        }
+      ],
+      "stakes": 1,
+      "type": "size",
+      "track": {
+        "max": ""
+      }
+    },
+    "source": "Compendium.wildsea.ship_aspects.Item.peOTZf90q3NPjqqs"
+  },
+  "Lemur Pack": {
+    "name": "Branco di Lemuri",
+    "nameEn": "Lemur Pack",
+    "type": "undercrew",
+    "img": "icons/containers/bags/sack-worn-leather-blue.webp",
+    "system": {
+      "details": "<p>Un gruppo di agili aiutanti che tiene la nave libera dagli insetti più piccoli.</p>",
+      "collapsed": false,
+      "track": {
+        "value": 0,
+        "burn": 0,
+        "max": "3"
+      },
+      "ratingMods": [],
+      "stakes": 1,
+      "type": "Branchi"
+    },
+    "source": "Compendium.wildsea.ship_aspects.Item.6YYDIsURXNiRr95K"
+  },
+  "Lens Room": {
+    "name": "Sala Ottiche",
+    "nameEn": "Lens Room",
+    "type": "fitting",
+    "img": "icons/tools/scribal/magnifying-glass.webp",
+    "system": {
+      "details": "<p>Una stanza di telescopi e ingranditori ottici che offre un'ampia visuale, una buona alternativa interna alla piattaforma di osservazione.</p>",
+      "collapsed": false,
+      "ratingMods": [],
+      "stakes": 1,
+      "type": "Cabine Comuni",
+      "damaged": false,
+      "track": {
+        "max": ""
+      }
+    },
+    "source": "Compendium.wildsea.ship_aspects.Item.0Ejr9snJGXS6GHp8"
+  },
+  "Leviathan Bone": {
+    "name": "Osso di Leviatano",
+    "nameEn": "Leviathan Bone",
+    "type": "design",
+    "img": "icons/commodities/bones/bones-rib-white.webp",
+    "system": {
+      "details": "<p>Uno scafo ricavato da uno o più pezzi dello scheletro di un leviatano. Solido, anche se un po' macabro.</p>",
+      "collapsed": false,
+      "ratingMods": [
+        {
+          "rating": "seals",
+          "value": 1
+        }
+      ],
+      "stakes": 1,
+      "type": "hull",
+      "track": {
+        "max": ""
+      }
+    },
+    "source": "Compendium.wildsea.ship_aspects.Item.jDxfAObas4SC7k0A"
+  },
+  "Light": {
+    "name": "Leggero",
+    "nameEn": "Light",
+    "type": "design",
+    "img": "icons/magic/light/beam-rays-teal-large.webp",
+    "system": {
+      "details": "<p>Realizzato con i materiali più leggeri possibili, nelle quantità più ridotte possibili.</p>",
+      "collapsed": false,
+      "ratingMods": [
+        {
+          "rating": "speed",
+          "value": 1
+        }
+      ],
+      "stakes": 1,
+      "type": "frame",
+      "track": {
+        "max": ""
+      }
+    },
+    "source": "Compendium.wildsea.ship_aspects.Item.4oA3o2gHvBSWfIcK"
+  },
+  "Longjaw": {
+    "name": "Mandibolare",
+    "nameEn": "Longjaw",
+    "type": "design",
+    "img": "icons/commodities/bones/tooth-molar-white.webp",
+    "system": {
+      "details": "<p>Un sistema di motoseghe montato sotto lo scafo che si estende dalla parte anteriore della nave, masticando e tirando in avanti.</p><p>Infligge danni RAV Laceranti a impatto totale.</p>",
+      "collapsed": false,
+      "ratingMods": [
+        {
+          "rating": "speed",
+          "value": 1
+        },
+        {
+          "rating": "saws",
+          "value": 1
+        }
+      ],
+      "stakes": 2,
+      "type": "bite",
+      "track": {
+        "max": ""
+      }
+    },
+    "source": "Compendium.wildsea.ship_aspects.Item.G7UsUZ10meoExdPk"
+  },
+  "Magnetic Coils": {
+    "name": "A Moto Perpetuo",
+    "nameEn": "Magnetic Coils",
+    "type": "design",
+    "img": "icons/commodities/tech/coil-steel-green.webp",
+    "system": {
+      "details": "<p>Cilindri rotanti che, idealmente, mantengono uno stato di moto quasi perpetuo.</p><p>Alimentato con rottami magnetici.</p>",
+      "collapsed": false,
+      "ratingMods": [
+        {
+          "rating": "stealth",
+          "value": 1
+        },
+        {
+          "rating": "tilt",
+          "value": 1
+        }
+      ],
+      "stakes": 2,
+      "type": "engine",
+      "track": {
+        "max": ""
+      }
+    },
+    "source": "Compendium.wildsea.ship_aspects.Item.prRrx9ZKdc1oqkyX"
+  },
+  "Mulcher": {
+    "name": "Ruminante",
+    "nameEn": "Mulcher",
+    "type": "design",
+    "img": "icons/creatures/abilities/mouth-teeth-rows-white.webp",
+    "system": {
+      "details": "<p>Denti trituranti in una bocca simile a quella di una lampreda. Terribilmente rumoroso ma spaventosamente efficace.</p><p>Infligge danni RAV Laceranti a impatto totale.</p>",
+      "collapsed": false,
+      "ratingMods": [
+        {
+          "rating": "armour",
+          "value": 1
+        },
+        {
+          "rating": "saws",
+          "value": 2
+        },
+        {
+          "rating": "stealth",
+          "value": -1
+        }
+      ],
+      "stakes": 2,
+      "type": "bite",
+      "track": {
+        "max": ""
+      }
+    },
+    "source": "Compendium.wildsea.ship_aspects.Item.ZspThAbR7WVjLJdD"
+  },
+  "Navigational Suite": {
+    "name": "Archivio Nautico",
+    "nameEn": "Navigational Suite",
+    "type": "fitting",
+    "img": "icons/environment/settlement/house-two-stories-small.webp",
+    "system": {
+      "details": "<p>Una stanza dedicata alla conservazione e all'uso di mappe, carte nautiche e strumenti di navigazione.</p>",
+      "collapsed": false,
+      "ratingMods": [],
+      "stakes": 1,
+      "type": "Cabine Comuni",
+      "damaged": false,
+      "track": {
+        "max": ""
+      }
+    },
+    "source": "Compendium.wildsea.ship_aspects.Item.YkPqyT51WW12dZyM"
+  },
+  "Raiding": {
+    "name": "Da Brigantaggio",
+    "nameEn": "Raiding",
+    "type": "fitting",
+    "img": "icons/commodities/tech/engine-tech-thrust-yellow.webp",
+    "system": {
+      "details": "<ul><li><p>Parapetti fortificati per dare copertura all'equipaggio mentre spara (o gli sparano addosso).</p></li><li><p>Porte stagne che possono essere chiuse e sbarrate per isolare le squadre d'abbordaggio.</p></li><li><p>Una cassa armeria con armi prese come bottino in incontri precedenti, che dà all'equipaggio che combatte sul ponte o sottocoperta facile accesso ai danni Contundenti o Esplosivi.</p></li></ul>",
+      "collapsed": false,
+      "ratingMods": [],
+      "stakes": 2,
+      "type": "Funzione",
+      "damaged": false,
+      "track": {
+        "max": ""
+      }
+    },
+    "source": "Compendium.wildsea.ship_aspects.Item.av7HagjEySpyigOe"
+  },
+  "Reef-Iron": {
+    "name": "Ferrovena",
+    "nameEn": "Reef-Iron",
+    "type": "design",
+    "img": "icons/tools/fasteners/screw-flat-steel-brown.webp",
+    "system": {
+      "details": "<p>Placcatura metallica proveniente da navi dismesse, rimodellata per il tuo profilo. Durevole e resistente alla ruggine.</p>",
+      "collapsed": false,
+      "ratingMods": [
+        {
+          "rating": "armour",
+          "value": 1
+        }
+      ],
+      "stakes": 1,
+      "type": "hull",
+      "track": {
+        "max": ""
+      }
+    },
+    "source": "Compendium.wildsea.ship_aspects.Item.HOH0GiDJyoqclO2d"
+  },
+  "Sawprow": {
+    "name": "Prora a Saracco",
+    "nameEn": "Sawprow",
+    "type": "design",
+    "img": "icons/creatures/abilities/mouth-teeth-rows-red.webp",
+    "system": {
+      "details": "<p>Una delle preferite del Selvapelago: una lama a motosega che corre lungo la curva della prua. Capace di tagliare con facilità la maggior parte degli ostacoli.</p>",
+      "collapsed": false,
+      "ratingMods": [
+        {
+          "rating": "saws",
+          "value": 1
+        }
+      ],
+      "stakes": 1,
+      "type": "bite",
+      "track": {
+        "max": ""
+      }
+    },
+    "source": "Compendium.wildsea.ship_aspects.Item.kvNC3FC4WmFrvGZ2"
+  },
+  "Shrapnel Cannon": {
+    "name": "Bombarda",
+    "nameEn": "Shrapnel Cannon",
+    "type": "fitting",
+    "img": "icons/weapons/artillery/cannon-energy-plasma.webp",
+    "system": {
+      "details": "<p>Spara nubi di metallo lacerante, di solito bracciate di ritagli di rottami gettati nella canna. Infligge danni AD Laceranti a impatto totale.</p>",
+      "collapsed": false,
+      "ratingMods": [],
+      "stakes": 2,
+      "type": "Armamenti da Ponte",
+      "damaged": false,
+      "track": {
+        "max": ""
+      }
+    },
+    "source": "Compendium.wildsea.ship_aspects.Item.1uSghHZK4Su4bnKW"
+  },
+  "Sidewinder": {
+    "name": "Crotalo",
+    "nameEn": "Sidewinder",
+    "type": "fitting",
+    "img": "icons/creatures/reptiles/serpent-horned-green.webp",
+    "system": {
+      "details": "<p></p>",
+      "collapsed": false,
+      "ratingMods": [
+        {
+          "rating": "armour",
+          "value": 2
+        },
+        {
+          "rating": "seals",
+          "value": 3
+        },
+        {
+          "rating": "speed",
+          "value": 1
+        },
+        {
+          "rating": "saws",
+          "value": 2
+        },
+        {
+          "rating": "stealth",
+          "value": 1
+        },
+        {
+          "rating": "tilt",
+          "value": 3
+        }
+      ],
+      "stakes": 2,
+      "type": "Telaio da Battistrada",
+      "damaged": false,
+      "track": {
+        "max": ""
+      }
+    },
+    "source": "Compendium.wildsea.ship_aspects.Item.MspLzX0leVBH5E6n"
+  },
+  "Signal Flares": {
+    "name": "Razzi di Segnalazione",
+    "nameEn": "Signal Flares",
+    "type": "fitting",
+    "img": "icons/sundries/lights/candle-unlit-grey.webp",
+    "system": {
+      "details": "<p>Razzi codificati per colore, destinati a essere sparati in cielo per comunicare scoperte, minacce e posizioni. Per usarli o comprenderli in modo efficace serve almeno un'infarinatura della lingua Pelagico.</p>",
+      "collapsed": false,
+      "ratingMods": [],
+      "stakes": 1,
+      "type": "Moduli Generici",
+      "damaged": false,
+      "track": {
+        "max": ""
+      }
+    },
+    "source": "Compendium.wildsea.ship_aspects.Item.ZqBM6W48YbiwxcIB"
+  },
+  "Sleek": {
+    "name": "Aggraziato",
+    "nameEn": "Sleek",
+    "type": "design",
+    "img": "icons/commodities/tech/frame-steel.webp",
+    "system": {
+      "details": "<p>La quiete è rara nel Selvapelago, ma un profilo aggraziato fa sì che, per quanto rumorosi possano essere il mordente e il motore, resterai sempre basso sulle onde.</p>",
+      "collapsed": false,
+      "ratingMods": [
+        {
+          "rating": "stealth",
+          "value": 1
+        }
+      ],
+      "stakes": 1,
+      "type": "frame",
+      "track": {
+        "max": ""
+      }
+    },
+    "source": "Compendium.wildsea.ship_aspects.Item.NWYhBmAU1ggs2300"
+  },
+  "Small": {
+    "name": "Piccola",
+    "nameEn": "Small",
+    "type": "design",
+    "img": "icons/environment/vehicles/boat-fishing-masted.webp",
+    "system": {
+      "details": "<p>Adatta a 2-4 persone, angusta ma utilizzabile per il doppio. Ideale come prima nave.</p>",
+      "collapsed": false,
+      "ratingMods": [
+        {
+          "rating": "speed",
+          "value": 1
+        }
+      ],
+      "stakes": 1,
+      "type": "size",
+      "track": {
+        "max": ""
+      }
+    },
+    "source": "Compendium.wildsea.ship_aspects.Item.fc4XCgUWVwyRpOS9"
+  },
+  "Springwork": {
+    "name": "A Molla",
+    "nameEn": "Springwork",
+    "type": "design",
+    "img": "icons/commodities/tech/cog-bronze.webp",
+    "system": {
+      "details": "<p>Caricati faticosamente a mano, i motori a molla immagazzinano e rilasciano energia cinetica con sorprendente efficienza.</p><p>Alimentato con sudore, fatica e tempo passato a caricarlo.</p>",
+      "collapsed": false,
+      "ratingMods": [
+        {
+          "rating": "saws",
+          "value": 1
+        }
+      ],
+      "stakes": 1,
+      "type": "engine",
+      "track": {
+        "max": ""
+      }
+    },
+    "source": "Compendium.wildsea.ship_aspects.Item.SWZjkMxjkNwuRHXk"
+  },
+  "Sturdy": {
+    "name": "Robusto",
+    "nameEn": "Sturdy",
+    "type": "design",
+    "img": "icons/magic/defensive/barrier-shield-dome-blue-purple.webp",
+    "system": {
+      "details": "<p>Costruito per durare in un luogo di cose effimere, un profilo robusto aiuta a resistere agli assalti più violenti.</p>",
+      "collapsed": false,
+      "ratingMods": [
+        {
+          "rating": "armour",
+          "value": 1
+        }
+      ],
+      "stakes": 1,
+      "type": "frame",
+      "track": {
+        "max": ""
+      }
+    },
+    "source": "Compendium.wildsea.ship_aspects.Item.NZEu3n4DGQYNpiUY"
+  },
+  "Underscales": {
+    "name": "Strisciante",
+    "nameEn": "Underscales",
+    "type": "design",
+    "img": "icons/tools/hand/saw-steel.webp",
+    "system": {
+      "details": "<p>Migliaia di scaglie flessibili che fanno avanzare la nave con un movimento furtivo e sinuoso.</p><p>Infligge danni RAV Taglienti a impatto totale.</p>",
+      "collapsed": false,
+      "ratingMods": [
+        {
+          "rating": "stealth",
+          "value": 1
+        }
+      ],
+      "stakes": 1,
+      "type": "bite",
+      "track": {
+        "max": ""
+      }
+    },
+    "source": "Compendium.wildsea.ship_aspects.Item.y6wOIRUI5lizh75u"
+  },
+  "Wild-Bay Doors": {
+    "name": "Chioma-Boccaporti",
+    "nameEn": "Wild-Bay Doors",
+    "type": "fitting",
+    "img": "icons/tools/nautical/steering-wheel.webp",
+    "system": {
+      "details": "<p>Una serie di portelloni integrati nello scafo che si aprono direttamente sulle onde dall'interno della nave, permettendo ai battistrada di partire e attraccare da soli o di essere \"raccolti\" dalla nave madre mentre si muove.</p>",
+      "collapsed": false,
+      "ratingMods": [],
+      "stakes": 1,
+      "type": "Sganciare e Rimorchiare",
+      "damaged": false,
+      "track": {
+        "max": ""
+      }
+    },
+    "source": "Compendium.wildsea.ship_aspects.Item.j6pglbeMA3nhkXQD"
+  },
+  "Workshop": {
+    "name": "Officina",
+    "nameEn": "Workshop",
+    "type": "fitting",
+    "img": "icons/tools/hand/rake-stell-grey.webp",
+    "system": {
+      "details": "<p>Una stanza (probabilmente in disordine) con attrezzi da fabbro e da riparazione, oltre a un banco da lavoro meccanico.</p>",
+      "collapsed": false,
+      "ratingMods": [],
+      "stakes": 1,
+      "type": "Cabine Comuni",
+      "damaged": false,
+      "track": {
+        "max": ""
+      }
+    },
+    "source": "Compendium.wildsea.ship_aspects.Item.xLNMrQ3WiWzOpTKX"
+  },
+  "Wrecker's Magnet": {
+    "name": "Gru Magnetica",
+    "nameEn": "Wrecker's Magnet",
+    "type": "fitting",
+    "img": "icons/commodities/tech/frame-steel.webp",
+    "system": {
+      "details": "<p>Una curiosa gru elettromagnetica, spesso usata dai rovistatori. I comandi della gru possono aumentare, diminuire o interrompere del tutto il magnetismo.</p>",
+      "collapsed": false,
+      "ratingMods": [],
+      "stakes": 1,
+      "type": "Moduli Generici",
+      "damaged": false,
+      "track": {
+        "max": ""
+      }
+    },
+    "source": "Compendium.wildsea.ship_aspects.Item.8Y2hVsFyVN9qWOBB"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "_id": "2VH4SdgItz1o5im7",
+  "name": "An Annotated List",
+  "type": "resource",
+  "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+  "folder": "xOWkj8bjyd2mTyyW",
+  "sort": 129000,
+  "system": {
+    "details": "<p>Carta nautica: si consuma per scoprire un luogo, una rotta o un segreto delle onde circostanti.</p><p><em>Trovato: il kit di avvio dello Spielographer.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "chart"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:an-annotated-list"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!2VH4SdgItz1o5im7"
+}

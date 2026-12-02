@@ -1,0 +1,24 @@
+{
+  "_id": "0KCmfmiLodCGRpCt",
+  "name": "This Is Where They Sleep",
+  "type": "resource",
+  "img": "icons/magic/perception/eye-slit-red-orange.webp",
+  "folder": "Gzf816dotAuMWvKj",
+  "sort": 65000,
+  "system": {
+    "details": "<p>Sussurro: un frammento di conoscenza o di voce. Si consuma per ottenere un aiuto o un'ispirazione legata al suo tema.</p><p><em>Trovato: la tana dei pinwolf nella Hanging Manor.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "whisper"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:this-is-where-they-sleep"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!0KCmfmiLodCGRpCt"
+}

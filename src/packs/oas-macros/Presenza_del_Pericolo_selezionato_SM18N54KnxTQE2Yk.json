@@ -1,0 +1,19 @@
+{
+  "_id": "SM18N54KnxTQE2Yk",
+  "name": "Presenza del Pericolo selezionato",
+  "type": "script",
+  "scope": "global",
+  "img": "icons/magic/perception/eye-ringed-green.webp",
+  "command": "const api = game.modules.get(\"wildsea-one-armed-scissor\")?.api;\nif (!api) return ui.notifications.error(\"Modulo The One-Armed Scissor non attivo.\");\n// Mostra la presenza dell'Actor del token selezionato (o dell'Actor aperto) senza nominarlo.\nconst actor = canvas.tokens?.controlled[0]?.actor;\nif (!actor || ![\"hazard\", \"raider\"].includes(actor.type)) return ui.notifications.warn(\"Seleziona il token di un Pericolo.\");\nawait api.Hazards.revealPresence(actor.uuid);",
+  "folder": "e7L2GcBJkhefh975",
+  "sort": 600000,
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "hazard-presence"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!macros!SM18N54KnxTQE2Yk"
+}

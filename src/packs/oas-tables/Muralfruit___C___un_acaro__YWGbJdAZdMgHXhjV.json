@@ -1,0 +1,52 @@
+{
+  "_id": "YWGbJdAZdMgHXhjV",
+  "name": "Muralfruit – C'è un acaro?",
+  "img": "icons/consumables/fruit/berries-hanging-red.webp",
+  "description": "<p>Da tirare di nascosto ogni volta che l'equipaggio mangia un mazzo di muralfruit (Muralist's Mirage). Ironbound e tzelicrae sono immuni.</p>",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "LqiTAsCNFLkXViDb",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "Acaro attivo! Una scena o due dopo compaiono i sintomi: aggiungete il tracciato ferita Muralist's Mirage (3-4 caselle).",
+      "description": "",
+      "img": "icons/consumables/fruit/berries-hanging-red.webp",
+      "range": [
+        1,
+        1
+      ],
+      "_key": "!tables.results!YWGbJdAZdMgHXhjV.LqiTAsCNFLkXViDb"
+    },
+    {
+      "_id": "I38timC7iKnMH9xW",
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "type": "text",
+      "name": "Solo frutta: nessun acaro.",
+      "description": "",
+      "img": "icons/consumables/fruit/berries-hanging-red.webp",
+      "range": [
+        2,
+        6
+      ],
+      "_key": "!tables.results!YWGbJdAZdMgHXhjV.I38timC7iKnMH9xW"
+    }
+  ],
+  "folder": "hxniSHx8dDzxZuCd",
+  "sort": 1100000,
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "muralfruit-mite"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!tables!YWGbJdAZdMgHXhjV"
+}

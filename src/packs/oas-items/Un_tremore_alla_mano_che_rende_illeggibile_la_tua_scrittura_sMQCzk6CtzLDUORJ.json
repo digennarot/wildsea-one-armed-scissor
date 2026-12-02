@@ -1,0 +1,23 @@
+{
+  "_id": "sMQCzk6CtzLDUORJ",
+  "name": "Un tremore alla mano che rende illeggibile la tua scrittura",
+  "type": "attribute",
+  "img": "icons/svg/hazard.svg",
+  "sort": 230000,
+  "system": {
+    "details": "<p>Mire suggerito per lo Spielographer. Trascinalo sulla scheda del personaggio.</p>",
+    "collapsed": false,
+    "type": "mire"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "mire-tremor"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": "C5K0T3Kn0IMHzKrJ",
+  "_key": "!items!sMQCzk6CtzLDUORJ"
+}

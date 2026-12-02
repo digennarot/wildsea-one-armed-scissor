@@ -1,0 +1,24 @@
+{
+  "_id": "4acYQlOMjAyNECij",
+  "name": "Wallpaper Fungus",
+  "type": "resource",
+  "img": "icons/consumables/plants/herb-tied-bundle-dried-yellow.webp",
+  "folder": "Gzf816dotAuMWvKj",
+  "sort": 47000,
+  "system": {
+    "details": "<p>Campione: si può cucinare, usare in alchimia e preparati, o scambiare con chi ne apprezza le proprietà.</p><p><em>Trovato: i corridoi echeggianti della Hanging Manor.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "specimen"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:wallpaper-fungus"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!4acYQlOMjAyNECij"
+}

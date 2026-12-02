@@ -1,0 +1,225 @@
+{
+  "_id": "1wyDNTAdiGXgEi5F",
+  "name": "The One-Armed Scissor – Guida della Lucciola",
+  "folder": "OZ0dnn0dxFIosH2k",
+  "sort": 100000,
+  "pages": [
+    {
+      "_id": "QBCjH9wm9xixAORz",
+      "name": "Panoramica",
+      "type": "text",
+      "sort": 100000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<blockquote class=\"oas-fiction\"><p>Un clangore di catene. Uno sfogliare di pagine. Il sospiro del vento tra i rami sopra di noi. L'avevamo trovata, dopo tutto questo tempo? Così vicina al punto in cui avevamo navigato per cent'anni, un segreto dei secoli rivelato dal rimestare di radici lontane.</p><p>La villa sospesa, fatiscente e gloriosa.</p></blockquote><p>Una nave-biblioteca, la One-Armed Scissor, è in ritardo di un mese per l'attracco alla lingua di terra di Three Masks.</p><p>Probabilmente non è niente, si ripetono gli abitanti. Le navi vengono ritardate di continuo dagli imprevisti delle onde fruscianti. Eppure... C'è stato quel terremoto di radici, qualche tempo fa, che ha spostato le vecchie rotte commerciali consolidate. E le voci di altri marinai su predoni in libertà e pinwolf in aumento. E una cassa di libri consegnata di recente, con le rilegature in pelle rovinate e le parole impazzite e sussurranti.</p><p>Forse c'è motivo di preoccuparsi.</p><p>E, forse, un'occasione per un equipaggio intraprendente...</p><h2>Suggerimenti prima del gioco</h2><p>Fate creare ai giocatori personaggi da Young Guns (con 3 scelte di background, 4 aspetti, 12 ranghi da spendere in abilità e lingue, 4 risorse, 3 drive e 3 mire).</p><p>C'è una nave d'esempio, @UUID[Compendium.wildsea-one-armed-scissor.oas-actors.Actor.DDAolmuKDcmbAyhU]{The Skeleton Key}, che l'equipaggio può usare se non avete tempo di crearne una insieme. Se invece la create, vi consigliamo le seguenti opzioni (non sono necessarie, ma potrebbero rivelarsi particolarmente utili mentre l'avventura si sviluppa)...</p><ul>\n<li><strong>Una gru:</strong> per recuperare oggetti grandi o rimorchiare un'altra imbarcazione.</li>\n<li><strong>Una cambusa o un laboratorio:</strong> come luogo d'incontro interessante per l'equipaggio quando è in mare.</li>\n<li><strong>Un'arma di coperta di qualche tipo:</strong> per sfruttare al meglio i diversi livelli di impatto in un combattimento tra navi.</li>\n</ul><h2>Esempi di domande di “unsetting”</h2><p>Prima dell'inizio di una sessione di Wildsea, consigliamo di porre al gruppo un piccolo numero di “domande di unsetting”, incentrate sulle voci o le idee che i personaggi potrebbero avere sul loro mondo. Forse alcune delle risposte si riveleranno vere, forse nessuna. L'importante è portare il gruppo nello stato d'animo giusto per un gioco creativo e incentrato sulla narrazione. Tabella: @UUID[Compendium.wildsea-one-armed-scissor.oas-tables.RollTable.whCjCLUPP55HBNPs]{Domande di unsetting}.</p><ul>\n<li>“Uno degli insetti locali è una vera prelibatezza. Qual è l'insetto, e come viene preparato?”</li>\n<li>“La lingua di terra di Three Masks è famosa per un festival letterario. Come lo festeggiano?”</li>\n<li>“L'equipaggio ha sentito voci su un'antica struttura nei dintorni. Cosa ha sentito?”</li>\n</ul>"
+      },
+      "flags": {
+        "wildsea-one-armed-scissor": {
+          "key": "overview"
+        }
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!1wyDNTAdiGXgEi5F.QBCjH9wm9xixAORz"
+    },
+    {
+      "_id": "HChQRO5t63hX0wIo",
+      "name": "Struttura dell'avventura",
+      "type": "text",
+      "sort": 200000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Le avventure nel wildsea sono guidate e indirizzate dalle azioni e dagli interessi dell'equipaggio: è impossibile “pianificare” un percorso d'avventura completo da far seguire ai giocatori, perché la natura stessa di un sistema incentrato sulla narrazione fa sì che qualsiasi piano andrà probabilmente in pezzi nel giro di pochi minuti.</p><p>Abbiamo invece una struttura di eventi, PNG e luoghi, con spunti e suggerimenti su come usarli. Il resto lo lasciamo costruire a voi al volo durante il gioco, in risposta alle imprese dell'equipaggio e alle trame che sceglieranno di seguire.</p><p>Ecco una rapida panoramica di quella struttura: quattro luoghi principali, nell'ordine in cui verranno probabilmente visitati, e cosa potreste offrire come agganci ai giocatori mentre si trovano lì.</p><ul>\n<li><strong>@UUID[Compendium.wildsea-one-armed-scissor.oas-journals.JournalEntry.0I9fHoCUZCZ9015U]{Three Masks}:</strong> un piccolo porto su una lingua di terra a tema letterario. Un buon posto in cui l'equipaggio può scoprire la nave scomparsa, incontrare un contrabbandiere, sapere dei pinwolf e dei predoni locali, e imbarcare passeggeri con obiettivi propri.</li>\n<li><strong>@UUID[Compendium.wildsea-one-armed-scissor.oas-journals.JournalEntry.lJvXeHnyf6EjRqfI]{Le onde circostanti}:</strong> una distesa di wildsea attorno a Three Masks. Un buon posto per esplorare usando le meccaniche di viaggio, cercare un'antica rovina, incontrare pirati e bestie selvagge e saccheggiare letteratura pre-V.</li>\n<li><strong>@UUID[Compendium.wildsea-one-armed-scissor.oas-journals.JournalEntry.IT0EuTfy7hU543gZ]{La One-Armed Scissor}:</strong> una nave perduta che probabilmente all'equipaggio sarà stato chiesto di cercare. Un buon posto per raccogliere indizi, seguire le trame dei PNG, combattere in ambienti sconosciuti e angusti e magari perfino reclamare una nuova imbarcazione.</li>\n<li><strong>@UUID[Compendium.wildsea-one-armed-scissor.oas-journals.JournalEntry.CikPaSF0dF6gDS0Y]{La Hanging Manor}:</strong> un'antica rovina piena di libri pre-verdant e pericoli inaspettati. Un buon posto per un finale culminante della campagna, con uno scontro contro predoni, pinwolf o uno spazzino unico e terrificante.</li>\n<li><strong>@UUID[Compendium.wildsea-one-armed-scissor.oas-journals.JournalEntry.EPXb3cZhMoop5nNo]{Port Fyzeo}</strong> <em>(edizione Enhanced)</em>: un'area opzionale per il gioco dopo la campagna. Un buon posto per riposare, rilassarsi e scambiare libri con tipi insoliti.</li>\n</ul><p>Per continuare la storia dopo la villa, vedi @UUID[Compendium.wildsea-one-armed-scissor.oas-journals.JournalEntry.E9XTpVKZJRERDiNI]{La villa risorge (seguiti)} (edizione Enhanced).</p>"
+      },
+      "flags": {
+        "wildsea-one-armed-scissor": {
+          "key": "structure"
+        }
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!1wyDNTAdiGXgEi5F.HChQRO5t63hX0wIo"
+    },
+    {
+      "_id": "9PXSOIKHyr8ZWsIh",
+      "name": "Eventi importanti",
+      "type": "text",
+      "sort": 300000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Invece di proporre una storia completa da seguire, ecco una raccolta di informazioni che l'equipaggio potrebbe apprendere esplorando e interagendo con i PNG, insieme a possibili grandi rivelazioni di trama su cui imperniare momenti importanti o finali di sessione, organizzate in quattro grandi verità.</p><h2>La One-Armed Scissor è scomparsa</h2><p><strong>Informazioni da raccogliere:</strong> la One-Armed Scissor è una nave-biblioteca che setaccia antiche rovine in cerca di libri e pergamene, per poi scambiarli con gli insediamenti della regione. È famosa da queste parti, visita ogni lingua di terra e ogni porto seguendo una rotta fissa ogni anno, quindi il fatto che non si sia presentata a Three Masks preoccupa moltissimo gli abitanti, soprattutto perché alcuni potrebbero aver saputo che ha attraccato in un'altra isola della regione circa cinque settimane prima, e che tutto sembrava a posto.</p><p><strong>La grande rivelazione:</strong> la One-Armed Scissor ha trovato un deposito di letteratura appena riemerso, della cui esistenza nella regione si vociferava da tempo (la Hanging Manor), e si è ormeggiata nelle vicinanze per indagare. La sorte che è toccata all'equipaggio là dentro è una scelta che la Lucciola può fare in base al resto dell'avventura, a seconda di ciò con cui l'equipaggio interagisce.</p><h2>Le onde locali sono disseminate di letteratura</h2><p><strong>Le indagini rivelano:</strong> è sempre stato così, e alcuni teorizzano che nelle Under-Eaves sottostanti si trovi un vasto complesso di biblioteche o un'antica città colta. Si trovano libri nelle biforcazioni dei rami, pergamene impigliate nei rampicanti, appendici strappate dalle rilegature e usate dai gabbiani come materiale per il nido. Poiché dare la caccia a questi materiali è un compito pericoloso, le isole si affidano a navi-biblioteca come la Scissor per sfruttare al meglio questa insolita ricchezza locale.</p><p><strong>La grande rivelazione:</strong> ci sono molte stranezze sulle onde fruscianti, e alcune restano misteri anche a lungo dopo la fine di una sessione. Se l'equipaggio vuole una spiegazione per i rami soffocati dai libri, potrebbe trattarsi di qualunque cosa, dalle macchinazioni di un culto segreto di bibliotecari ai resti di quel vasto complesso già menzionato.</p><h2>Un mese fa c'è stato un terremoto di radici</h2><p><strong>Le indagini rivelano:</strong> i terremoti di radici modificano la topografia delle onde, portando in superficie cose nascoste e antiche. Quest'ultimo è stato particolarmente violento, e nell'ultimo mese c'è stata un'attività crescente di cercatori di tesori e dragatori che setacciano la volta in cerca di segreti e risorse. Alcuni pensano che il terremoto possa aver rivelato una leggenda locale, la Hanging Manor, da tempo ritenuta custode di un tesoro intatto di letteratura. Di certo ha segnato una ripresa delle incursioni dei Jackalbone Marauders, una banda di pirati locali che prende di mira navi mercantili e isole minori.</p><p><strong>La grande rivelazione:</strong> la Hanging Manor non è mai stata davvero nascosta, solo lontana dalle rotte commerciali e dalle zone di recupero locali, e avvolta dai rami del Tangle. Il terremoto ha fatto spezzare e crollare una delle ironroot, esponendo al cielo la struttura imprigionata nelle catene per la prima volta da centinaia di anni.</p><h2>Le onde sono pericolose per i viaggiatori</h2><p><strong>Le indagini rivelano:</strong> questo vale ovunque sulle onde, naturalmente, ma le isole segnalano un aumento dell'attività sia dei pinwolf sia dei pirati nel mese successivo al terremoto. I pinwolf sono semplicemente affamati ed esplorano, in cerca di nuove occasioni di caccia dopo lo sconvolgimento dell'ecosistema locale. I pirati, pensa la gente, stanno solo approfittando dell'aumento di commerci e viaggi dopo il terremoto. Potrebbero avere ragione.</p><p><strong>La grande rivelazione:</strong> ... E potrebbero non averla. È del tutto possibile che i predoni usino la Hanging Manor come base da anni, e ora che è stata rivelata agiscano in modo aggressivo per tenere lontani gli esploratori. D'altra parte, forse la villa è sempre stata vuota, o è una nuova tana di pinwolf, o ospita una @UUID[Compendium.wildsea-one-armed-scissor.oas-actors.Actor.2RAEhstDSRLLblFC]{librico ray}: tutte queste opzioni sono approfondite nel diario della Hanging Manor.</p>"
+      },
+      "flags": {
+        "wildsea-one-armed-scissor": {
+          "key": "truths"
+        }
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!1wyDNTAdiGXgEi5F.9PXSOIKHyr8ZWsIh"
+    },
+    {
+      "_id": "6TgXHWrrm7YL3FpF",
+      "name": "Pericoli e incontri",
+      "type": "text",
+      "sort": 400000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>La maggior parte delle partite di wildsea prevede uno o più incontri con gli elementi pericolosi del mondo, spesso sotto forma di creature. Possono essere combattimenti, ma non devono esserlo per forza: un incontro con un branco di pinwolf selvatici potrebbe essere un'esplosione di lame e sangue, una tesa negoziazione senza parole su dominio e territorio, un inseguimento frenetico sulle onde o un enigma pericoloso da risolvere contro un limite di tempo affamato.</p><p>Ci sono due cose principali da ricordare quando mettete alla prova un equipaggio con uno dei pericoli del wildsea: dovete prepararlo, e dovete gestire il focus.</p><p>Pericoli dell'avventura: @UUID[Compendium.wildsea-one-armed-scissor.oas-actors.Actor.2RAEhstDSRLLblFC]{Librico Ray}, @UUID[Compendium.wildsea-one-armed-scissor.oas-actors.Actor.ekwfzGmbDWc4vQ0n]{Jackalbone Marauders}, @UUID[Compendium.wildsea-one-armed-scissor.oas-actors.Actor.MBrminiXexTT6oDd]{Pinwolf}. Nella <strong>Plancia della Lucciola</strong> (scheda Incontri) potete comporre ciascun pericolo con le stranezze scelte e aggiungere con un clic i tracciati degli incontri d'esempio.</p><h2>Quando preparate un pericolo, dovreste...</h2><ul>\n<li><strong>Usare i drive del pericolo</strong> per renderlo più di un incontro privo di significato. Perché questa minaccia è qui, e cosa stava facendo prima che arrivasse l'equipaggio?</li>\n<li><strong>Usare la presenza del pericolo</strong> per accennarlo prima che venga rivelato, permettendo all'equipaggio di elaborare un piano o di interrogarsi sul pericolo che incombe.</li>\n<li><strong>Pensare alle stranezze</strong> (quirk), e se volete usarle. Aggiungere una stranezza può cambiare radicalmente l'andamento dell'incontro, e far sembrare nuovo un pericolo già incontrato: un alfa maculato è una sfida molto diversa rispetto a un normale branco di spazzini.</li>\n<li><strong>Impostare tracce realistiche</strong> in base all'andamento dell'avventura fin qui. Quelle proposte sono linee guida: accorciate una traccia per un incontro breve e incisivo, o allungatela se l'equipaggio vuole un combattimento vero. Aggiungete interruzioni per segnalare quando cambiare il comportamento di un pericolo o il luogo di uno scontro.</li>\n</ul><h2>Quando gestite il focus in un incontro, dovreste...</h2><ul>\n<li><strong>Creare una traccia del focus</strong> per sapere quali giocatori hanno agito e quali hanno bisogno di più spazio. I pericoli possono comparire sulla traccia del focus ma non devono per forza.</li>\n<li><strong>Valutare se volete la traccia del focus aperta o nascosta</strong>. Una traccia aperta rappresenta equità ma elimina il mistero, ed è consigliata per gruppi e Lucciole alle prime armi.</li>\n<li><strong>Non usare il focus per punire i giocatori</strong>, ma per dar loro potere. Un'azione non deve essere per forza un attacco: deve solo dare a quel personaggio un momento per brillare.</li>\n<li><strong>Non abbiate mai paura di concedere una pausa al gruppo</strong>, soprattutto in un incontro più lungo o complesso. Fate ritirare il pericolo o fategli cambiare luogo.</li>\n</ul>"
+      },
+      "flags": {
+        "wildsea-one-armed-scissor": {
+          "key": "hazards"
+        }
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!1wyDNTAdiGXgEi5F.6TgXHWrrm7YL3FpF"
+    },
+    {
+      "_id": "HF3I8MdHIt7lFokM",
+      "name": "Strumenti della Lucciola (Foundry)",
+      "type": "text",
+      "sort": 500000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Questo modulo segue un approccio <em>Entity-Component-Composition</em>: le schede (Pericoli, PNG, navi, risorse) sono documenti standard del sistema Wildsea, mentre tracciati, incontri d'esempio e viaggi sono <em>componenti</em> riutilizzabili salvati nei flag del modulo e <em>composti</em> al momento dalla Plancia della Lucciola.</p><ul>\n<li><strong>Plancia della Lucciola:</strong> pulsante <i class=\"fa-solid fa-book-skull\"></i> nei controlli Token, scorciatoia <kbd>Maiusc+B</kbd>, o la macro “Plancia della Lucciola”.</li>\n<li><strong>Tracciati cliccabili:</strong> nei diari, un clic su un tracciato (es. @Track[5,1]{Trovare la One-Armed Scissor}) lo aggiunge al pannello tracciati di Wildsea.</li>\n<li><strong>Incontri componibili:</strong> scheda Incontri → spuntate le stranezze → “Componi”. Viene creato un Actor nella cartella “One-Armed Scissor – Incontri composti” e i tracciati dell'incontro compaiono nel pannello.</li>\n<li><strong>Presenza e risorse:</strong> i pulsanti <i class=\"fa-solid fa-eye\"></i> e <i class=\"fa-solid fa-sack\"></i> mostrano in chat i segni della presenza di un pericolo (senza nominarlo) e le risorse raccoglibili.</li>\n<li><strong>Tabelle:</strong> @UUID[Compendium.wildsea-one-armed-scissor.oas-tables.RollTable.MzZkxfFrsC2kGkPe]{Risultati di guardia – Pace}, @UUID[Compendium.wildsea-one-armed-scissor.oas-tables.RollTable.K8KA21IvANa5SHXs]{Risultati di guardia – Ordine}, @UUID[Compendium.wildsea-one-armed-scissor.oas-tables.RollTable.d3D205oqo0wXyZv3]{Risultati di guardia – Natura}, @UUID[Compendium.wildsea-one-armed-scissor.oas-tables.RollTable.k7W3o3th6Jl7QXoh]{Restringere le possibilità – Tiro di fortuna}, @UUID[Compendium.wildsea-one-armed-scissor.oas-tables.RollTable.FuNDy1zUwMtUnzDO]{Risorse trovate sulle onde}, e le tre tabelle del generatore di stanze della villa.</li>\n<li><strong>Fazione:</strong> trascinate @UUID[Compendium.wildsea-one-armed-scissor.oas-journals.JournalEntry.FxBuDqOpTFSfM64M]{Jackalbone Marauders} sulla scheda della nave dell'equipaggio per aggiungere un tracciato reputazione.</li>\n</ul>"
+      },
+      "flags": {
+        "wildsea-one-armed-scissor": {
+          "key": "tools"
+        }
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!1wyDNTAdiGXgEi5F.HF3I8MdHIt7lFokM"
+    },
+    {
+      "_id": "5zu2EgUxGM1inXTs",
+      "name": "Schede delle navi",
+      "type": "text",
+      "sort": 600000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<h2>@UUID[Compendium.wildsea-one-armed-scissor.oas-actors.Actor.DDAolmuKDcmbAyhU]{The Skeleton Key}</h2><p>Nave d'esempio pronta all'uso per l'equipaggio, se non c'è tempo di crearne una insieme.</p><p><strong>Ciurma:</strong> Lemur Pack – tiene la nave libera dagli insetti.</p><p><strong>Attacchi:</strong> Sawprow (Serrated CQ massiccio) · Underscales (Keen CQ massiccio) · Harpoon Turret (Spike LR massiccio).</p><h2>@UUID[Compendium.wildsea-one-armed-scissor.oas-actors.Actor.Eayveb5V5Hb3VzmK]{The One-Armed Scissor}</h2><p>La nave-biblioteca scomparsa. Chiamata dai più semplicemente “la Scissor”, è un monumento alla letteratura un tempo perduta.</p><p><strong>Valori dell'outrider (Sidewinder con Flatbed):</strong> Armour 2, Seals 3, Speed 1, Saws 2, Stealth 1, Tilt 3. L'alloggiamento degli outrider nella stiva è vuoto: gli outrider sono spariti.</p><p><strong>Attacchi:</strong> Longjaw (Serrated CQ massiccio) · Grappling Array (Spike LR massiccio).</p><p>Il motore chimico ha bisogno di qualche riparazione, ma con un po' di cura può ancora far andare la nave: l'equipaggio potrebbe perfino reclamarla.</p><h2>@UUID[Compendium.wildsea-one-armed-scissor.oas-actors.Actor.yv3QsxrB7AhOVKJ7]{The Southern March}</h2><p>La nave dei Jackalbone Marauders, per i combattimenti navali.</p><p><strong>Raiding Motif:</strong> fornisce porte stagne robuste, parapetti fortificati e un armadietto blindato con armi aggiuntive.</p><p><strong>Attacchi:</strong> Impellers (Blast CQ massiccio) · Mulcher (Serrated CQ massiccio) · Shrapnel Cannon (Serrated LR massiccio).</p><p><strong>Valutazioni:</strong> Armour 3, Seals 2, Speed 4, Saws 3, Stealth 1, Tilt 2 · <strong>Poste:</strong> 15.</p>"
+      },
+      "flags": {
+        "wildsea-one-armed-scissor": {
+          "key": "ships"
+        }
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!1wyDNTAdiGXgEi5F.5zu2EgUxGM1inXTs"
+    },
+    {
+      "_id": "bBcwI3HrLqGcIhUh",
+      "name": "Illustrazione: Librico Ray",
+      "type": "image",
+      "sort": 700000,
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "src": "modules/wildsea-one-armed-scissor/assets/art/librico-ray.webp",
+      "image": {
+        "caption": "La librico ray"
+      },
+      "flags": {
+        "wildsea-one-armed-scissor": {
+          "key": "art-ray"
+        }
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!1wyDNTAdiGXgEi5F.bBcwI3HrLqGcIhUh"
+    },
+    {
+      "_id": "GS7pGWursTlaIHHM",
+      "name": "Illustrazione: Pinwolf",
+      "type": "image",
+      "sort": 800000,
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "src": "modules/wildsea-one-armed-scissor/assets/art/pinwolf.webp",
+      "image": {
+        "caption": "Un pinwolf"
+      },
+      "flags": {
+        "wildsea-one-armed-scissor": {
+          "key": "art-pinwolf"
+        }
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!1wyDNTAdiGXgEi5F.GS7pGWursTlaIHHM"
+    },
+    {
+      "_id": "7LJ5B4uuAHtMVsyK",
+      "name": "Illustrazione: Jackalbone",
+      "type": "image",
+      "sort": 900000,
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "src": "modules/wildsea-one-armed-scissor/assets/art/jackalbone-marauder.webp",
+      "image": {
+        "caption": "Un predone Jackalbone"
+      },
+      "flags": {
+        "wildsea-one-armed-scissor": {
+          "key": "art-jackalbone"
+        }
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!1wyDNTAdiGXgEi5F.7LJ5B4uuAHtMVsyK"
+    }
+  ],
+  "categories": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "guide"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!journal!1wyDNTAdiGXgEi5F"
+}

@@ -1,0 +1,236 @@
+{
+  "_id": "IT0EuTfy7hU543gZ",
+  "name": "La One-Armed Scissor",
+  "folder": "OZ0dnn0dxFIosH2k",
+  "sort": 400000,
+  "pages": [
+    {
+      "_id": "pGN58831QArFtVS7",
+      "name": "La One-Armed Scissor",
+      "type": "image",
+      "sort": 100000,
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "src": "modules/wildsea-one-armed-scissor/assets/art/still-life-lantern.webp",
+      "image": {
+        "caption": "Lanterne a lucciole e tomi abbandonati"
+      },
+      "flags": {
+        "wildsea-one-armed-scissor": {
+          "key": "image"
+        }
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!IT0EuTfy7hU543gZ.pGN58831QArFtVS7"
+    },
+    {
+      "_id": "le6jnOfMxjyLzGiE",
+      "name": "Arrivo alla Scissor",
+      "type": "text",
+      "sort": 200000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><i class=\"fa-solid fa-map\"></i> <strong>Scena:</strong> @UUID[Compendium.wildsea-one-armed-scissor.oas-scenes.Scene.I0Fai8JUcsCCpMoj]{La One-Armed Scissor}</p><blockquote class=\"oas-fiction\"><p>“Trovata, la bastarda.”</p><p>Una nave lunga e slanciata è incastrata nella volta davanti a loro; lanterne a lucciole tremolanti illuminano in parte un ponte disseminato di libri, casse, gru e attrezzatura alchemica.</p><p>Il vento sospirava piano attorno a loro, sfogliando le pagine di tomi abbandonati. Da qualche parte dentro la nave qualcosa sferragliò, sordo.</p><p>“Sono io,” Oslo si voltò a metà verso l'hacker accanto a lui, “o quella cosa sembra proprio il tipo di posto che davvero, davvero non vogliamo esplorare?”</p><p>Blythe, l'hacker, controllò i denti della sua jagserry mentre rispondeva.</p><p>“È una nave, amico. Silenziosa, sì. Abbandonata, forse. Ma è sempre solo una nave. Non è diventata mireful, non è diventata affamata. È come qualsiasi altra nave su cui hai messo piede.”</p><p>Oslo tornò a guardare la Scissor e rabbrividì.</p><p>“Se lo dici tu, fratello. Togliamoci il pensiero.”</p></blockquote><p>Chiamata dai più semplicemente “la Scissor”, @UUID[Compendium.wildsea-one-armed-scissor.oas-actors.Actor.Eayveb5V5Hb3VzmK]{la nave-biblioteca} è un monumento alla letteratura un tempo perduta. Pagine incorniciate pendono dalle pareti della cambusa, il ponte è disseminato di un misto di attrezzature industriali di sollevamento e vasche alchemiche di conservazione, e la stiva trabocca di casse e scaffali progettati per contenere migliaia di libri alla volta.</p><p>Ma ora la nave giace vuota sulle onde, l'equipaggio devoto non si trova da nessuna parte e gli outrider sono spariti. Dove sono andati? Torneranno mai? Potrebbero, anche volendo?</p><h2>Quando l'equipaggio arriva, potreste...</h2><ul><li><strong>Far notare</strong> che molti elementi a bordo (attrezzi lasciati in giro, cibo nei piatti, porte non chiuse, pile di libri catalogati a metà) indicano un'uscita inaspettata o frettolosa, o almeno l'idea che, ovunque sia andato l'equipaggio, intendesse tornare</li><li><strong>Suggerire</strong> all'equipaggio di usare un montaggio per esplorare la nave in modo efficace, ciascuno occupandosi di un luogo diverso</li><li><strong>Spostare l'attenzione</strong> su @UUID[Compendium.wildsea-one-armed-scissor.oas-actors.Actor.KHddkc15ACw5dgJb]{Carshaw} (se viaggia con l'equipaggio) che salta a bordo per cercare la sorella</li><li><strong>Informare</strong> il wildsailor più esperto dell'equipaggio che percepisce qualcosa di profondamente sbagliato, anche se non riesce a capire esattamente cosa gli dia questa sensazione di disagio</li><li><strong>Metterli alla prova</strong> con un pericolo immediato: forse un piccolo branco di @UUID[Compendium.wildsea-one-armed-scissor.oas-actors.Actor.MBrminiXexTT6oDd]{pinwolf spazzini}, o un paio di @UUID[Compendium.wildsea-one-armed-scissor.oas-actors.Actor.ekwfzGmbDWc4vQ0n]{Jackalbone Marauders} che frugano tra gli oggetti di valore rimasti sulla nave</li></ul><h2>Descrivere la Scissor</h2><ul><li><strong>Vista:</strong> Una nave lunga e dal ponte piatto, con un longjaw che corre per tutta la lunghezza dello scafo e fiancate irte di arpioni e gru. Attrezzature alchemiche e industriali in vari stati di abbandono. Pile di libri, alcuni a metà di una nuova rilegatura o riparazione, altri in pile pericolanti. Pergamene, carte e pagine di libri incorniciate o inchiodate alle pareti. Impronte di mani e sbavature d'inchiostro su quasi ogni superficie. Scaffali di vecchi tomi in stanzini sigillati a pressione, alcuni catalogati, altri ancora ammucchiati.</li><li><strong>Udito:</strong> Il fruscio delle onde circostanti. Un silenzio inquietante sul ponte. Lo scricchiolio di metallo e legno nella stiva. Pagine che si girano nel vento.</li><li><strong>Olfatto:</strong> Metallo e legno vecchio. Inchiostro e colla da rilegatura. Sostanze chimiche acri e pungenti da vasche rovesciate. Olio per macchine. Polpa di legno. L'odore della carta, in parte fresca, in parte stantia e muffita.</li><li><strong>Gusto:</strong> Cibo raffermo nella cambusa. Wormapple avvizziti in barili aperti. Acqua acida dalle borracce negli alloggi dell'equipaggio. Una scorta di vino di splineapple, tappata. Spezie che sanno d'inchiostro.</li></ul>"
+      },
+      "flags": {
+        "wildsea-one-armed-scissor": {
+          "key": "arrival"
+        }
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!IT0EuTfy7hU543gZ.le6jnOfMxjyLzGiE"
+    },
+    {
+      "_id": "dVpRWaSaMPWa1Ya5",
+      "name": "Dov'è la Scissor?",
+      "type": "text",
+      "sort": 300000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>La posizione della Scissor è importante per la narrazione, e potrebbe trovarsi in diversi luoghi a seconda di come le scelte, le azioni e gli interessi dell'equipaggio hanno fatto evolvere la storia. Schede nave: @UUID[Compendium.wildsea-one-armed-scissor.oas-actors.Actor.Eayveb5V5Hb3VzmK]{The One-Armed Scissor} e @UUID[Compendium.wildsea-one-armed-scissor.oas-actors.Actor.DDAolmuKDcmbAyhU]{The Skeleton Key}.</p><p><strong>Persa tra le onde:</strong> alla deriva o ormeggiata a un ramo particolarmente robusto della volta. Questa posizione si adatta a equipaggi che cercano la One-Armed Scissor ma non conoscono ancora la posizione della Hanging Manor, o a chi apprezza un combattimento e potrebbe volersi imbattere in pinwolf o predoni. Perquisendo la nave, l'equipaggio dovrebbe trovare carte che rendono chiara la posizione della Hanging Manor.</p><p><strong>Ancorata alla villa:</strong> agganciata con arpioni o un'ancora al tronco del tallshank rivelato dal terremoto che regge la Hanging Manor. Questa posizione si adatta a equipaggi che hanno saputo della villa prima di lasciare Three Masks, e che probabilmente perquisiranno la nave in modo più sommario prima di salire alla villa vera e propria. Perquisendo la nave, l'equipaggio potrebbe trovare prove della presenza della librico ray.</p><h2>Possibile sopravvissuta</h2><p>A seconda del tono della vostra partita e di quanto il vostro gruppo ami i PNG, potreste voler includere @UUID[Compendium.wildsea-one-armed-scissor.oas-actors.Actor.Hc8MHxLlBEZc55oW]{Techevez}, unica sopravvissuta e sorella di Carshaw, trovata nascosta nella sala macchine o nella stiva. È affamata, ferita e nervosa, ma ha una buona idea di cosa sia successo alla nave e all'equipaggio: potrebbe essersi nascosta dai predoni, da un attacco di pinwolf, o perfino da un attacco a caccia di libri da parte della librico ray della villa.</p>"
+      },
+      "flags": {
+        "wildsea-one-armed-scissor": {
+          "key": "where"
+        }
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!IT0EuTfy7hU543gZ.dVpRWaSaMPWa1Ya5"
+    },
+    {
+      "_id": "xX80HXENiFr1iXfQ",
+      "name": "Il ponte principale",
+      "type": "text",
+      "sort": 400000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"oas-box\">\n<p><strong>Essenziale:</strong> Un luogo per issare e lavorare il carico</p>\n<p><strong>Risorse suggerite:</strong> [Sa] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.HmgDOByNYuGRCbtA]{Acid Flasks}, [Sa] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.Ay5m5pbAl5djoxUm]{Alchemical Globules}, [Sa] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.AIDFWRC2jRZ5xat8]{Ancient Text}, [Ch] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.wBwFSR5n6JrnEtks]{Branch Observations}</p>\n<p><strong>Punti d'interesse:</strong> Vasche chimiche, pile di libri saccheggiati, gru caricate a metà</p>\n</div><p>Con boccaporti che scendono nella stiva e porte verso gli alloggi dell'equipaggio e la cabina del capitano, il ponte principale è il luogo perfetto per iniziare un montaggio. È anche un buon posto per un combattimento, o per avvistare una nave in avvicinamento.</p>"
+      },
+      "flags": {
+        "wildsea-one-armed-scissor": {
+          "key": "main-deck"
+        }
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!IT0EuTfy7hU543gZ.xX80HXENiFr1iXfQ"
+    },
+    {
+      "_id": "742pglAodnZH0y5A",
+      "name": "La cabina del capitano",
+      "type": "text",
+      "sort": 500000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"oas-box\">\n<p><strong>Essenziale:</strong> Una stanza lussuosa che ospita il letto e il lavabo del capitano, armadi pieni di carte e i comandi della nave</p>\n<p><strong>Risorse suggerite:</strong> [Sa] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.KK3dGXFtJjiBUSIA]{Stack of Charts}, [Sa] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.aPYJdTptTFv8bT9Y]{Portrait of Makhis}, [Sa] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.pczWBOKmlqzqDBw2]{Portrait of Hove Haruman}, [Wh] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.1yKzjTmoVMs6ihBx]{Far-Reaching}, [Wh] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.bsjSOa4rfePq2Rfd]{We Do This For The Words}, [Ch] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.Uu3TaPS63X00Ztg2]{Captain's Annotated Log}</p>\n<p><strong>Punti d'interesse:</strong> Ritratti incorniciati di capitani precedenti e membri d'alto grado dell'equipaggio (tra cui @UUID[Compendium.wildsea-one-armed-scissor.oas-actors.Actor.UeqZ6cmfCCg1B3ZN]{Makhis Ahman}), il tavolo del capitano, il cruscotto e il timone</p>\n</div><p>La cabina non ospita solo le file di interruttori e leve che fungono da comandi della Scissor, ma anche lo spazio personale dell'attuale(?) capitano, @UUID[Compendium.wildsea-one-armed-scissor.oas-actors.Actor.PUuC6k0tbSJhXz47]{Hove Haruman}. È il posto migliore per raccogliere informazioni sugli spostamenti della Scissor, oltre che sui suoi piani futuri e sui successi passati.</p>"
+      },
+      "flags": {
+        "wildsea-one-armed-scissor": {
+          "key": "captains-cabin"
+        }
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!IT0EuTfy7hU543gZ.742pglAodnZH0y5A"
+    },
+    {
+      "_id": "UhS7yIMkpJXKpamE",
+      "name": "Gli alloggi dell'equipaggio",
+      "type": "text",
+      "sort": 600000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"oas-box\">\n<p><strong>Essenziale:</strong> Dove l'equipaggio della Scissor dormiva e si rilassava</p>\n<p><strong>Risorse suggerite:</strong> [Sp] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.bGHH52cXUcCsYdVC]{Half-Drunk Ale}, [Sa] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.REuiRP2EuhzYGYbV]{Page-Stuffed Pillow}, [Ch] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.5PwknHnMc5Z4BMiA]{Crewmate's Diary}</p>\n<p><strong>Punti d'interesse:</strong> Cuccette dell'equipaggio, decorazioni letterarie</p>\n</div><p>Uno spazio angusto pieno di cuccette, con lanterne a lucciole alle pareti. Sarebbe un buon posto per saccheggiare gli effetti personali dell'equipaggio assente, ma alcuni personaggi potrebbero trovarlo di cattivo gusto (soprattutto se sono con Carshaw o Techevez).</p>"
+      },
+      "flags": {
+        "wildsea-one-armed-scissor": {
+          "key": "crew-quarters"
+        }
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!IT0EuTfy7hU543gZ.UhS7yIMkpJXKpamE"
+    },
+    {
+      "_id": "fXC1CiaG5DBRYu3q",
+      "name": "La stiva",
+      "type": "text",
+      "sort": 700000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"oas-box\">\n<p><strong>Essenziale:</strong> Uno spazio ampliato che occupa quasi tutta l'area sotto il ponte, con una serie di enormi boccaporti aperti verso le onde</p>\n<p><strong>Risorse suggerite:</strong> [Sp] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.jDWheJhVO51i9QvI]{Librico Slime}, [Ca] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.uCuCr5HzQwepMiLS]{Crate of Books}, [Ca] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.6DtAl4tiOZYnbZnN]{Stack of Tomes}, [Ca] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.TlnNZXZjZqnxUnme]{Rack of Scrolls}</p>\n<p><strong>Punti d'interesse:</strong> Wild-Bay Doors, alloggiamento vuoto degli outrider, pile e casse di libri antichi</p>\n</div><p>Un tempo ben illuminato da lanterne a lucciole appese, questo vasto spazio è ora un mare di cuoio e carta ingiallita. L'intera area ha un odore di muffa quasi insopportabile, perché le wild-bay doors sulla parte anteriore della nave (una per lato rispetto ai denti del longjaw) sono state lasciate aperte per quelle che sembrano le ultime settimane. La @UUID[Compendium.wildsea-one-armed-scissor.oas-actors.Actor.2RAEhstDSRLLblFC]{librico ray} potrebbe nascondersi in uno dei cumuli di libri, a seconda dell'andamento della vostra partita (incontro “Carico affamato”, con il tracciato a tempo @Track[5]{La Scissor scivola tra le onde}).</p>"
+      },
+      "flags": {
+        "wildsea-one-armed-scissor": {
+          "key": "hold"
+        }
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!IT0EuTfy7hU543gZ.fXC1CiaG5DBRYu3q"
+    },
+    {
+      "_id": "Ispm2H1YAAawMPh4",
+      "name": "La sala macchine e la cambusa",
+      "type": "text",
+      "sort": 800000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"oas-box\">\n<p><strong>Essenziale:</strong> Stanze collegate, con i fornelli della cambusa alimentati dal calore generato dal motore chimico sottostante</p>\n<p><strong>Risorse suggerite:</strong> [Sp] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.Wsn1G0gDU07C5uZZ]{Dried Fruit Rations}, [Sa] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.so0pGh8KoS4AEg0O]{Rusting Cookware}, [Ca] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.2WRG5UGDfTP5ZsT9]{Barrels of Chemical Fuel}</p>\n<p><strong>Punti d'interesse:</strong> Fornelli chimici, botola nel pavimento, il motore chimico</p>\n</div><p>Lunghi tavoli e panche di legno affollano la cambusa, inquietantemente vuoti. La botola nel pavimento porta alla sala macchine, altrettanto silenziosa. Il motore ha bisogno di qualche riparazione, ma con un po' di cura può ancora far andare la nave.</p>"
+      },
+      "flags": {
+        "wildsea-one-armed-scissor": {
+          "key": "engine-galley"
+        }
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!IT0EuTfy7hU543gZ.Ispm2H1YAAawMPh4"
+    },
+    {
+      "_id": "lVOGFxSWGA0XC8wA",
+      "name": "Istantanee e fili narrativi",
+      "type": "text",
+      "sort": 900000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>A questo punto dell'avventura, l'equipaggio potrebbe star esplorando (o ignorando) vari possibili fili narrativi. La posizione della nave e la sorte dell'equipaggio della Scissor possono cambiare molto le cose. Con questo in mente...</p><p><strong>Se l'equipaggio della Scissor è scomparso nella villa:</strong> allora una perquisizione della nave potrebbe portare a carte che ne mostrano la posizione, oppure i personaggi potrebbero perfino seguire la scia ricresciuta degli outrider scomparsi. I twist sulle azioni correlate potrebbero rivelare informazioni sulla Hanging Manor sotto forma di mappe incomplete, se l'equipaggio è riuscito a fare almeno un viaggio di ritorno, oppure evocare la librico ray (che potrebbe averli seguiti fino alla Scissor attraverso i libri che hanno preso).</p><p><strong>Se l'equipaggio della Scissor è caduto combattendo i Jackalbone Marauders:</strong> ci saranno segni evidenti di uno scontro, soprattutto nella stiva e sul ponte. I corpi dell'equipaggio potrebbero essere trovati barricati nella cambusa e nella sala macchine, e alcuni predoni potrebbero perfino essere ancora lì a frugare tra i cadaveri. I twist sulle azioni correlate potrebbero permettere all'equipaggio di cogliere di sorpresa un predone, trovare dettagli sul covo dei predoni (forse proprio la villa), saccheggiare armi dei predoni o perfino trovare un outrider dei predoni conficcato nella fiancata della stiva.</p><p><strong>Se l'equipaggio della Scissor è caduto combattendo i pinwolf:</strong> ci saranno buchi aperti nelle pareti, nei pavimenti e nei soffitti dai loro arti, e sangue e pelo lasciati nelle aree comuni. I twist sulle azioni correlate potrebbero far cogliere di sorpresa l'equipaggio da un pinwolf alfa, fargli trovare una carcassa ancora buona da lavorare e saccheggiare, o permettergli di seguire i pinwolf fino alla loro tana.</p><p><strong>Se la Scissor è ormeggiata al tallshank della Hanging Manor:</strong> l'equipaggio avrà allestito una specie di gru o montacarichi per accedere più facilmente dal ponte alla villa, e il ponte sarà stracolmo di libri e materiali di conservazione. I twist sulle azioni correlate potrebbero permettere all'equipaggio di trovare presto tracce della librico ray, intravedere la creatura stessa, o forse mappare la villa dal loro punto di osservazione in basso.</p>"
+      },
+      "flags": {
+        "wildsea-one-armed-scissor": {
+          "key": "threads"
+        }
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!IT0EuTfy7hU543gZ.lVOGFxSWGA0XC8wA"
+    }
+  ],
+  "categories": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "scissor",
+      "components": {
+        "tracks": [
+          {
+            "id": "scissor-sinking",
+            "label": "La Scissor scivola tra le onde",
+            "groups": "5",
+            "visibility": "open",
+            "notes": "Tracciato a tempo dell'incontro “Carico affamato”, se la ray sfonda il soffitto della stiva (lunghezza proposta dal modulo)."
+          }
+        ]
+      }
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!journal!IT0EuTfy7hU543gZ"
+}

@@ -1,0 +1,28 @@
+{
+  "_id": "rFbYH1mLJLK0BJuu",
+  "name": "Type-Hammer Ordinator",
+  "type": "aspect",
+  "img": "icons/tools/smithing/hammer-sledge-steel-grey.webp",
+  "folder": "C5K0T3Kn0IMHzKrJ",
+  "sort": 60000,
+  "system": {
+    "details": "<p>Una macchina sgraziata per stampare caratteri sulla carta, che si inceppa tanto spesso quanto funziona. Infligge danni Blunt CQ, e può essere segnata per rimuovere un tag negativo da una carta nautica.</p>",
+    "collapsed": false,
+    "track": {
+      "value": 0,
+      "burn": 0,
+      "max": 4
+    },
+    "type": "Gear"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "type-hammer-ordinator"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!rFbYH1mLJLK0BJuu"
+}

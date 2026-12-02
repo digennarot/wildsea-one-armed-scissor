@@ -1,0 +1,19 @@
+{
+  "_id": "hdC6nqM9FBImuioo",
+  "name": "Avvia un viaggio",
+  "type": "script",
+  "scope": "global",
+  "img": "icons/tools/navigation/map-chart-tan.webp",
+  "command": "const api = game.modules.get(\"wildsea-one-armed-scissor\")?.api;\nif (!api) return ui.notifications.error(\"Modulo The One-Armed Scissor non attivo.\");\n// Sceglie uno dei tracciati di viaggio predefiniti e lo aggiunge al pannello tracciati.\nconst presets = await api.Journeys.presets();\nconst id = await foundry.applications.api.DialogV2.wait({\n  window: { title: \"Avvia un viaggio\" },\n  content: \"<p>Quale viaggio intraprende l'equipaggio?</p>\",\n  buttons: presets.map((j) => ({ action: j.id, label: `${j.label} (${j.track.max})` })),\n  rejectClose: false\n});\nif (id) await api.Journeys.start(id);",
+  "folder": "e7L2GcBJkhefh975",
+  "sort": 400000,
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "start-journey"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!macros!hdC6nqM9FBImuioo"
+}

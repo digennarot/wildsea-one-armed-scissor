@@ -1,0 +1,457 @@
+{
+  "_id": "MBrminiXexTT6oDd",
+  "name": "Pinwolf",
+  "type": "hazard",
+  "img": "modules/wildsea-one-armed-scissor/assets/art/pinwolf.webp",
+  "folder": "QlCgghJ2W8zvgd3d",
+  "sort": 300000,
+  "system": {
+    "type": "Bestia",
+    "size": "medium",
+    "traits": "Predatori rapidi e scattanti",
+    "description": "<p>L'aspetto più pericoloso di un pinwolf? È una bella lotta tra gli arti appuntiti come stiletti, le lingue a cavatappi che perforano e gli affinati istinti predatori. Uno dei predatori più comuni e allo stesso tempo più temuti del wildsea, ogni marinaio avrà probabilmente incontrato dei pinwolf a un certo punto della sua carriera.</p><p>I pinwolf che cacciano vicino alla lingua di terra di Three Masks non sono più pericolosi dei loro simili più diffusi, ma nemmeno meno pericolosi. Sono però attivi: il terremoto del mese scorso ha alterato le loro abitudini di caccia consolidate allontanando le prede, rendendo le loro azioni un po' meno prevedibili.</p><p>Vedi anche la scheda del manuale base: @UUID[Compendium.wildsea.hazards.Actor.npvNvqXVfXw5uev0]{Spinolupi}.</p><h3>Incontri d'esempio</h3><ul><li><strong>Mezzo branco di spazzini</strong> (Più facile): Tre pinwolf magri per la fame frugano tra i resti di un naufragio o di un insediamento. Ogni gruppo di caselle è un pinwolf: a ogni interruzione ne cade uno e gli altri potrebbero fuggire. @Track[3,3,3]{Pinwolf – Mezzo branco di spazzini}</li><li><strong>Un vero branco di pinwolf</strong> (Difficile): Un alfa (Massiccio) a capo di quattro o cinque lupi. Le prime sei caselle sono l'alfa: ogni due danni si raggiunge un'interruzione e l'alfa prende il focus per un morso Serrated, con cut crescente sulla sua difesa. Le sei caselle a destra sono il branco. Riempire del tutto una delle due parti pone fine all'incontro. @Track[2,2,2,6]{Pinwolf – Un vero branco (alfa | branco)}</li><li><strong>Lupi gemelli</strong> (Difficile): Due pinwolf in coppia: il primo (Pelle corazzata, Massiccio, Famelico) all'interruzione muta per il crezzerin e attacca più bersagli; il secondo, maculato, cerca di trascinare un wildsailor oltre il bordo. All'interruzione del maculato il mimetismo svanisce. @Track[3,6]{Pinwolf – Il bruto famelico} @Track[3,3]{Pinwolf – Il maculato}</li></ul>",
+    "sight": [
+      {
+        "id": "irt47dt7npn9EN56",
+        "text": "Scatti di movimento innaturale"
+      },
+      {
+        "id": "wtToH91Qvm0x044c",
+        "text": "Lunghe lingue frementi"
+      },
+      {
+        "id": "7s0VwPmEC74qHDQ5",
+        "text": "Pelo ruvido e pelle liscia sotto"
+      }
+    ],
+    "sound": [
+      {
+        "id": "Wnf0MMHBUOzbjuyN",
+        "text": "Gli impatti secchi dei loro arti appuntiti"
+      },
+      {
+        "id": "a05a4BYAvGJK7Ven",
+        "text": "Sibili quando si preparano ad attaccare"
+      },
+      {
+        "id": "3z2l0KnV0Gty14RR",
+        "text": "Raschiare e zampettare se si muovono sul metallo"
+      }
+    ],
+    "smell": [
+      {
+        "id": "hmMNf0TjLgKoLC1e",
+        "text": "Muschiato, un misto di sudore e sangue"
+      }
+    ],
+    "taste": [
+      {
+        "id": "F8bt8WEJWS7Kmds9",
+        "text": "Carne dura e amara, a meno che non sia carbonizzata o fritta (e allora è sorprendentemente burrosa)"
+      }
+    ],
+    "touch": []
+  },
+  "items": [
+    {
+      "_id": "l6pSaZoHdI0sqOrs",
+      "name": "Cacciare i marinai incauti",
+      "type": "attribute",
+      "img": "icons/svg/target.svg",
+      "sort": 100000,
+      "system": {
+        "details": "<p>Di tutte le bestie delle onde fruscianti, i pinwolf sono forse i più abili nel capire e sfruttare le abitudini dei wildsailor. I branchi si stabiliscono attorno alle rotte di navigazione e alle barriere, pronti a tendere imboscate alle navi di passaggio.</p>",
+        "collapsed": false,
+        "type": "drive"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!MBrminiXexTT6oDd.l6pSaZoHdI0sqOrs"
+    },
+    {
+      "_id": "fhJSGCPBbA42MBEZ",
+      "name": "Arti appuntiti",
+      "type": "attribute",
+      "img": "icons/svg/aura.svg",
+      "sort": 200000,
+      "system": {
+        "details": "<p>I pinwolf possono arrampicarsi su qualsiasi superficie che i loro arti riescano a perforare, e i più forti riescono a bucare perfino il metallo. Questi arti infliggono danni Spike CQ da leggeri a medi, e le cariche possono infliggere danni Blunt medi.</p>",
+        "collapsed": false,
+        "type": "aspect"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!MBrminiXexTT6oDd.fhJSGCPBbA42MBEZ"
+    },
+    {
+      "_id": "abwRSaZuhHlqvUBR",
+      "name": "Movimento scattante",
+      "type": "attribute",
+      "img": "icons/svg/aura.svg",
+      "sort": 300000,
+      "system": {
+        "details": "<p>I pinwolf si muovono a scatti rapidi e imprevedibili, il che li rende difficili da evitare. Aggiungete cut alle azioni compiute per schivare o comunque sfuggire a un pinwolf mentre ha piena libertà di movimento.</p>",
+        "collapsed": false,
+        "type": "aspect"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!MBrminiXexTT6oDd.abwRSaZuhHlqvUBR"
+    },
+    {
+      "_id": "63sADm1dYCTZf85m",
+      "name": "Lingua a cavatappi",
+      "type": "attribute",
+      "img": "icons/svg/aura.svg",
+      "sort": 400000,
+      "system": {
+        "details": "<p>Incredibilmente mobile e muscolosa, serve ad avvolgere prede più piccole e avvicinarle alle mascelle inferiori simili a mandibole. È rivestita di delicati recettori olfattivi, usati per assaggiare l'aria e seguire con precisione prede che non vedono.</p>",
+        "collapsed": false,
+        "type": "aspect"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!MBrminiXexTT6oDd.63sADm1dYCTZf85m"
+    },
+    {
+      "_id": "44xgQLHi3ghtY5TH",
+      "name": "Pelle corazzata",
+      "type": "attribute",
+      "img": "icons/svg/eye.svg",
+      "sort": 500000,
+      "system": {
+        "details": "<p>Il pelo del pinwolf è infeltrito e irto di spine, il che gli dà resistenza ai danni Keen e Blunt.</p>",
+        "collapsed": false,
+        "type": "quirk"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!MBrminiXexTT6oDd.44xgQLHi3ghtY5TH"
+    },
+    {
+      "_id": "A5BD2IKWxFtHZVah",
+      "name": "Maculato",
+      "type": "attribute",
+      "img": "icons/svg/eye.svg",
+      "sort": 600000,
+      "system": {
+        "details": "<p>Il manto del pinwolf cambia e tremola, offrendogli un mimetismo efficace contro le onde fruscianti e rendendolo difficile da seguire in un combattimento o in un inseguimento.</p>",
+        "collapsed": false,
+        "type": "quirk"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!MBrminiXexTT6oDd.A5BD2IKWxFtHZVah"
+    },
+    {
+      "_id": "DRkzHrWjO4rK34Xy",
+      "name": "Massiccio",
+      "type": "attribute",
+      "img": "icons/svg/eye.svg",
+      "sort": 700000,
+      "system": {
+        "details": "<p>Un esemplare alfa. Infligge danni aumentati, e può mordere ferocemente per infliggere danni Serrated.</p>",
+        "collapsed": false,
+        "type": "quirk"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!MBrminiXexTT6oDd.DRkzHrWjO4rK34Xy"
+    },
+    {
+      "_id": "CL5hTlBOKz1PMe6F",
+      "name": "Famelico",
+      "type": "attribute",
+      "img": "icons/svg/eye.svg",
+      "sort": 800000,
+      "system": {
+        "details": "<p>Spinto alla disperazione dalla fame e dal crezzerin insieme, il lupo ha lingua, bocca ed esofago assurdamente gonfi. Cercherà di inghiottire le prede intere.</p>",
+        "collapsed": false,
+        "type": "quirk"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!MBrminiXexTT6oDd.CL5hTlBOKz1PMe6F"
+    },
+    {
+      "_id": "G6wVNnCDUvFvLzui",
+      "name": "Addestrato",
+      "type": "attribute",
+      "img": "icons/svg/eye.svg",
+      "sort": 900000,
+      "system": {
+        "details": "<p>Il pinwolf ha un collare e una bardatura, segni di civiltà e di proprietà, ma è tornato allo stato selvatico. Bestie simili potrebbero essere calmate o addomesticate con un po' di impegno e del cibo adatto come esemplare.</p>",
+        "collapsed": false,
+        "type": "quirk"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!MBrminiXexTT6oDd.G6wVNnCDUvFvLzui"
+    },
+    {
+      "_id": "iKMEvGN7XwIIpoA8",
+      "name": "Pin-Limb",
+      "type": "resource",
+      "img": "icons/consumables/plants/herb-tied-bundle-dried-yellow.webp",
+      "sort": 1000000,
+      "system": {
+        "details": "<p>Campione: si può cucinare, usare in alchimia e preparati, o scambiare con chi ne apprezza le proprietà.</p><p><em>Trovato: i pinwolf.</em></p>",
+        "collapsed": false,
+        "tags": "",
+        "type": "specimen"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea-one-armed-scissor.oas-items.Item.EQLgw8n4ZM0hmVmw"
+      },
+      "_key": "!actors.items!MBrminiXexTT6oDd.iKMEvGN7XwIIpoA8"
+    },
+    {
+      "_id": "PxtQDAMH5K2OOfSo",
+      "name": "Flexible Tongue",
+      "type": "resource",
+      "img": "icons/consumables/plants/herb-tied-bundle-dried-yellow.webp",
+      "sort": 1100000,
+      "system": {
+        "details": "<p>Campione: si può cucinare, usare in alchimia e preparati, o scambiare con chi ne apprezza le proprietà.</p><p><em>Trovato: i pinwolf.</em></p>",
+        "collapsed": false,
+        "tags": "",
+        "type": "specimen"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea-one-armed-scissor.oas-items.Item.LVBUftuXRbX5U2V8"
+      },
+      "_key": "!actors.items!MBrminiXexTT6oDd.PxtQDAMH5K2OOfSo"
+    },
+    {
+      "_id": "KqOwyjDz0xz3MOeE",
+      "name": "Beast Bones",
+      "type": "resource",
+      "img": "icons/consumables/plants/herb-tied-bundle-dried-yellow.webp",
+      "sort": 1200000,
+      "system": {
+        "details": "<p>Campione: si può cucinare, usare in alchimia e preparati, o scambiare con chi ne apprezza le proprietà.</p><p><em>Trovato: i pinwolf.</em></p>",
+        "collapsed": false,
+        "tags": "",
+        "type": "specimen"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea-one-armed-scissor.oas-items.Item.cC9cXQae34HNgE03"
+      },
+      "_key": "!actors.items!MBrminiXexTT6oDd.KqOwyjDz0xz3MOeE"
+    },
+    {
+      "_id": "nzQznVUVp5V4C3nP",
+      "name": "Staccatomygdala",
+      "type": "resource",
+      "img": "icons/consumables/plants/herb-tied-bundle-dried-yellow.webp",
+      "sort": 1300000,
+      "system": {
+        "details": "<p>Campione: si può cucinare, usare in alchimia e preparati, o scambiare con chi ne apprezza le proprietà.</p><p><em>Trovato: i pinwolf.</em></p>",
+        "collapsed": false,
+        "tags": "",
+        "type": "specimen"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea-one-armed-scissor.oas-items.Item.QuOkksQETQl1QcVt"
+      },
+      "_key": "!actors.items!MBrminiXexTT6oDd.nzQznVUVp5V4C3nP"
+    },
+    {
+      "_id": "E2QnN4CX89sUvbYF",
+      "name": "Pinwolf Hide",
+      "type": "resource",
+      "img": "icons/consumables/plants/herb-tied-bundle-dried-yellow.webp",
+      "sort": 1400000,
+      "system": {
+        "details": "<p>Campione: si può cucinare, usare in alchimia e preparati, o scambiare con chi ne apprezza le proprietà.</p><p><em>Trovato: i pinwolf.</em></p>",
+        "collapsed": false,
+        "tags": "",
+        "type": "specimen"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea-one-armed-scissor.oas-items.Item.Ts1UQKdoPqZwWIb5"
+      },
+      "_key": "!actors.items!MBrminiXexTT6oDd.E2QnN4CX89sUvbYF"
+    },
+    {
+      "_id": "XkXtC7zpZHZTHrbh",
+      "name": "Unsettling Movement",
+      "type": "resource",
+      "img": "icons/magic/perception/eye-slit-red-orange.webp",
+      "sort": 1500000,
+      "system": {
+        "details": "<p>Sussurro: un frammento di conoscenza o di voce. Si consuma per ottenere un aiuto o un'ispirazione legata al suo tema.</p><p><em>Trovato: i pinwolf.</em></p>",
+        "collapsed": false,
+        "tags": "",
+        "type": "whisper"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea-one-armed-scissor.oas-items.Item.tVJveY0dKDITFqpx"
+      },
+      "_key": "!actors.items!MBrminiXexTT6oDd.XkXtC7zpZHZTHrbh"
+    },
+    {
+      "_id": "fdxSxU9kHmmHhewp",
+      "name": "Approaching Pack",
+      "type": "resource",
+      "img": "icons/magic/perception/eye-slit-red-orange.webp",
+      "sort": 1600000,
+      "system": {
+        "details": "<p>Sussurro: un frammento di conoscenza o di voce. Si consuma per ottenere un aiuto o un'ispirazione legata al suo tema.</p><p><em>Trovato: i pinwolf.</em></p>",
+        "collapsed": false,
+        "tags": "",
+        "type": "whisper"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea-one-armed-scissor.oas-items.Item.xvs0nMGzH5NNZOKl"
+      },
+      "_key": "!actors.items!MBrminiXexTT6oDd.fdxSxU9kHmmHhewp"
+    }
+  ],
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "pinwolf",
+      "components": {
+        "encounters": [
+          {
+            "id": "scavenger-half-pack",
+            "label": "Mezzo branco di spazzini",
+            "difficulty": "easier",
+            "summary": "Tre pinwolf magri per la fame frugano tra i resti di un naufragio o di un insediamento. Ogni gruppo di caselle è un pinwolf: a ogni interruzione ne cade uno e gli altri potrebbero fuggire.",
+            "quirks": [],
+            "tracks": [
+              {
+                "id": "pinwolf-scavengers",
+                "label": "Pinwolf – Mezzo branco di spazzini",
+                "groups": "3,3,3",
+                "visibility": "open",
+                "notes": ""
+              }
+            ]
+          },
+          {
+            "id": "true-pack",
+            "label": "Un vero branco di pinwolf",
+            "difficulty": "hard",
+            "summary": "Un alfa (Massiccio) a capo di quattro o cinque lupi. Le prime sei caselle sono l'alfa: ogni due danni si raggiunge un'interruzione e l'alfa prende il focus per un morso Serrated, con cut crescente sulla sua difesa. Le sei caselle a destra sono il branco. Riempire del tutto una delle due parti pone fine all'incontro.",
+            "quirks": [
+              "DRkzHrWjO4rK34Xy"
+            ],
+            "tracks": [
+              {
+                "id": "pinwolf-true-pack",
+                "label": "Pinwolf – Un vero branco (alfa | branco)",
+                "groups": "2,2,2,6",
+                "visibility": "open",
+                "notes": ""
+              }
+            ]
+          },
+          {
+            "id": "twin-wolves",
+            "label": "Lupi gemelli",
+            "difficulty": "hard",
+            "summary": "Due pinwolf in coppia: il primo (Pelle corazzata, Massiccio, Famelico) all'interruzione muta per il crezzerin e attacca più bersagli; il secondo, maculato, cerca di trascinare un wildsailor oltre il bordo. All'interruzione del maculato il mimetismo svanisce.",
+            "quirks": [
+              "44xgQLHi3ghtY5TH",
+              "DRkzHrWjO4rK34Xy",
+              "CL5hTlBOKz1PMe6F",
+              "A5BD2IKWxFtHZVah"
+            ],
+            "tracks": [
+              {
+                "id": "pinwolf-twin-brute",
+                "label": "Pinwolf – Il bruto famelico",
+                "groups": "3,6",
+                "visibility": "open",
+                "notes": ""
+              },
+              {
+                "id": "pinwolf-twin-mottled",
+                "label": "Pinwolf – Il maculato",
+                "groups": "3,3",
+                "visibility": "open",
+                "notes": ""
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Pinwolf",
+    "actorLink": false,
+    "disposition": -1,
+    "texture": {
+      "src": "modules/wildsea-one-armed-scissor/assets/tokens/pinwolf.webp"
+    }
+  },
+  "_key": "!actors!MBrminiXexTT6oDd"
+}

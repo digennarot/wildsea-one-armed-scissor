@@ -1,0 +1,23 @@
+{
+  "_id": "UwG0bVwoK0Ea2iWk",
+  "name": "Leggere una storia vera del tuo equipaggio scritta da uno sconosciuto",
+  "type": "attribute",
+  "img": "icons/svg/target.svg",
+  "sort": 210000,
+  "system": {
+    "details": "<p>Drive suggerito per lo Spielographer. Trascinalo sulla scheda del personaggio.</p>",
+    "collapsed": false,
+    "type": "drive"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "drive-true-story"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "folder": "C5K0T3Kn0IMHzKrJ",
+  "_key": "!items!UwG0bVwoK0Ea2iWk"
+}

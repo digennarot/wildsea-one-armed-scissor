@@ -1,0 +1,6 @@
+<div class="oas-chat oas-chat-loot">
+  <h3><i class="fa-solid fa-sack"></i> {{localize "OAS.Chat.loot"}} – {{hazard.name}}</h3>
+  {{#each groups}}
+  <p><strong>{{label}}:</strong> {{#each items}}{{this}}{{#unless @last}}, {{/unless}}{{/each}}</p>
+  {{/each}}
+</div>

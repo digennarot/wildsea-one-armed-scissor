@@ -1,0 +1,24 @@
+{
+  "_id": "QEKKk1g3KVX9PNQ3",
+  "name": "Muralfruit Mite",
+  "type": "resource",
+  "img": "icons/consumables/plants/herb-tied-bundle-dried-yellow.webp",
+  "folder": "5x0MNq4ZBCJpIGqG",
+  "sort": 119000,
+  "system": {
+    "details": "<p>Campione: si può cucinare, usare in alchimia e preparati, o scambiare con chi ne apprezza le proprietà.</p><p><em>Trovato: il Muralist's Mirage.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "specimen"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:muralfruit-mite"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!QEKKk1g3KVX9PNQ3"
+}

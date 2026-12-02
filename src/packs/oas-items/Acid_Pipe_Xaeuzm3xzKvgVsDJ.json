@@ -1,0 +1,24 @@
+{
+  "_id": "Xaeuzm3xzKvgVsDJ",
+  "name": "Acid-Pipe",
+  "type": "resource",
+  "img": "icons/tools/hand/wrench-steel-grey.webp",
+  "folder": "qjvEMl4D2bsw7UT9",
+  "sort": 2000,
+  "system": {
+    "details": "<p>Materiali di recupero: servono per riparare attrezzatura, creare attrezzatura temporanea o come arma improvvisata.</p><p><em>Trovato: The Shattered Socket, Three Masks.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "salvage"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:acid-pipe"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!Xaeuzm3xzKvgVsDJ"
+}

@@ -1,0 +1,24 @@
+{
+  "_id": "bsjSOa4rfePq2Rfd",
+  "name": "We Do This For The Words",
+  "type": "resource",
+  "img": "icons/magic/perception/eye-slit-red-orange.webp",
+  "folder": "GWdMfd9hzs82W1Dm",
+  "sort": 34000,
+  "system": {
+    "details": "<p>Sussurro: un frammento di conoscenza o di voce. Si consuma per ottenere un aiuto o un'ispirazione legata al suo tema.</p><p><em>Trovato: la cabina del capitano della One-Armed Scissor.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "whisper"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:we-do-this-for-the-words"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!bsjSOa4rfePq2Rfd"
+}

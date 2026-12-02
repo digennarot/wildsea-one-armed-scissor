@@ -1,0 +1,298 @@
+{
+  "_id": "JK0P77HPW6q970q8",
+  "name": "La Hanging Manor",
+  "navName": "La Hanging Manor",
+  "navigation": true,
+  "navOrder": 3,
+  "thumb": "modules/wildsea-one-armed-scissor/assets/scenes/manor-thumb.webp",
+  "width": 2400,
+  "height": 2040,
+  "padding": 0,
+  "grid": {
+    "type": 0,
+    "size": 100
+  },
+  "tokenVision": false,
+  "background": {
+    "src": "modules/wildsea-one-armed-scissor/assets/scenes/manor.webp",
+    "fit": "fill"
+  },
+  "backgroundColor": "#1a201c",
+  "levels": [
+    {
+      "_id": "oA8Ubc9u6BPnYBFx",
+      "name": "La Hanging Manor",
+      "sort": 0,
+      "elevation": {
+        "bottom": 0
+      },
+      "background": {
+        "src": "modules/wildsea-one-armed-scissor/assets/scenes/manor.webp",
+        "color": "#1a201c"
+      },
+      "textures": {
+        "fit": "fill"
+      },
+      "flags": {},
+      "_key": "!scenes.levels!JK0P77HPW6q970q8.oA8Ubc9u6BPnYBFx"
+    }
+  ],
+  "initialLevel": "oA8Ubc9u6BPnYBFx",
+  "notes": [
+    {
+      "_id": "8YKTscfZvujs0GhD",
+      "entryId": "CikPaSF0dF6gDS0Y",
+      "pageId": "xMJOQFBrQwiBYcOj",
+      "x": 1200,
+      "y": 163,
+      "elevation": 0,
+      "sort": 0,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "tint": "#f4ecd6"
+      },
+      "iconSize": 64,
+      "text": "La villa",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#f4ecd6",
+      "global": true,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.notes!JK0P77HPW6q970q8.8YKTscfZvujs0GhD"
+    },
+    {
+      "_id": "AUhfTxtgi9Hm5bBA",
+      "entryId": "CikPaSF0dF6gDS0Y",
+      "pageId": "ueVyiRJJgP3q8H3K",
+      "x": 360,
+      "y": 408,
+      "elevation": 0,
+      "sort": 1,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "tint": "#f4ecd6"
+      },
+      "iconSize": 64,
+      "text": "Generare le stanze",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#f4ecd6",
+      "global": true,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.notes!JK0P77HPW6q970q8.AUhfTxtgi9Hm5bBA"
+    },
+    {
+      "_id": "x7CdKjom9k0q4Kz1",
+      "entryId": "CikPaSF0dF6gDS0Y",
+      "pageId": "zpgfQEpT0LK55U2B",
+      "x": 2040,
+      "y": 408,
+      "elevation": 0,
+      "sort": 2,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "tint": "#f4ecd6"
+      },
+      "iconSize": 64,
+      "text": "Descrivere la Hanging Manor",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#f4ecd6",
+      "global": true,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.notes!JK0P77HPW6q970q8.x7CdKjom9k0q4Kz1"
+    },
+    {
+      "_id": "OzEhDVzzfvjAnSbY",
+      "entryId": "CikPaSF0dF6gDS0Y",
+      "pageId": "XIpXd95ejkfYaWxi",
+      "x": 720,
+      "y": 775,
+      "elevation": 0,
+      "sort": 3,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "tint": "#f4ecd6"
+      },
+      "iconSize": 64,
+      "text": "Corridoi echeggianti",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#f4ecd6",
+      "global": true,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.notes!JK0P77HPW6q970q8.OzEhDVzzfvjAnSbY"
+    },
+    {
+      "_id": "w11VffaauyjM1Htm",
+      "entryId": "CikPaSF0dF6gDS0Y",
+      "pageId": "Kl6Qoj1m252TkWpP",
+      "x": 1680,
+      "y": 612,
+      "elevation": 0,
+      "sort": 4,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "tint": "#f4ecd6"
+      },
+      "iconSize": 64,
+      "text": "Attraversamento delle catene",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#f4ecd6",
+      "global": true,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.notes!JK0P77HPW6q970q8.w11VffaauyjM1Htm"
+    },
+    {
+      "_id": "jJflEJA6sRtTHHIg",
+      "entryId": "CikPaSF0dF6gDS0Y",
+      "pageId": "FODbWZAbKLBUmuQe",
+      "x": 1320,
+      "y": 449,
+      "elevation": 0,
+      "sort": 5,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "tint": "#f4ecd6"
+      },
+      "iconSize": 64,
+      "text": "Sala dell'osservatorio",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#f4ecd6",
+      "global": true,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.notes!JK0P77HPW6q970q8.jJflEJA6sRtTHHIg"
+    },
+    {
+      "_id": "9kHjFcdhCLSF8AmB",
+      "entryId": "CikPaSF0dF6gDS0Y",
+      "pageId": "iL6eLaaxS2iPbV1W",
+      "x": 960,
+      "y": 1183,
+      "elevation": 0,
+      "sort": 6,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "tint": "#f4ecd6"
+      },
+      "iconSize": 64,
+      "text": "Tesoro di parole inquiete",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#f4ecd6",
+      "global": true,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.notes!JK0P77HPW6q970q8.9kHjFcdhCLSF8AmB"
+    },
+    {
+      "_id": "ZeSJ4T9ulJ4syBm0",
+      "entryId": "CikPaSF0dF6gDS0Y",
+      "pageId": "KgxBt4yHC9Zslwph",
+      "x": 600,
+      "y": 286,
+      "elevation": 0,
+      "sort": 7,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "tint": "#f4ecd6"
+      },
+      "iconSize": 64,
+      "text": "Sottotetto in rovina",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#f4ecd6",
+      "global": true,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.notes!JK0P77HPW6q970q8.ZeSJ4T9ulJ4syBm0"
+    },
+    {
+      "_id": "RSDEpnty87KyMmaE",
+      "entryId": "CikPaSF0dF6gDS0Y",
+      "pageId": "44lib7pGZt38ZMhx",
+      "x": 1320,
+      "y": 1734,
+      "elevation": 0,
+      "sort": 8,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "tint": "#f4ecd6"
+      },
+      "iconSize": 64,
+      "text": "Porto riconvertito",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#f4ecd6",
+      "global": true,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.notes!JK0P77HPW6q970q8.RSDEpnty87KyMmaE"
+    },
+    {
+      "_id": "UcAh6u7uHqdXD9Mi",
+      "entryId": "CikPaSF0dF6gDS0Y",
+      "pageId": "zYXpGgEru8OlOR0U",
+      "x": 2040,
+      "y": 1224,
+      "elevation": 0,
+      "sort": 9,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "tint": "#f4ecd6"
+      },
+      "iconSize": 64,
+      "text": "Istantanee e fili narrativi",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#f4ecd6",
+      "global": true,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.notes!JK0P77HPW6q970q8.UcAh6u7uHqdXD9Mi"
+    },
+    {
+      "_id": "3MyB1Vk7FF17QGeV",
+      "entryId": "CikPaSF0dF6gDS0Y",
+      "pageId": "uJ3GhGV2ds3O2FSE",
+      "x": 360,
+      "y": 1428,
+      "elevation": 0,
+      "sort": 10,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "tint": "#f4ecd6"
+      },
+      "iconSize": 64,
+      "text": "Il gran finale!",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#f4ecd6",
+      "global": true,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.notes!JK0P77HPW6q970q8.3MyB1Vk7FF17QGeV"
+    }
+  ],
+  "journal": "CikPaSF0dF6gDS0Y",
+  "journalEntryPage": "xMJOQFBrQwiBYcOj",
+  "folder": "XhR7uOz3gIaIS5oW",
+  "sort": 400000,
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "manor"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!scenes!JK0P77HPW6q970q8"
+}

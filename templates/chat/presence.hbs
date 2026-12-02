@@ -1,0 +1,6 @@
+<div class="oas-chat oas-chat-presence">
+  <h3><i class="fa-solid fa-eye"></i> {{localize "OAS.Chat.presence"}}</h3>
+  <dl>
+    {{#each senses}}<dt>{{label}}</dt><dd>{{#each lines}}{{this}}{{#unless @last}} · {{/unless}}{{/each}}</dd>{{/each}}
+  </dl>
+</div>

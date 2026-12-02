@@ -1,0 +1,28 @@
+{
+  "_id": "twQviGUQxLuBQVOG",
+  "name": "Inspiration",
+  "type": "aspect",
+  "img": "icons/magic/light/explosion-star-glow-yellow.webp",
+  "folder": "C5K0T3Kn0IMHzKrJ",
+  "sort": 20000,
+  "system": {
+    "details": "<p>Se un compagno ha lavorato per soddisfare un drive (o ha ottenuto una pietra miliare), ottieni impatto aumentato sulle azioni o sui compiti dedicati a un progetto personale fino alla fine della scena successiva.</p>",
+    "collapsed": false,
+    "track": {
+      "value": 0,
+      "burn": 0,
+      "max": 3
+    },
+    "type": "Trait"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "inspiration"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!twQviGUQxLuBQVOG"
+}

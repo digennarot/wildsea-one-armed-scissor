@@ -1,0 +1,609 @@
+{
+  "_id": "Eayveb5V5Hb3VzmK",
+  "name": "The One-Armed Scissor",
+  "type": "ship",
+  "img": "icons/sundries/books/book-stack.webp",
+  "folder": "0mwp71zUPOCvhV8u",
+  "sort": 1500000,
+  "items": [
+    {
+      "_id": "yRDgZ9Gi11rw1Qz5",
+      "name": "Grande",
+      "type": "design",
+      "img": "icons/environment/settlement/ship.webp",
+      "sort": 100000,
+      "system": {
+        "details": "<p>Può ospitare 10-20 membri d'equipaggio con spazio in abbondanza, e molti di più se necessario, a seconda del design interno e dei moduli aggiuntivi. Le navi grandi sono usate soprattutto per pattugliare le rotte commerciali nelle aree più rispettose della legge, o per trasportare coloni e squadre di ricerca per conto delle grandi fazioni.</p>",
+        "collapsed": false,
+        "ratingMods": [
+          {
+            "rating": "armour",
+            "value": 1,
+            "id": "IS33y7l5FBvwfvVg"
+          },
+          {
+            "rating": "stealth",
+            "value": -1,
+            "id": "HQFOPQDjxNkLthxu"
+          }
+        ],
+        "stakes": 1,
+        "type": "size",
+        "track": {
+          "max": ""
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea.ship_aspects.Item.peOTZf90q3NPjqqs"
+      },
+      "_key": "!actors.items!Eayveb5V5Hb3VzmK.yRDgZ9Gi11rw1Qz5"
+    },
+    {
+      "_id": "A5fkrSBj1Mi7iGbH",
+      "name": "Aggraziato",
+      "type": "design",
+      "img": "icons/commodities/tech/frame-steel.webp",
+      "sort": 200000,
+      "system": {
+        "details": "<p>La quiete è rara nel Selvapelago, ma un profilo aggraziato fa sì che, per quanto rumorosi possano essere il mordente e il motore, resterai sempre basso sulle onde.</p>",
+        "collapsed": false,
+        "ratingMods": [
+          {
+            "rating": "stealth",
+            "value": 1,
+            "id": "8pktzZf8hvDwPBmJ"
+          }
+        ],
+        "stakes": 1,
+        "type": "frame",
+        "track": {
+          "max": ""
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea.ship_aspects.Item.NWYhBmAU1ggs2300"
+      },
+      "_key": "!actors.items!Eayveb5V5Hb3VzmK.A5fkrSBj1Mi7iGbH"
+    },
+    {
+      "_id": "qBCmWH0lUAzsgANq",
+      "name": "Ferrovena",
+      "type": "design",
+      "img": "icons/tools/fasteners/screw-flat-steel-brown.webp",
+      "sort": 300000,
+      "system": {
+        "details": "<p>Placcatura metallica proveniente da navi dismesse, rimodellata per il tuo profilo. Durevole e resistente alla ruggine.</p>",
+        "collapsed": false,
+        "ratingMods": [
+          {
+            "rating": "armour",
+            "value": 1,
+            "id": "cqY1iThMHCFH7dJq"
+          }
+        ],
+        "stakes": 1,
+        "type": "hull",
+        "track": {
+          "max": ""
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea.ship_aspects.Item.HOH0GiDJyoqclO2d"
+      },
+      "_key": "!actors.items!Eayveb5V5Hb3VzmK.qBCmWH0lUAzsgANq"
+    },
+    {
+      "_id": "TsVkSO75PIaDVMXB",
+      "name": "Duraquercia",
+      "type": "design",
+      "img": "icons/commodities/wood/log-cut-hickory-brown.webp",
+      "sort": 400000,
+      "system": {
+        "details": "<p>Assi di legno ricavate dagli alberi più affidabili del Selvapelago. Robuste e flessibili.</p>",
+        "collapsed": false,
+        "ratingMods": [
+          {
+            "rating": "tilt",
+            "value": 1,
+            "id": "zmTQOy4avnKVRPCm"
+          }
+        ],
+        "stakes": 1,
+        "type": "hull",
+        "track": {
+          "max": ""
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea.ship_aspects.Item.cogbEAUzW0T33j2D"
+      },
+      "_key": "!actors.items!Eayveb5V5Hb3VzmK.TsVkSO75PIaDVMXB"
+    },
+    {
+      "_id": "2J6SJhB2E2VfRlq7",
+      "name": "Crotalo",
+      "type": "fitting",
+      "img": "icons/creatures/reptiles/serpent-horned-green.webp",
+      "sort": 500000,
+      "system": {
+        "details": "<p></p><p><em>Valori dell'outrider (non sommati alla nave): armour 2, seals 3, speed 1, saws 2, stealth 1, tilt 3.</em></p>",
+        "collapsed": false,
+        "ratingMods": [],
+        "stakes": 2,
+        "type": "Telaio da Battistrada",
+        "damaged": false,
+        "track": {
+          "max": ""
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea.ship_aspects.Item.MspLzX0leVBH5E6n"
+      },
+      "_key": "!actors.items!Eayveb5V5Hb3VzmK.2J6SJhB2E2VfRlq7"
+    },
+    {
+      "_id": "E6y75kqgGCRzWEKq",
+      "name": "Pianale",
+      "type": "fitting",
+      "img": "icons/tools/nautical/anchor-blue.webp",
+      "sort": 600000,
+      "system": {
+        "details": "<p>Ti permette di trasportare un piccolo numero di membri dell'equipaggio o di carichi.</p>",
+        "collapsed": false,
+        "ratingMods": [],
+        "stakes": 1,
+        "type": "Moduli da Battistrada",
+        "damaged": false,
+        "track": {
+          "max": ""
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea.ship_aspects.Item.gNmm6aq4GGegrNPt"
+      },
+      "_key": "!actors.items!Eayveb5V5Hb3VzmK.E6y75kqgGCRzWEKq"
+    },
+    {
+      "_id": "BwH4A05AaCRX0ob4",
+      "name": "Mandibolare",
+      "type": "design",
+      "img": "icons/commodities/bones/tooth-molar-white.webp",
+      "sort": 700000,
+      "system": {
+        "details": "<p>Un sistema di motoseghe montato sotto lo scafo che si estende dalla parte anteriore della nave, masticando e tirando in avanti.</p><p>Infligge danni RAV Laceranti a impatto totale.</p>",
+        "collapsed": false,
+        "ratingMods": [
+          {
+            "rating": "speed",
+            "value": 1,
+            "id": "Xog4qGczs417NSUV"
+          },
+          {
+            "rating": "saws",
+            "value": 1,
+            "id": "WeZJ1Hj3dRWgcdXB"
+          }
+        ],
+        "stakes": 2,
+        "type": "bite",
+        "track": {
+          "max": ""
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea.ship_aspects.Item.G7UsUZ10meoExdPk"
+      },
+      "_key": "!actors.items!Eayveb5V5Hb3VzmK.BwH4A05AaCRX0ob4"
+    },
+    {
+      "_id": "cvYQgu90GO1SXB7A",
+      "name": "A Rampini",
+      "type": "design",
+      "img": "icons/tools/fishing/hook-barbed-steel-white.webp",
+      "sort": 800000,
+      "system": {
+        "details": "<p>Rampini montati a prua che vengono lanciati per agganciarsi ai rami e poi riavvolti con fatica, per un avanzamento lento e inesorabile.</p><p>Una nave che si muove solo con un mordente a rampini non può andare Avanti Tutta durante un viaggio.\n\nInfligge danni AD Perforanti a impatto totale.</p>",
+        "collapsed": false,
+        "ratingMods": [
+          {
+            "rating": "speed",
+            "value": -1,
+            "id": "0fOeNbDgQbGSB1Qx"
+          },
+          {
+            "rating": "tilt",
+            "value": 2,
+            "id": "ZlY2QFNd7SWQqQEo"
+          }
+        ],
+        "stakes": 1,
+        "type": "bite",
+        "track": {
+          "max": ""
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea.ship_aspects.Item.U2LUfD5yF2OHPJU5"
+      },
+      "_key": "!actors.items!Eayveb5V5Hb3VzmK.cvYQgu90GO1SXB7A"
+    },
+    {
+      "_id": "iPZFNv7Mz9FVs6Z0",
+      "name": "Compressore Chimico",
+      "type": "design",
+      "img": "icons/commodities/tech/furnace-modern.webp",
+      "sort": 900000,
+      "system": {
+        "details": "<p>Il motore più comune delle onde fruscianti, affidabilmente inaffidabile ma estremamente facile da alimentare.</p><p>Alimentato con frutta schiacciata e gusci di insetti.</p>",
+        "collapsed": false,
+        "ratingMods": [
+          {
+            "rating": "speed",
+            "value": 1,
+            "id": "0WNIdPHChmQ79Z3h"
+          }
+        ],
+        "stakes": 1,
+        "type": "engine",
+        "track": {
+          "max": ""
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea.ship_aspects.Item.NigZhvVjZ27OvX3X"
+      },
+      "_key": "!actors.items!Eayveb5V5Hb3VzmK.iPZFNv7Mz9FVs6Z0"
+    },
+    {
+      "_id": "VxZ5IvwdKfxrdCka",
+      "name": "Sistema d'Ancoraggio",
+      "type": "fitting",
+      "img": "icons/tools/nautical/anchor-chain-white.webp",
+      "sort": 1000000,
+      "system": {
+        "details": "<p>Tratti di catena con pesanti ganci ricurvi, usati per ancorare le navi ai rami del Selvapelago. Quasi tutte le navi ne sono dotate di serie.</p>",
+        "collapsed": false,
+        "ratingMods": [],
+        "stakes": 0,
+        "type": "Moduli Generici",
+        "damaged": false,
+        "track": {
+          "max": ""
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea.ship_aspects.Item.sFUdfmBexHNNNJvw"
+      },
+      "_key": "!actors.items!Eayveb5V5Hb3VzmK.VxZ5IvwdKfxrdCka"
+    },
+    {
+      "_id": "EtPHNjxkTLpHS994",
+      "name": "Lanterne a Lucciola",
+      "type": "fitting",
+      "img": "icons/sundries/lights/torch-brown.webp",
+      "sort": 1100000,
+      "system": {
+        "details": "<p>Una rete di lanterne i cui luminosi abitanti si svegliano o si addormentano con un colpetto sul vetro, pronte a illuminare qualsiasi parte della nave.</p>",
+        "collapsed": false,
+        "ratingMods": [],
+        "stakes": 1,
+        "type": "Moduli Generici",
+        "damaged": false,
+        "track": {
+          "max": ""
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea.ship_aspects.Item.nvBwGxy6rh8NplbP"
+      },
+      "_key": "!actors.items!Eayveb5V5Hb3VzmK.EtPHNjxkTLpHS994"
+    },
+    {
+      "_id": "8OhzH1dqGM4xB82g",
+      "name": "Carroponte",
+      "type": "fitting",
+      "img": "icons/commodities/tech/lever.webp",
+      "sort": 1200000,
+      "system": {
+        "details": "<p>Una robusta gru per caricare e scaricare le merci, capace di sollevare oggetti estremamente pesanti senza sbilanciare la nave.</p>",
+        "collapsed": false,
+        "ratingMods": [],
+        "stakes": 1,
+        "type": "Moduli Generici",
+        "damaged": false,
+        "track": {
+          "max": ""
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea.ship_aspects.Item.iLgMGdb2s95t00It"
+      },
+      "_key": "!actors.items!Eayveb5V5Hb3VzmK.8OhzH1dqGM4xB82g"
+    },
+    {
+      "_id": "U6xh7EB5EWfWQf5T",
+      "name": "Cambusa",
+      "type": "fitting",
+      "img": "icons/environment/settlement/tavern-tan.webp",
+      "sort": 1300000,
+      "system": {
+        "details": "<p>Uno spazio per riunirsi, cucinare e mangiare, pieno di padelle e pentolame, di solito con un fornello chimico.</p>",
+        "collapsed": false,
+        "ratingMods": [],
+        "stakes": 1,
+        "type": "Cabine Comuni",
+        "damaged": false,
+        "track": {
+          "max": ""
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea.ship_aspects.Item.jSHd0qFVn47cPYeQ"
+      },
+      "_key": "!actors.items!Eayveb5V5Hb3VzmK.U6xh7EB5EWfWQf5T"
+    },
+    {
+      "_id": "1KlqHOTs2TS957go",
+      "name": "Estensione della Stiva",
+      "type": "fitting",
+      "img": "icons/environment/settlement/house-construction.webp",
+      "sort": 1400000,
+      "system": {
+        "details": "<p>Uno spazio più ampio con reti da carico, rastrelliere a muro e sezioni rinforzate per gli oggetti più pericolosi.</p>",
+        "collapsed": false,
+        "ratingMods": [],
+        "stakes": 1,
+        "type": "Cabine Comuni",
+        "damaged": false,
+        "track": {
+          "max": ""
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea.ship_aspects.Item.3NpN6Zz6u0wpm4OJ"
+      },
+      "_key": "!actors.items!Eayveb5V5Hb3VzmK.1KlqHOTs2TS957go"
+    },
+    {
+      "_id": "cdLsi4d3YunM1sFp",
+      "name": "Chioma-Boccaporti",
+      "type": "fitting",
+      "img": "icons/tools/nautical/steering-wheel.webp",
+      "sort": 1500000,
+      "system": {
+        "details": "<p>Una serie di portelloni integrati nello scafo che si aprono direttamente sulle onde dall'interno della nave, permettendo ai battistrada di partire e attraccare da soli o di essere \"raccolti\" dalla nave madre mentre si muove.</p>",
+        "collapsed": false,
+        "ratingMods": [],
+        "stakes": 1,
+        "type": "Sganciare e Rimorchiare",
+        "damaged": false,
+        "track": {
+          "max": ""
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea.ship_aspects.Item.j6pglbeMA3nhkXQD"
+      },
+      "_key": "!actors.items!Eayveb5V5Hb3VzmK.cdLsi4d3YunM1sFp"
+    },
+    {
+      "_id": "ZUDJUVGULon6Hkew",
+      "name": "Sala Ottiche",
+      "type": "fitting",
+      "img": "icons/tools/scribal/magnifying-glass.webp",
+      "sort": 1600000,
+      "system": {
+        "details": "<p>Una stanza di telescopi e ingranditori ottici che offre un'ampia visuale, una buona alternativa interna alla piattaforma di osservazione.</p>",
+        "collapsed": false,
+        "ratingMods": [],
+        "stakes": 1,
+        "type": "Cabine Comuni",
+        "damaged": false,
+        "track": {
+          "max": ""
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea.ship_aspects.Item.0Ejr9snJGXS6GHp8"
+      },
+      "_key": "!actors.items!Eayveb5V5Hb3VzmK.ZUDJUVGULon6Hkew"
+    },
+    {
+      "_id": "VyFEmHsJUFWBxSI5",
+      "name": "Archivio Nautico",
+      "type": "fitting",
+      "img": "icons/environment/settlement/house-two-stories-small.webp",
+      "sort": 1700000,
+      "system": {
+        "details": "<p>Una stanza dedicata alla conservazione e all'uso di mappe, carte nautiche e strumenti di navigazione.</p>",
+        "collapsed": false,
+        "ratingMods": [],
+        "stakes": 1,
+        "type": "Cabine Comuni",
+        "damaged": false,
+        "track": {
+          "max": ""
+        }
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.wildsea.ship_aspects.Item.YkPqyT51WW12dZyM"
+      },
+      "_key": "!actors.items!Eayveb5V5Hb3VzmK.VyFEmHsJUFWBxSI5"
+    }
+  ],
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "one-armed-scissor",
+      "notes": "<p>La nave-biblioteca scomparsa. Chiamata dai più semplicemente “la Scissor”, è un monumento alla letteratura un tempo perduta.</p><p><strong>Valori dell'outrider (Sidewinder con Flatbed):</strong> Armour 2, Seals 3, Speed 1, Saws 2, Stealth 1, Tilt 3. L'alloggiamento degli outrider nella stiva è vuoto: gli outrider sono spariti.</p><p><strong>Attacchi:</strong> Longjaw (Serrated CQ massiccio) · Grappling Array (Spike LR massiccio).</p><p>Il motore chimico ha bisogno di qualche riparazione, ma con un po' di cura può ancora far andare la nave: l'equipaggio potrebbe perfino reclamarla.</p>"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "armaments": [],
+    "outriders": [],
+    "reputations": [],
+    "rooms": [],
+    "cargoPassengers": [
+      {
+        "id": "FQqEusMOZnH73YGx",
+        "text": "Pile di libri antichi"
+      },
+      {
+        "id": "JzapmXveUpSUFUWJ",
+        "text": "Carte di luoghi lontani"
+      },
+      {
+        "id": "wj0FFvIhRCEHq8RM",
+        "text": "(Forse) Indicazioni per la Hanging Manor"
+      }
+    ],
+    "conditions": [
+      {
+        "id": "2OoyJn0SsWw7Wbfp",
+        "text": "Motore chimico da riparare"
+      },
+      {
+        "id": "6XnHh2KbCu8klUad",
+        "text": "Wild-Bay Doors lasciate aperte da settimane"
+      }
+    ],
+    "ratings": {
+      "armour": {
+        "value": 0,
+        "burn": 0,
+        "max": 1
+      },
+      "saws": {
+        "value": 0,
+        "burn": 0,
+        "max": 1
+      },
+      "seals": {
+        "value": 0,
+        "burn": 0,
+        "max": 1
+      },
+      "speed": {
+        "value": 0,
+        "burn": 0,
+        "max": 1
+      },
+      "stealth": {
+        "value": 0,
+        "burn": 0,
+        "max": 1
+      },
+      "tilt": {
+        "value": 0,
+        "burn": 0,
+        "max": 1
+      },
+      "depth": {
+        "value": 0,
+        "burn": 0,
+        "max": 1
+      }
+    },
+    "stakes": {
+      "value": 18,
+      "max": 18
+    }
+  },
+  "prototypeToken": {
+    "name": "The One-Armed Scissor",
+    "actorLink": true,
+    "disposition": 1,
+    "texture": {
+      "src": "icons/sundries/books/book-stack.webp"
+    }
+  },
+  "_key": "!actors!Eayveb5V5Hb3VzmK"
+}

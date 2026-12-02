@@ -1,0 +1,47 @@
+<section class="tab {{tab.cssClass}}" data-group="primary" data-tab="encounters">
+  {{#each hazards}}
+  <article class="oas-hazard" data-hazard="{{uuid}}">
+    <header>
+      <img src="{{img}}" alt="" width="40" height="40">
+      <div>
+        <a data-action="openDocument" data-uuid="{{uuid}}"><strong>{{name}}</strong></a>
+        <p class="hint">{{traits}}</p>
+      </div>
+      <div class="oas-row-actions">
+        <button type="button" data-action="presence" data-tooltip="OAS.Board.presenceHint"><i class="fa-solid fa-eye"></i></button>
+        <button type="button" data-action="loot" data-tooltip="OAS.Board.lootHint"><i class="fa-solid fa-sack"></i></button>
+      </div>
+    </header>
+    {{#if quirks.length}}
+    <fieldset class="oas-quirks">
+      <legend>{{localize "OAS.Board.quirks"}}</legend>
+      {{#each quirks}}
+      <label><input type="checkbox" name="quirk" value="{{id}}"> {{name}}</label>
+      {{/each}}
+    </fieldset>
+    {{/if}}
+    <ul class="oas-list">
+      {{#each encounters}}
+      <li class="oas-row">
+        <div class="oas-row-body">
+          <strong>{{label}}</strong> <span class="oas-chip {{#if hard}}hard{{/if}}">{{difficulty}}</span>
+          <p class="hint">{{summary}}</p>
+          <p class="oas-tracks"><i class="fa-solid fa-bars-progress"></i> {{tracks}}</p>
+        </div>
+        <div class="oas-row-actions">
+          <button type="button" data-action="compose" data-encounter="{{id}}"><i class="fa-solid fa-puzzle-piece"></i> {{localize "OAS.Board.compose"}}</button>
+        </div>
+      </li>
+      {{/each}}
+      <li class="oas-row">
+        <div class="oas-row-body hint">{{localize "OAS.Board.composeFree"}}</div>
+        <div class="oas-row-actions">
+          <button type="button" data-action="compose" data-encounter=""><i class="fa-solid fa-puzzle-piece"></i> {{localize "OAS.Board.compose"}}</button>
+        </div>
+      </li>
+    </ul>
+  </article>
+  {{else}}
+  <p class="hint">{{localize "OAS.Board.empty"}}</p>
+  {{/each}}
+</section>

@@ -1,0 +1,61 @@
+{
+  "OAS": {
+    "Firefly": "The Firefly",
+    "Difficulty": { "easier": "Easier", "hard": "Hard" },
+    "Sense": { "sight": "Sight", "sound": "Sound", "smell": "Smell", "taste": "Taste", "touch": "Touch" },
+    "Resource": { "salvage": "Salvage", "specimen": "Specimens", "whisper": "Whispers", "chart": "Charts", "cargo": "Cargo" },
+    "Watch": { "peace": "Watch: Peace", "order": "Watch: Order", "nature": "Watch: Nature" },
+    "Manor": { "area": "Area", "feature": "Feature", "challenge": "Challenge or point of interest" },
+    "Board": {
+      "title": "Firefly Board",
+      "open": "Open the Board",
+      "hint": "Firefly tools: journeys, composable encounters and the Hanging Manor room generator.",
+      "keybinding": "Toggle the Firefly Board",
+      "intro": "Compose encounters and tracks for The One-Armed Scissor. Tracks appear in the Wildsea track panel.",
+      "refresh": "Reload data from the compendiums",
+      "tabs": { "journey": "Journey", "encounters": "Encounters", "manor": "Hanging Manor" },
+      "journeys": "Journey tracks",
+      "startJourney": "Start",
+      "luckRoll": "Luck roll",
+      "watch": "Watch results",
+      "quirks": "Quirks",
+      "compose": "Compose",
+      "composeFree": "Compose the hazard with the ticked quirks only, without tracks.",
+      "presenceHint": "Post the hazard's presence to chat (without naming it)",
+      "lootHint": "Post the harvestable resources to chat",
+      "roomGenerator": "Room generator (3d6)",
+      "roomHint": "Read the three dice in order: area, feature, challenge. Use A or B to replace a result that does not fit.",
+      "generateRoom": "Generate room",
+      "manorTracks": "Manor tracks",
+      "addTrack": "Add",
+      "openManor": "Open the Hanging Manor journal",
+      "empty": "No data found: check that the module compendiums are available."
+    },
+    "Chat": {
+      "presence": "Something is near…",
+      "loot": "Harvestable resources",
+      "room": "A room of the Hanging Manor"
+    },
+    "Import": {
+      "title": "The One-Armed Scissor",
+      "content": "Import <em>The One-Armed Scissor</em> adventure into this world (journals, hazards, NPCs, ships, resources, tables and macros)?",
+      "import": "Import",
+      "later": "Later",
+      "never": "Don't ask again"
+    },
+    "Settings": {
+      "importPrompt": {
+        "name": "Offer to import the adventure",
+        "hint": "On startup, ask the GM whether to import the adventure (once per module version)."
+      }
+    },
+    "Info": { "trackAdded": "Track added: {label} ({max} boxes)." },
+    "Warn": {
+      "gmOnly": "Only the Firefly (GM) can do that.",
+      "noTrackPanel": "The Wildsea system track panel is not available.",
+      "notFound": "Document not found: {uuid}",
+      "noAdventure": "Adventure compendium not found.",
+      "wrongSystem": "The One-Armed Scissor requires The Wildsea system."
+    }
+  }
+}

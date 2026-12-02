@@ -1,0 +1,24 @@
+{
+  "_id": "wBwFSR5n6JrnEtks",
+  "name": "Branch Observations",
+  "type": "resource",
+  "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+  "folder": "GWdMfd9hzs82W1Dm",
+  "sort": 29000,
+  "system": {
+    "details": "<p>Carta nautica: si consuma per scoprire un luogo, una rotta o un segreto delle onde circostanti.</p><p><em>Trovato: il ponte principale della One-Armed Scissor.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "chart"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:branch-observations"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!wBwFSR5n6JrnEtks"
+}

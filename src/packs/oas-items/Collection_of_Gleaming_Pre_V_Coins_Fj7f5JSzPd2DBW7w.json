@@ -1,0 +1,24 @@
+{
+  "_id": "Fj7f5JSzPd2DBW7w",
+  "name": "Collection of Gleaming Pre-V Coins",
+  "type": "resource",
+  "img": "icons/tools/hand/wrench-steel-grey.webp",
+  "folder": "5x0MNq4ZBCJpIGqG",
+  "sort": 107000,
+  "system": {
+    "details": "<p>Materiali di recupero: servono per riparare attrezzatura, creare attrezzatura temporanea o come arma improvvisata.</p><p><em>Trovato: le Fyzean Pitchers.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "salvage"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:gleaming-pre-v-coins"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!Fj7f5JSzPd2DBW7w"
+}

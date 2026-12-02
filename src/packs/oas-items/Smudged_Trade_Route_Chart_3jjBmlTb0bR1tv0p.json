@@ -1,0 +1,24 @@
+{
+  "_id": "3jjBmlTb0bR1tv0p",
+  "name": "Smudged Trade-Route Chart",
+  "type": "resource",
+  "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+  "folder": "sFlnuYNzNFlwNAU8",
+  "sort": 85000,
+  "system": {
+    "details": "<p>Una carta delle rotte commerciali, aggiornata dopo il terremoto di radici.</p><p><em>Trovato: i Jackalbone Marauders.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "chart"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:smudged-trade-route-chart"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!3jjBmlTb0bR1tv0p"
+}

@@ -1,0 +1,188 @@
+{
+  "_id": "TIwiRPgXeeqVz5II",
+  "name": "Three Masks",
+  "navName": "Three Masks",
+  "navigation": true,
+  "navOrder": 0,
+  "thumb": "modules/wildsea-one-armed-scissor/assets/scenes/three-masks-thumb.webp",
+  "width": 2400,
+  "height": 1600,
+  "padding": 0,
+  "grid": {
+    "type": 0,
+    "size": 100
+  },
+  "tokenVision": false,
+  "background": {
+    "src": "modules/wildsea-one-armed-scissor/assets/scenes/three-masks.webp",
+    "fit": "fill"
+  },
+  "backgroundColor": "#1a201c",
+  "levels": [
+    {
+      "_id": "YONYsMyW0BaOrMwZ",
+      "name": "Three Masks",
+      "sort": 0,
+      "elevation": {
+        "bottom": 0
+      },
+      "background": {
+        "src": "modules/wildsea-one-armed-scissor/assets/scenes/three-masks.webp",
+        "color": "#1a201c"
+      },
+      "textures": {
+        "fit": "fill"
+      },
+      "flags": {},
+      "_key": "!scenes.levels!TIwiRPgXeeqVz5II.YONYsMyW0BaOrMwZ"
+    }
+  ],
+  "initialLevel": "YONYsMyW0BaOrMwZ",
+  "notes": [
+    {
+      "_id": "Tv1bFgFTphXoikR0",
+      "entryId": "0I9fHoCUZCZ9015U",
+      "pageId": "32743Iqk8z5ndEVu",
+      "x": 288,
+      "y": 192,
+      "elevation": 0,
+      "sort": 0,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "tint": "#f4ecd6"
+      },
+      "iconSize": 64,
+      "text": "Arrivo a Three Masks",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#f4ecd6",
+      "global": true,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.notes!TIwiRPgXeeqVz5II.Tv1bFgFTphXoikR0"
+    },
+    {
+      "_id": "PqvVbZGhRwn89KI4",
+      "entryId": "0I9fHoCUZCZ9015U",
+      "pageId": "bh9NoHoQ6cQpZC2f",
+      "x": 720,
+      "y": 160,
+      "elevation": 0,
+      "sort": 1,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "tint": "#f4ecd6"
+      },
+      "iconSize": 64,
+      "text": "Polaski's",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#f4ecd6",
+      "global": true,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.notes!TIwiRPgXeeqVz5II.PqvVbZGhRwn89KI4"
+    },
+    {
+      "_id": "D75cXSFi9MMIFj13",
+      "entryId": "0I9fHoCUZCZ9015U",
+      "pageId": "KGZ1nCDceRJpS8vv",
+      "x": 1680,
+      "y": 160,
+      "elevation": 0,
+      "sort": 2,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "tint": "#f4ecd6"
+      },
+      "iconSize": 64,
+      "text": "The Shattered Socket",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#f4ecd6",
+      "global": true,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.notes!TIwiRPgXeeqVz5II.D75cXSFi9MMIFj13"
+    },
+    {
+      "_id": "Xg74T8goGRY1q3BU",
+      "entryId": "0I9fHoCUZCZ9015U",
+      "pageId": "emB7YmpO8bpfpwCF",
+      "x": 2112,
+      "y": 192,
+      "elevation": 0,
+      "sort": 3,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "tint": "#f4ecd6"
+      },
+      "iconSize": 64,
+      "text": "Overlook House",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#f4ecd6",
+      "global": true,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.notes!TIwiRPgXeeqVz5II.Xg74T8goGRY1q3BU"
+    },
+    {
+      "_id": "xCB90GgQkIYLlu0e",
+      "entryId": "0I9fHoCUZCZ9015U",
+      "pageId": "jqIJtphQMeM6Kjof",
+      "x": 288,
+      "y": 880,
+      "elevation": 0,
+      "sort": 4,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "tint": "#f4ecd6"
+      },
+      "iconSize": 64,
+      "text": "Abitanti notevoli",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#f4ecd6",
+      "global": true,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.notes!TIwiRPgXeeqVz5II.xCB90GgQkIYLlu0e"
+    },
+    {
+      "_id": "HoeEUIND4hKf6PEU",
+      "entryId": "0I9fHoCUZCZ9015U",
+      "pageId": "8yFbYdWrBkJdtBr5",
+      "x": 2112,
+      "y": 880,
+      "elevation": 0,
+      "sort": 5,
+      "texture": {
+        "src": "icons/svg/book.svg",
+        "tint": "#f4ecd6"
+      },
+      "iconSize": 64,
+      "text": "Istantanee e fili narrativi",
+      "fontSize": 28,
+      "textAnchor": 1,
+      "textColor": "#f4ecd6",
+      "global": true,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.notes!TIwiRPgXeeqVz5II.HoeEUIND4hKf6PEU"
+    }
+  ],
+  "journal": "0I9fHoCUZCZ9015U",
+  "journalEntryPage": "32743Iqk8z5ndEVu",
+  "folder": "XhR7uOz3gIaIS5oW",
+  "sort": 100000,
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "three-masks"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!scenes!TIwiRPgXeeqVz5II"
+}

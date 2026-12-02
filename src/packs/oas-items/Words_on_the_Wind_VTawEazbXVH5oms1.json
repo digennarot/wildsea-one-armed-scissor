@@ -1,0 +1,24 @@
+{
+  "_id": "VTawEazbXVH5oms1",
+  "name": "Words on the Wind",
+  "type": "resource",
+  "img": "icons/magic/perception/eye-slit-red-orange.webp",
+  "folder": "MLpWiWDlR1NO2Bk7",
+  "sort": 24000,
+  "system": {
+    "details": "<p>Sussurro: un frammento di conoscenza o di voce. Si consuma per ottenere un aiuto o un'ispirazione legata al suo tema.</p><p><em>Trovato: le onde attorno a Three Masks.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "whisper"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:words-on-the-wind"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!VTawEazbXVH5oms1"
+}

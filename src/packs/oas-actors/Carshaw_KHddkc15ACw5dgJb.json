@@ -1,0 +1,57 @@
+{
+  "_id": "KHddkc15ACw5dgJb",
+  "name": "Carshaw",
+  "type": "npc",
+  "img": "icons/environment/people/archer.webp",
+  "folder": "jsy537D44qBD9Via",
+  "sort": 900000,
+  "system": {
+    "kind": "",
+    "bloodline": "Tzelicrae",
+    "profession": "Guardia della fattoria di funghi",
+    "faction": "Three Masks",
+    "appearance": "Pelle fatta di tela e iuta, una zona della testa bulbosa che di tanto in tanto si contorce e si muove",
+    "manner": "Disperato e preoccupato",
+    "voice": "",
+    "personality": "Disposto a fare di tutto se l'equipaggio è disposto ad aiutare",
+    "description": "<div class=\"oas-box\"><p><strong>Essenziale:</strong> Lui, tzelicrae, presidia una piattaforma lanciadardi nella fattoria di funghi sotto Three Masks</p><p><strong>Specialità:</strong> Ha un familiare a bordo della One-Armed Scissor e ha già visitato la nave, sa un sacco di cose sui funghi, se la cava con un'arma di coperta</p></div><p>Le guardie della fattoria di funghi siedono ciascuna su una piattaforma appesa alla lingua di terra, appena sopra la fattoria. Carshaw chiamerà l'equipaggio al suo arrivo, per capire se si tratta di amici o nemici, ma lascerà la sua piattaforma per parlare con loro se intuisce che potrebbero aiutarlo a ritrovare la nave.</p><p>La sorella di Carshaw, @UUID[Compendium.wildsea-one-armed-scissor.oas-actors.Actor.Hc8MHxLlBEZc55oW]{Techevez}, un'altra mente-alveare tzelicrae con cui un tempo condivideva una pelle, è un'ingegnera della One-Armed Scissor: farebbe praticamente qualsiasi cosa per assicurarsi che sia al sicuro. Se l'equipaggio cerca di partire senza aiutare, Carshaw si sarà imbarcato di nascosto sulla loro nave.</p>"
+  },
+  "items": [
+    {
+      "_id": "kvopuPA2o4HcJWvQ",
+      "name": "Salvare la sorella",
+      "type": "attribute",
+      "img": "icons/svg/target.svg",
+      "sort": 100000,
+      "system": {
+        "details": "<p>Techevez è a bordo della Scissor: Carshaw farebbe praticamente qualsiasi cosa per assicurarsi che sia al sicuro.</p>",
+        "collapsed": false,
+        "type": "drive"
+      },
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!KHddkc15ACw5dgJb.kvopuPA2o4HcJWvQ"
+    }
+  ],
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "carshaw"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Carshaw",
+    "actorLink": true,
+    "disposition": 0,
+    "texture": {
+      "src": "icons/environment/people/archer.webp"
+    }
+  },
+  "_key": "!actors!KHddkc15ACw5dgJb"
+}

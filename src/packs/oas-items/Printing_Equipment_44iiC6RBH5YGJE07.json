@@ -1,0 +1,24 @@
+{
+  "_id": "44iiC6RBH5YGJE07",
+  "name": "Printing Equipment",
+  "type": "resource",
+  "img": "icons/tools/hand/wrench-steel-grey.webp",
+  "folder": "qjvEMl4D2bsw7UT9",
+  "sort": 13000,
+  "system": {
+    "details": "<p>Materiali di recupero: servono per riparare attrezzatura, creare attrezzatura temporanea o come arma improvvisata.</p><p><em>Trovato: Overlook House, Three Masks.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "salvage"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:printing-equipment"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!44iiC6RBH5YGJE07"
+}

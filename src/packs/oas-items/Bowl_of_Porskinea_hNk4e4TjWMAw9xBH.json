@@ -1,0 +1,24 @@
+{
+  "_id": "hNk4e4TjWMAw9xBH",
+  "name": "Bowl of Porskinea",
+  "type": "resource",
+  "img": "icons/consumables/plants/herb-tied-bundle-dried-yellow.webp",
+  "folder": "vptvMd46iZPnG2wr",
+  "sort": 103000,
+  "system": {
+    "details": "<p>Prelibatezza locale a base di maiale, marinata negli acidi delle pitcher.</p><p><em>Trovato: Such Great Heights, Port Fyzeo.</em></p>",
+    "collapsed": false,
+    "tags": "",
+    "type": "specimen"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:bowl-of-porskinea"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!hNk4e4TjWMAw9xBH"
+}

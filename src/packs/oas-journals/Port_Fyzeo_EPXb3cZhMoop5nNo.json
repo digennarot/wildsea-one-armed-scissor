@@ -1,0 +1,225 @@
+{
+  "_id": "EPXb3cZhMoop5nNo",
+  "name": "Port Fyzeo",
+  "folder": "xw4XK68gnW59y9Al",
+  "sort": 800000,
+  "pages": [
+    {
+      "_id": "yKK3kZzVGjWKi6e7",
+      "name": "Port Fyzeo",
+      "type": "image",
+      "sort": 100000,
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "src": "modules/wildsea-one-armed-scissor/assets/scenes/fyzeo.webp",
+      "image": {
+        "caption": "Port Fyzeo, il porto-pallone dei mercanti di libri"
+      },
+      "flags": {
+        "wildsea-one-armed-scissor": {
+          "key": "fyzeo-art"
+        }
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!EPXb3cZhMoop5nNo.yKK3kZzVGjWKi6e7"
+    },
+    {
+      "_id": "M1CoWIvWbk0JOHGC",
+      "name": "Il porto",
+      "type": "text",
+      "sort": 200000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><i class=\"fa-solid fa-map\"></i> <strong>Scena:</strong> @UUID[Compendium.wildsea-one-armed-scissor.oas-scenes.Scene.svc2OoirVH9coCJJ]{Port Fyzeo}</p><p>'Porto' è una parola interessante, sulle onde. Un porto può essere un pontile attaccato a un'isola in cima a una montagna, una serie di piattaforme costruite nelle fauci spalancate del teschio di un leviatano, o un gruppo di barche legate insieme e ancorate alle cime degli alberi circostanti, per non muoversi mai più. Ma anche tra tanti porti diversi, Fyzeo spicca per la sua singolarità.</p><p>Port Fyzeo è un enorme pallone sospeso a un tiro di sasso sopra il thrash, una massa di tela rinforzata e lamiera ondulata alimentata da un motore chimico gemente che rifornisce continuamente l'intera struttura di gas più leggero dell'aria. Basta appena a tenerla a galla, non solo per le dimensioni del pallone ma per l'insediamento costruito attorno: una serie di strade curve di rottami metallici che salgono a spirale sui fianchi di tela, con gru da attracco protese come zampe di ragno per pescare dalle onde le navi che lo desiderano.</p><p>Ma nemmeno questo, per quanto insolito come sistemazione, è la cosa più strana del porto. Quella sarebbe il rumore.</p><p>Perché Fyzeo è un porto mercantile, e le limitazioni locali alla pubblicità sono, per usare un eufemismo, blande. Bancarellari e intraprendenti commercianti allestiscono dispositivi di amplificazione personali, alcuni tecnologici e altri arconautici, per sparare a tutto volume descrizioni entusiaste di qualsiasi cosa cerchino di vendere. L'aria attorno al porto è inondata di voci, metalliche e rimbombanti, in ogni lingua comune sulle onde: parlano del commercio di carne, dell'affidabilità delle armi fabbricate in loco, degli affari loschi in cui senza dubbio si impegnano i concorrenti.</p><p>Ma soprattutto, parlano di libri.</p><h2>Descrivere Port Fyzeo</h2><p>Port Fyzeo dista solo una settimana circa di viaggio da Three Masks, ma nonostante la vicinanza e qualche notevole somiglianza nel modo in cui apprezzano la letteratura, i due luoghi non potrebbero essere più diversi.</p><ul>\n<li><strong>Vista:</strong> un pallone di dimensioni che non dovrebbero essere possibili, l'esterno ricoperto da uno strato di strade, case e botteghe con le vetrine d'ambra. Un groviglio di tubi e valvole alla base aperta del pallone, l'aria sopra il congegno scolorita e ribollente. Altoparlanti, mascelle di animali e tubi acustici raggruppati su pali a ogni angolo e incrocio. Mercanti in abiti eleganti, completi e pellicce tagliati in modo asimmetrico secondo un caratteristico stile locale.</li>\n<li><strong>Udito:</strong> un frastuono chiassoso di frecciate e lodi, vanterie e pubblicità. Il chiacchiericcio di abitanti e visitatori che curiosano e comprano. Il rumore degli stivali sulle strade di metallo.</li>\n<li><strong>Olfatto:</strong> un miscuglio di sostanze chimiche insolite che risale nel porto quando cambia il vento, sottoprodotto della lavorazione continua del motore.</li>\n<li><strong>Gusto:</strong> birre ricche e dal sapore di nocciola, prodotte con ingredienti locali issati dai rami sotto il porto. La porskinea, prelibatezza locale a base di maiale marinato negli acidi delle pitcher.</li>\n</ul>"
+      },
+      "flags": {
+        "wildsea-one-armed-scissor": {
+          "key": "port"
+        }
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!EPXb3cZhMoop5nNo.M1CoWIvWbk0JOHGC"
+    },
+    {
+      "_id": "kSCiNx9lgE0GwWiR",
+      "name": "La tassa chimica (Festa)",
+      "type": "text",
+      "sort": 300000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"oas-box\">\n<p><strong>Essenziale:</strong> Un rito settimanale: il commercio si ferma dal tramonto all'alba perché i mercanti locali contino gli incassi e paghino il dovuto</p>\n<p><strong>Risorse suggerite:</strong> [Ca] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.YlOdEbODSKfdVKe9]{Barrel of Takings}</p>\n<p><strong>Punti d'interesse:</strong> Musi lunghi e brontolii, bancarelle che offrono da bere gratis</p>\n</div><p>Nessuno ama la tassa chimica, ma anche il mercante più tirchio sa quanto sia importante. Dopo una settimana di buoni affari, tutti i venditori devono mettere da parte una parte degli incassi (di solito diversi barili di beni materiali) e consegnarla alla base del pallone attorno a cui è costruito l'insediamento. Il contenuto dei barili viene versato in tramogge aperte che portano al motore del porto, alimentando il volo del pallone per un'altra settimana.</p><p>Non è tutto male, però. Snodi e birrifici, esenti dalla tassa, hanno preso l'abitudine di offrire da bere gratis ai mercanti per tutta la durata della riscossione, un piccolo sollievo per chi rinuncia a grandi quantità di profitto. I visitatori non sono tenuti a contribuire, ma chi sceglie di farlo riceve le stesse bevute gratuite degli abitanti ed è generalmente considerato una brava persona.</p>"
+      },
+      "flags": {
+        "wildsea-one-armed-scissor": {
+          "key": "chemical-tax"
+        }
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!EPXb3cZhMoop5nNo.kSCiNx9lgE0GwWiR"
+    },
+    {
+      "_id": "iuHKyBJtPXIbufnA",
+      "name": "Quando l'equipaggio arriva",
+      "type": "text",
+      "sort": 400000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<ul>\n<li><strong>Metterli a proprio agio:</strong> Fyzeo è affollato, rumoroso e apparentemente sempre sul punto di precipitare tra le onde, ma gli abitanti sono allegri e c'è pochissima criminalità. Non c'è quasi nessuna minaccia dai mari circostanti, perché pochi pericoli riescono a colmare la distanza tra le cime degli alberi e l'area d'attracco sopraelevata.</li>\n<li><strong>Issare la loro nave</strong> su una delle gru d'attracco, un servizio gratuito che la tiene al sicuro mentre esplorano (gestito da @UUID[Compendium.wildsea-one-armed-scissor.oas-actors.Actor.Gy5RVy5DuagIVbA0]{Zendai Deeps}).</li>\n<li><strong>Bombardarli</strong> di pubblicità e opportunità, occasioni di scambiare vecchie risorse con merci interessanti.</li>\n<li><strong>Far notare</strong> che, pur con un'enorme varietà di merci in vendita, le bancarelle di letteratura sembrano avere i banditori più rumorosi e i clienti più vivaci: la vicinanza a Three Masks e alle onde circostanti ha dato a Fyzeo un fiorente commercio di letture.</li>\n<li><strong>Festeggiare il loro arrivo</strong> con doni e buone notizie da parte dei PNG, soprattutto se arrivano a bordo della One-Armed Scissor (una nave che molti abitanti del porto riconoscerebbero all'istante).</li>\n</ul>"
+      },
+      "flags": {
+        "wildsea-one-armed-scissor": {
+          "key": "arrival"
+        }
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!EPXb3cZhMoop5nNo.iuHKyBJtPXIbufnA"
+    },
+    {
+      "_id": "3tq2nQ88gKgnSBdj",
+      "name": "Abitanti notevoli",
+      "type": "text",
+      "sort": 500000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Fyzeo ospita molti residenti e un continuo via vai di wildsailor e mercanti, ma le due persone seguenti saranno le più utili all'equipaggio in visita.</p><ul>\n<li>@UUID[Compendium.wildsea-one-armed-scissor.oas-actors.Actor.Gy5RVy5DuagIVbA0]{Zendai Deeps} – Gruista. Giovane mothryn senz'ali, sempre con un libro in mano; sogna di salpare come char ed è una cuoca formidabile.</li>\n<li>@UUID[Compendium.wildsea-one-armed-scissor.oas-actors.Actor.tcgiXeStDvSc1Y8W]{Uageremit Small-Spine} – Cacciatore di libri al servizio di The Argument. Ektus tarchiato e altezzoso, pistolero poliglotta.</li>\n</ul>"
+      },
+      "flags": {
+        "wildsea-one-armed-scissor": {
+          "key": "locals"
+        }
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!EPXb3cZhMoop5nNo.3tq2nQ88gKgnSBdj"
+    },
+    {
+      "_id": "UCXgaU9stKuOgLBR",
+      "name": "The Argument (Cartoika e libreria)",
+      "type": "text",
+      "sort": 600000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"oas-box\">\n<p><strong>Essenziale:</strong> Il più grande deposito di letteratura e carte nautiche per miglia (se si dimentica opportunamente l'esistenza di Three Masks), con un modello d'affari che punta a procurarsi tomi pre-V e a scambiare esemplari di fresca letteratura post-verdant</p>\n<p><strong>Risorse suggerite:</strong> [Sa] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.SV6gWhyp48L6TpxM]{Fresh and Empty Tome}, [Sa] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.lPUAEctbQkUyHSss]{Processed Ink}, [Sp] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.GimpibQoUEIkdjbR]{Fresh Fireflies}, [Ch] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.3XQS5B3JHFcsJFZC]{Map of Pitcher Hotspots}, [Ch] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.fcqkFExFadtAwRK8]{Sealed Log of Marauder Activity}, [Ca] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.1ycwo2ZjifR8LixB]{Amateur Printing Press}</p>\n<p><strong>Punti d'interesse:</strong> Scaffali torreggianti, una sala di lettura ben fornita, un bar del caffè per i visitatori</p>\n</div><p>Un labirinto di scaffali e banconi che occupa quasi mezzo miglio del lato ovest del pallone: questa combinazione di cartoika tradizionale e avanzatissimo emporio letterario è molto frequentata da visitatori e abitanti. Si stima che un buon dieci per cento dei cittadini di Fyzeo lavori in qualche modo dentro o per The Argument, che si tratti di battere porti lontani in cerca di libri appena scritti o di sorvegliare gli scaffali dai visitatori dalle dita appiccicose. Per altri libri disponibili, vedi @UUID[Compendium.wildsea-one-armed-scissor.oas-tables.RollTable.1FGSxGf6PHVXt9kB]{Le parole di un mondo verdant}.</p>"
+      },
+      "flags": {
+        "wildsea-one-armed-scissor": {
+          "key": "the-argument"
+        }
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!EPXb3cZhMoop5nNo.UCXgaU9stKuOgLBR"
+    },
+    {
+      "_id": "zAllyV0Eq0uSJlLB",
+      "name": "Such Great Heights (Snodo)",
+      "type": "text",
+      "sort": 700000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"oas-box\">\n<p><strong>Essenziale:</strong> Uno snodo in cima al pallone, che oscilla leggermente a ogni brezza</p>\n<p><strong>Risorse suggerite:</strong> [Sp] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.wB7ErHFFEn6pV3vA]{Chilled Muralfruit Coffee}, [Sp] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.hNk4e4TjWMAw9xBH]{Bowl of Porskinea}, [Sp] @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.XYBU896CWDEFnvvz]{Bitterbracht Seasoning}</p>\n<p><strong>Punti d'interesse:</strong> Un buco nel tetto, comode poltrone reclinabili, maiali allo spiedo su bruciatori chimici</p>\n</div><p>Such Great Heights è uno dei pochi locali della città autorizzati ad attingere carburante dall'interno del pallone di Fyzeo, che usano per cuocere la porskinea. La specialità della casa, un caffè di muralfruit, viene raffreddato dal vento sollevando le bottiglie fuori da un buco nel soffitto.</p>"
+      },
+      "flags": {
+        "wildsea-one-armed-scissor": {
+          "key": "such-great-heights"
+        }
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!EPXb3cZhMoop5nNo.zAllyV0Eq0uSJlLB"
+    },
+    {
+      "_id": "5bEKtm06Rct7p5HB",
+      "name": "Le parole di un mondo verdant",
+      "type": "text",
+      "sort": 800000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Dopo aver visitato la villa, l'equipaggio conoscerà probabilmente la letteratura pre-V meglio di molti altri. Port Fyzeo è l'occasione per godersi le riflessioni del mondo post-verdant, procurandosi libri e pergamene scritti o stampati negli ultimi secoli. Tirate su @UUID[Compendium.wildsea-one-armed-scissor.oas-tables.RollTable.1FGSxGf6PHVXt9kB]{Le parole di un mondo verdant} (d66).</p><ol><li><strong>1-1:</strong> Trattato sulle tecniche di caccia al pinwolf</li><li><strong>1-2:</strong> Sull'acqua, e su come raccoglierla</li><li><strong>1-3:</strong> Il longjaw: bestia da soma delle onde</li><li><strong>1-4:</strong> Capitaneria efficace</li><li><strong>1-5:</strong> La conflagrazione, ovvero 'Come cominciò la fine'</li><li><strong>1-6:</strong> Fisiologia dei gau e pulsioni di sporificazione</li><li><strong>2-1:</strong> 101 ricette per il char in movimento</li><li><strong>2-2:</strong> I segreti dell'antler: la versione di un mixologo</li><li><strong>2-3:</strong> Trovare il caffè</li><li><strong>2-4:</strong> Lievitare: storia del pane selvatico</li><li><strong>2-5:</strong> I sapori del deserto divorato</li><li><strong>2-6:</strong> Cucinare con i ragni</li><li><strong>3-1:</strong> Terremoti di radici: uno studio nell'oscurità</li><li><strong>3-2:</strong> Il cielo che si oscura: le tempeste viventi e le loro abitudini</li><li><strong>3-3:</strong> I vantaggi del surf sui semi</li><li><strong>3-4:</strong> Pergamena dell'abbraccio d'inverno</li><li><strong>3-5:</strong> I giorni liminali, ovvero 'Tra i quarti'</li><li><strong>3-6:</strong> Cavalcare la marea di fioritura</li><li><strong>4-1:</strong> Padroneggiare la jag-lash in quattordici difficili passi</li><li><strong>4-2:</strong> Calico slink: minaccia o birbanti?</li><li><strong>4-3:</strong> 60 usi non medicinali delle sanguisughe</li><li><strong>4-4:</strong> Profezie di seta</li><li><strong>4-5:</strong> Come addestrare il tuo sporehund</li><li><strong>4-6:</strong> Dal rottame alla jagserry: guida per l'operaio</li><li><strong>5-1:</strong> Comporre poesia in Brasstongue</li><li><strong>5-2:</strong> Il lamento dell'alchimista</li><li><strong>5-3:</strong> Una fine immeritata: visioni di un futuro ancorato</li><li><strong>5-4:</strong> Sogni nel sonno dorato</li><li><strong>5-5:</strong> Rime in Raka Spit</li><li><strong>5-6:</strong> Fare amicizia con l'abjad</li><li><strong>6-1:</strong> Capitan Basch contro le stelle del Segugio d'Argento</li><li><strong>6-2:</strong> Oltre l'ultima collina: un racconto di viaggio</li><li><strong>6-3:</strong> Mercury (prima tiratura)</li><li><strong>6-4:</strong> Ciò che avremmo potuto essere</li><li><strong>6-5:</strong> Racconti da BRIVIDO per le lunghe notti di guardia</li><li><strong>6-6:</strong> Necessità, ovvero 'E poi ne rimase uno'</li></ol>"
+      },
+      "flags": {
+        "wildsea-one-armed-scissor": {
+          "key": "verdant-words"
+        }
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!EPXb3cZhMoop5nNo.5bEKtm06Rct7p5HB"
+    },
+    {
+      "_id": "KIP1kAq3yerXJkGh",
+      "name": "Pericoli dei dintorni",
+      "type": "text",
+      "sort": 900000,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>@UUID[Compendium.wildsea-one-armed-scissor.oas-actors.Actor.MJJhtnQVKARuTTtA]{Fyzean Pitchers}: piante carnivore che attirano i marinai con mucchi di materiali di recupero (incontro “La generosità dei fiori”, @Track[3,2]{Fyzean Pitcher – La generosità dei fiori}).</p><p>@UUID[Compendium.wildsea-one-armed-scissor.oas-actors.Actor.FrYQHkGTAbNHvqG6]{Muralist's Mirage}: una malattia trasmessa dalla muralfruit che cresce attorno a Three Masks. Tirate su @UUID[Compendium.wildsea-one-armed-scissor.oas-tables.RollTable.YWGbJdAZdMgHXhjV]{Muralfruit – C'è un acaro?} quando l'equipaggio mangia muralfruit, e trascinate @UUID[Compendium.wildsea-one-armed-scissor.oas-items.Item.58mlBruXCYoKuPBr]{Muralist's Mirage (ferita)} sulla scheda di chi viene contagiato.</p><blockquote class=\"oas-fiction\"><p>“Wessen... Cosa stai...?” Non riuscì a trovare le parole. Wessen era sempre stato un tipo affidabile, il marinaio a cui ti rivolgi in una crisi. Negli ultimi anni lo aveva visto affrontare lupi con spilli al posto degli arti senza sudare, arrampicarsi sul guscio-relitto di un eremita più grande della loro nave e perfino negoziare una specie di pace con un branco di makadrill.</p><p>Ma il ragazzo che barcollava verso di lei non era il Wessen che conosceva: sembrava spaventato, confuso, carico di una bracciata dei libri recuperati dalle onde il giorno prima. Ogni volta che uno cadeva dalla pila, lui sussultava; e ogni volta che sussultava, la pila precaria vacillava ancora di più.</p><p>“Mi dispiace, capitano!” gridò, con autentico panico nella voce. “Non credo di riuscire a metterli giù!”</p></blockquote>"
+      },
+      "flags": {
+        "wildsea-one-armed-scissor": {
+          "key": "dangers"
+        }
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!EPXb3cZhMoop5nNo.KIP1kAq3yerXJkGh"
+    }
+  ],
+  "categories": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "fyzeo"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!journal!EPXb3cZhMoop5nNo"
+}

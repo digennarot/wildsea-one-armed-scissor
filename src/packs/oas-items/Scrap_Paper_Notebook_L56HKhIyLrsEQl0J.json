@@ -1,0 +1,28 @@
+{
+  "_id": "L56HKhIyLrsEQl0J",
+  "name": "Scrap-Paper Notebook",
+  "type": "aspect",
+  "img": "icons/sundries/documents/notebook-spiral-red.webp",
+  "folder": "C5K0T3Kn0IMHzKrJ",
+  "sort": 80000,
+  "system": {
+    "details": "<p>Ogni volta che usi un compito, ottieni anche la risorsa Hastily Scrawled Notes.</p>",
+    "collapsed": false,
+    "track": {
+      "value": 0,
+      "burn": 0,
+      "max": 2
+    },
+    "type": "Gear"
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "scrap-paper-notebook"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!L56HKhIyLrsEQl0J"
+}

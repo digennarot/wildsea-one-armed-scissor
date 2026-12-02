@@ -1,0 +1,24 @@
+{
+  "_id": "uCuCr5HzQwepMiLS",
+  "name": "Crate of Books",
+  "type": "resource",
+  "img": "icons/containers/boxes/crate-reinforced-brown.webp",
+  "folder": "GWdMfd9hzs82W1Dm",
+  "sort": 40000,
+  "system": {
+    "details": "<p>Carico: troppo grande per essere portato addosso, viaggia nella stiva della nave e si può commerciare.</p><p><em>Trovato: la stiva della One-Armed Scissor.</em></p>",
+    "collapsed": false,
+    "tags": "Carico",
+    "type": ""
+  },
+  "effects": [],
+  "flags": {
+    "wildsea-one-armed-scissor": {
+      "key": "res:crate-of-books"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!uCuCr5HzQwepMiLS"
+}
