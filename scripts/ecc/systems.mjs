@@ -254,7 +254,7 @@ export const Manor = {
     const faces = roll.dice[0].results.map((r) => r.result);
 
     const parts = [];
-    for (const [i, [slot, key]] of Object.entries(Object.entries(keys))) {
+    for (const [i, [slot, key]] of Object.entries(keys).entries()) {
       const table = await findByKey("RollTable", key);
       const face = overrides[slot] ?? faces[i];
       const text = typeof face === "string"

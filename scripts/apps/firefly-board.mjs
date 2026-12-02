@@ -145,10 +145,16 @@ export default class FireflyBoard extends HandlebarsApplicationMixin(Application
     const encounterId = target.dataset.encounter || null;
     // Se si compone un incontro senza toccare le stranezze, valgono quelle dell'incontro.
     const touched = card.dataset.touched === "true";
-    return Hazards.compose(card.dataset.hazard, {
-      encounterId,
-      quirks: encounterId && !touched ? null : quirks
-    });
+    // Un doppio clic creerebbe due Actor (e due cartelle): il pulsante resta spento finché la composizione non finisce.
+    target.disabled = true;
+    try {
+      return await Hazards.compose(card.dataset.hazard, {
+        encounterId,
+        quirks: encounterId && !touched ? null : quirks
+      });
+    } finally {
+      target.disabled = false;
+    }
   }
 
   static async #onSpawnTrack(_event, target) {

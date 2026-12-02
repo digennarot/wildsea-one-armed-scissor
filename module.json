@@ -3,7 +3,7 @@
   "type": "module",
   "title": "The Wildsea – The One-Armed Scissor (IT)",
   "description": "<p>L'avventura introduttiva <em>The One-Armed Scissor</em> per The Wildsea, in italiano: diario della Lucciola, pericoli, PNG, navi, risorse, tabelle casuali, macro e una Plancia della Lucciola (ApplicationV2) per comporre incontri e tracciati con un approccio Entity-Component-Composition. Include le scene illustrate e i contenuti dell&#39;edizione Enhanced Digital (seguiti, Port Fyzeo, Fyzean Pitchers, Muralist&#39;s Mirage, post Spielographer).</p>",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "compatibility": {
     "minimum": "14",
     "verified": "14.370"

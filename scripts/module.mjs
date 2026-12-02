@@ -61,6 +61,13 @@ Hooks.once("ready", async () => {
   }
   if (!game.wildsea?.trackDatabase) {
     console.warn(`${MODULE_ID} | Pannello tracciati di Wildsea non trovato: i tracciati non potranno essere creati.`);
+  } else {
+    // Tracks.spawnMany (ecc/systems.mjs) scrive i tracciati con questa forma: se il sistema la cambia, avvisa.
+    const sample = Object.values(game.wildsea.trackDatabase.getTrackData() ?? {})[0];
+    const keys = sample && Object.keys(sample).sort().join();
+    if (keys && keys !== "burn,groups,id,label,max,value,visibility") {
+      console.warn(`${MODULE_ID} | Formato dei tracciati di Wildsea cambiato (${keys}): i tracciati della Plancia potrebbero non funzionare.`);
+    }
   }
   await maybePromptImport();
 });

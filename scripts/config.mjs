@@ -29,7 +29,7 @@ export const TEMPLATES = Object.freeze({
 });
 
 /** Formato dei gruppi di caselle usato dal pannello tracciati di Wildsea: "5,1", "2|2|2"… (condiviso con tools/build.mjs) */
-export const GROUPS_PATTERN = /^\s*\d+(\s*[,|]\s*\d+)*\s*$/;
+export const GROUPS_PATTERN = /^\s*[1-9]\d*(\s*[,|]\s*[1-9]\d*)*\s*$/;
 
 /** Difficoltà degli incontri d'esempio, come indicate nell'avventura. */
 export const DIFFICULTIES = Object.freeze({

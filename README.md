@@ -107,5 +107,4 @@ collegamenti `@UUID` restano stabili.
 - Il telaio outrider della Scissor (Crotalo/Sidewinder) è incluso senza modificatori, perché il sistema
   sommerebbe i valori dell'outrider a quelli della nave; i valori sono riportati nei dettagli.
 - Tracciati degli incontri, valutazioni e poste delle navi sono verificati sul PDF della Starter Adventure (pagg. 15–20). Solo il tracciato a tempo di “Carico affamato” (`5`) è una proposta del modulo.
-- The Wildsea è un marchio di Felix Isaacs / Mythworks. Questo modulo è un adattamento non ufficiale
-  per uso personale.
+- The Wildsea è un marchio di Felix Isaacs / Mythworks. Questo modulo è un adattamento non ufficiale per uso personale.
