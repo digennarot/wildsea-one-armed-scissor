@@ -30,7 +30,11 @@ Il modulo è pensato per l'uso personale nel vostro Foundry: **non ridistribuite
 
 ## Installazione
 
-1. Copiate (o collegate) la cartella in `Data/modules/wildsea-one-armed-scissor`.
+1. Copiate `module.json` e `module.zip` della release in `Data/oas-release/` sul server Foundry,
+   poi in *Installa modulo* incollate il manifest `http://127.0.0.1:30000/oas-release/module.json`
+   (lo scarica il server da sé stesso, senza login). Per aggiornare basta sostituire i due file:
+   Foundry vede la nuova versione da *Controlla aggiornamenti*.
+   In alternativa scompattate `module.zip` in `Data/modules/wildsea-one-armed-scissor`.
 2. Attivate il modulo in un mondo che usa il sistema The Wildsea.
 3. Al primo avvio il GM riceve la proposta di importare l'avventura (oppure: compendium
    *One-Armed Scissor – Avventura* → Importa, o la macro *Importa l'avventura*).
